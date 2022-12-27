@@ -44,7 +44,7 @@
 
 访问端口：http://127.0.0.1:8084/music/
 
-![](doc/images/index.png)
+![](https://github.com/woodwhales/woodwhales-music/raw/master/doc/images/index.png)
 
 ## 后台
 
@@ -54,7 +54,7 @@ dev 环境账号密码：admin / admin
 
 ### 首页
 
-![](doc/images/admin-index.png)
+![](https://github.com/woodwhales/woodwhales-music/raw/master/doc/images/admin-index.png)
 
 音乐名称为<font color='gree'>绿色字体</font>，表示该音乐**已关联**音频链接和专辑封面链接。
 
@@ -66,7 +66,7 @@ dev 环境账号密码：admin / admin
 
 > 支持：网易云、QQ 音乐、虾米音乐（平台已关闭）
 
-![](doc/images/admin-add.png)
+![](https://github.com/woodwhales/woodwhales-music/raw/master/doc/images/admin-add.png)
 
 ### 解析
 
@@ -74,19 +74,19 @@ dev 环境账号密码：admin / admin
 
 2. 选择要解析的平台，粘贴 html 源码，点击解析：
 
-    ![](doc/images/admin-add-parse.png)
+    ![](https://github.com/woodwhales/woodwhales-music/raw/master/doc/images/admin-add-parse.png)
 
 #### 网易云
 
 class 为：`g-bd4 f-cb`的 html 源码
 
-![](doc/images/admin-add-wangyiyun.png)
+![](https://github.com/woodwhales/woodwhales-music/raw/master/doc/images/admin-add-wangyiyun.png)
 
 #### QQ 音乐
 
 class 为：`main`的 html 源码
 
-![](doc/images/admin-add-qqmusic.png)
+![](https://github.com/woodwhales/woodwhales-music/raw/master/doc/images/admin-add-qqmusic.png)
 
 #### 虾米
 
