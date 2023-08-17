@@ -56,7 +56,7 @@
 
 访问端口：http://127.0.0.1:8084/music/
 
-![](./../blob/master/doc/images/index.png)
+![](../blob/master/doc/images/index.png)
 
 ## 后台
 
