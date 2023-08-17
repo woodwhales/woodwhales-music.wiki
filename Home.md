@@ -56,7 +56,7 @@
 
 访问端口：http://127.0.0.1:8084/music/
 
-![](../blob/master/doc/images/index.png)
+![](./../blob/master/doc/images/index.png)
 
 ## 后台
 
@@ -66,7 +66,7 @@ dev 环境账号密码：admin / admin
 
 ### 首页
 
-![](../blob/master/doc/images/v3.6.0/admin-index.png)
+![](./../blob/master/doc/images/v3.6.0/admin-index.png)
 
 音乐名称为<font color='gree'>绿色字体</font>，表示该音乐**已关联**音频链接和专辑封面链接。
 
