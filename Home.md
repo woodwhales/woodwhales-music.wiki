@@ -16,17 +16,15 @@
 
 #### 1.1.1 SQL 文件
 
-文件位置：
-
 - woodwhales-music/doc/sql/open_music_适用高于v3.6.0版本.sql
 - woodwhales-music/doc/sql/open_music_适用高于v3.6.0版本_只含库表结构.sql
-- woodwhales-music/doc/sql/open_music_适用低于v3.6.0版本.sql
+- woodwhales-music/doc/sql/open_music_适用高于v3.6.0版本_只含数据.sql
 
 文件说明：
 
-- 不建议使用低于 v3.6.0版本的 SQL 文件
-- open_music_适用高于v3.6.0版本.sql 文件中包含下章节中的歌单链接，开发者可导入后从后台页面做批量删除操作。
+- 不建议使用低于 v3.6.0 版本的 SQL 文件
 - 只导入库表结构，则使用：open_music_适用高于v3.6.0版本_只含库表结构.sql
+- 导入数据，则使用：open_music_适用高于v3.6.0版本_只含数据.sql，开发者可导入后从后台页面做批量删除操作。
 
 #### 1.1.2 系统配置
 
