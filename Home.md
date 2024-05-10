@@ -274,7 +274,7 @@ class 为：`page-container`的 html 源码
 
 ### 4.3 系统配置
 
-![](doc/images/v3.6.3/admin-sys-config.png)
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/v3.6.3/admin-sys-config.png)
 
 ## 5. 歌单
 
