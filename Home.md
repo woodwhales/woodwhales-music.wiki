@@ -1,22 +1,108 @@
 # woodwhales-music
 
-[![](https://img.shields.io/badge/author-woodwhales-green.svg)](https://woodwhales.cn/) ![](https://img.shields.io/badge/license-GPL%203.0-orange.svg)
+[![](https://img.shields.io/badge/author-woodwhales-green.svg)](https://music.icoders.cn) ![](https://img.shields.io/badge/license-GPL%203.0-orange.svg)
 
 > 基于 SpringBoot 的开源超简洁音乐播放器
 > 
-> A open source Music Player developed based on Java Springboot
+> A open source Music Player developed based on Java SpringBoot
 
 <div align=center>在线播放：<a href="https://music.icoders.cn">https://music.icoders.cn</a></div>
 
-环境要求：JDK1.8
+环境要求：JDK 17+
 
-技术栈：springboot + thymeleaf + layui + spring security + jsoup + mybatis plus + mysql 
+前端技术栈：Vue 2.0 + Element-UI + Thymeleaf + Axios + APlayer
 
-## 1. 系统说明
+后端技术栈：Spring Boot3 + Spring Security6 + jsoup + MyBatis-Plus + MySQL
 
-### 1.1 配置文件
+## 1. 前台效果图
 
-#### 1.1.1 SQL 文件
+dev 环境：http://127.0.0.1:8084/
+
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/index.png)
+
+## 2 后台效果图
+
+dev 环境：http://127.0.0.1:8084/music/admin/
+
+dev 环境账号密码：admin / admin
+
+### 2.1 首页
+
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-index.png)
+
+音乐名称为<font color='gree'>绿色字体</font>，表示该音乐**已关联**音频链接和专辑封面链接。
+
+音乐名称为<font color='red'>红色字体</font>，表示该音乐**未关联**音频链接和专辑封面链接。
+
+### 2.2 登录页面
+
+#### 2.2.1 账号密码登录
+
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-sign-in.png)
+
+#### 2.2.2 2FA认证
+
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-2FA.png)
+
+### 2.3 添加/编辑
+
+太懒了，加了个解析音乐平台的解析器，一旦解析成功，自动填充：音乐名称、作者、专辑名称。
+
+> 支持：网易云、QQ 音乐、虾米音乐（平台已关闭）
+>
+> 建议开发者自行搭建 [alist](https://github.com/alist-org/alist) 并维护音乐源文件
+
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-add.png)
+
+### 2.4 解析
+
+1. 复制要解析的 html 源码。
+
+2. 选择要解析的平台，粘贴 html 源码，点击解析：
+
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-add-parse.png)
+
+#### 2.4.1 网易云
+
+class 为：`g-bd4 f-cb`的 html 源码
+
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-add-wangyiyun.png)
+
+#### 2.4.2 QQ 音乐
+
+class 为：`main`的 html 源码
+
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-add-qqmusic.png)
+
+#### 2.4.3 虾米（平台已关闭）
+
+class 为：`page-container`的 html 源码
+
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-add-xiami.png)
+
+### 2.5 系统配置
+
+#### 2.5.1 首页配置
+
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-sys-config-index.png)
+
+#### 2.5.2 后台配置
+
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-sys-config-admin.png)
+
+#### 2.5.3 用户配置
+
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-sys-config-user.png)
+
+## 2. 系统说明
+
+### 2.1 配置文件
+
+#### 2.1.1 SQL 文件
+
+> 系统启动时会执行 [woodwhales-music/src/main/resources/init.sql](https://github.com/woodwhales/woodwhales-music/blob/master/src/main/resources/init.sql) 脚本进行库表结构初始化
+
+文件位置：
 
 - woodwhales-music/doc/sql/open_music_适用高于v3.6.0版本.sql
 - woodwhales-music/doc/sql/open_music_适用高于v3.6.0版本_只含库表结构.sql
@@ -28,7 +114,7 @@
 - 只导入库表结构，则使用：open_music_适用高于v3.6.0版本_只含库表结构.sql
 - 导入数据，则使用：open_music_适用高于v3.6.0版本_只含数据.sql，开发者可导入后从后台页面做批量删除操作。
 
-#### 1.1.2 系统配置
+#### 2.1.2 系统配置
 
 > 配置文件使用 yml 语法
 
@@ -117,18 +203,12 @@
         # 链接来源：0-github，1-alist
         source: 1
     ```
-
+    
 - 音乐网站首页
 
     - 音乐网站首页：`music.site`，用于后台 banner 快捷跳转至网站首页
 
-    ```yaml
-    music:
-      # 音乐网站首页
-      site: "https://music.icoders.cn/"
-    ```
-
-### 1.2 编译打包
+### 2.2 编译打包
 
 执行 mvn 命令打包：
 
@@ -140,7 +220,7 @@ mvn clean install -Pdev
 
 目前项目中的 pom.xml 配置文件中只指定了 dev 和 prod，开发者可根据需要指定其他环境参数：
 
-> 如果配置生产环境，则需要在 woodwhales-music/src/main/resources/ 中创建 prod 文件夹，并创建 application-prod.yml 配置文件，打包时 -P 参数指定为：prod
+> 如果配置生产环境，则需要在 [woodwhales-music/src/main/resources/](https://github.com/woodwhales/woodwhales-music/tree/master/src/main/resources) 中创建 prod 文件夹，并创建 application-prod.yml 配置文件，打包时 -P 参数指定为：prod
 
 ```xml
 <profiles>
@@ -162,9 +242,22 @@ mvn clean install -Pdev
 </profiles>
 ```
 
-## 2. 功能说明
+### 2.3 后台登录流程图
 
-### 3.6.3
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/Admin-Login-Process-Flowchart.jpg)
+
+## 3. 功能说明
+
+### v3.7.0
+
+- Spring Boot 2.0 升级至 Spring Boot 3.0，Spring Security 5.0 升级至 Spring Security 6.0（JDK 版本要求 17 以上）
+- 系统启动时增加默认执行初始化库表 SQL 脚本
+- 增加 2FA 认证
+- 后台可视化配置 2FA 认证
+- 重构后台登录页面
+- README 文档说明排版更新
+
+### v3.6.3
 
 - 后台首页增加系统配置快捷按钮，跳转至系统配置管理页面，可实时动态修改：
 
@@ -173,18 +266,18 @@ mvn clean install -Pdev
 
 - 修复在 jdk17 版本以上编译失败
 
-### 3.6.2
+### v3.6.2
 
 - 重构后台页面头
 - 后台页面头增加跳转前台页面链接
 
-### 3.6.1
+### v3.6.1
 
 - 后台音乐列表支持可排序列：排序、创建时间、更新时间
 - 首页增加增加 GitHub Corners，可以通过 application.yml 自定义配置：是否展示，github 链接
 - 修复开发环境后台列表查询数据接口响应失败
 
-### 3.6.0
+### v3.6.0
 
 - **与低于 v3.6.0 版本的库表不兼容，请使用 doc 中的 [open_music_适用高于v3.6.0版本.sql](./doc/sql/open_music_适用高于v3.6.0版本.sql) 进行库表数据初始化操作**
 
@@ -196,90 +289,30 @@ mvn clean install -Pdev
 
 - 音乐链接支持 github、alist 来源
 
-### 3.5.5
+### v3.5.5
 
 - 修复 cdn.jsdelivr.net 因未翻墙而无法访问题
 - woodwhales-common 版本依赖更新
 
-###  3.5.0
+###  v3.5.0
 
 - 引入 [woodwhales-common](https://github.com/woodwhales/woodwhales-common) 依赖
 
-### 3.0.0
+### v3.0.0
 
 - 支持导出已关联音乐清单。
 
-### 2.0.0
+### v2.0.0
 
 -   添加、编辑音乐信息时，当填写了音乐链接或者封面链接其中之一后，可自动填充另外一个文本内容。
 
-### 1.0.0
+### v1.0.0
 
 -   前端页面加载完毕，可离线播放。
 -   后台系统可添加、编辑、删除音乐，并对音乐列表排序。
 -   添加音乐：可从音乐平台 html 动态解析，支持：网易云、QQ云音乐、虾米音乐（平台已关闭）。
 
-## 3. 前台
-
-访问端口：http://127.0.0.1:8084/music/
-
-![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/index.png)
-
-## 4. 后台
-
-访问端口：http://127.0.0.1:8084/music/admin/
-
-dev 环境账号密码：admin / admin
-
-### 4.1 首页
-
-![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/v3.6.0/admin-index.png)
-
-音乐名称为<font color='gree'>绿色字体</font>，表示该音乐**已关联**音频链接和专辑封面链接。
-
-音乐名称为<font color='red'>红色字体</font>，表示该音乐**未关联**音频链接和专辑封面链接。
-
-### 4.1 添加/编辑
-
-太懒了，加了个解析音乐平台的解析器，一旦解析成功，自动填充：音乐名称、作者、专辑名称。
-
-> 支持：网易云、QQ 音乐、虾米音乐（平台已关闭）
->
-> 建议开发者自行搭建 [alist](https://github.com/alist-org/alist) 并维护音乐源文件
-
-![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/v3.6.0/admin-add.png)
-
-### 4.2 解析
-
-1. 复制要解析的 html 源码。
-
-2. 选择要解析的平台，粘贴 html 源码，点击解析：
-
-![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-add-parse.png)
-
-#### 网易云
-
-class 为：`g-bd4 f-cb`的 html 源码
-
-![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-add-wangyiyun.png)
-
-#### QQ 音乐
-
-class 为：`main`的 html 源码
-
-![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-add-qqmusic.png)
-
-#### 虾米
-
-class 为：`page-container`的 html 源码
-
-![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-add-xiami.png)
-
-### 4.3 系统配置
-
-![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/v3.6.3/admin-sys-config.png)
-
-## 5. 歌单
+## 4. 歌单
 
 已收录 1113 首音乐
 
@@ -1398,4 +1431,3 @@ class 为：`page-container`的 html 源码
 | 1111 | 夜曲-周杰伦 | 十一月的萧邦 | 周杰伦 |
 | 1112 | 烟花易冷-周杰伦 | 跨时代 | 周杰伦 |
 | 1113 | 恋曲1990(Live)-纵贯线 | Live in Taipei 出发/终点站 | 纵贯线 |
-
