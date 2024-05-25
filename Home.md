@@ -156,13 +156,13 @@ class 为：`page-container`的 html 源码
 
     - 后台系统密码：`system.init.password`
     
-```yaml
+    ```yaml
     system:
-      init:
-        # 后台系统admin账号的登录密码，每次初始化都会初始化
-      	password: xxx
-```
-
+    init:
+    # 后台系统admin账号的登录密码，每次初始化都会初始化
+    password: xxx
+    ```
+    
 - GitHub Corners
 
     - 是否展示 GitHub Corners：`github.show`
@@ -259,6 +259,11 @@ mvn clean package -Pdev
 #### 方式1：mvn 命令构建
 
 命令行执行目录切换到项目根目录，执行如下命令：
+
+```shell
+mvn clean install
+```
+或者：
 
 ```shell
 mvn clean package docker:build
