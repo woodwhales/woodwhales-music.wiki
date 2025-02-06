@@ -443,7 +443,7 @@ woodwhales/woodwhales-music:latest
 
 ## 6. 歌单
 
-已收录 1426 首音乐
+已收录 1493 首音乐
 
 | 序号 | 音乐名称 | 专辑 | 作者 |
 | --- | ------ | ------ | --- |
@@ -626,1250 +626,1317 @@ woodwhales/woodwhales-music:latest
 | 177 | Victory | Battlecry | Two Steps From Hell |
 | 178 | 桔梗谣(道拉基) (朝鲜民谣) | 恋恋金达莱 | 蒋薇 |
 | 179 | Down By the Salley Gardens | Song of the Irish Whistle | Joanie Madden |
-| 180 | 追梦人 | 浮世情怀 | 凤飞飞 |
-| 181 | 小鱼儿的思绪 | 武侠音乐系列第二部之思情篇（截取版） | 麦振鸿 |
-| 182 | 故乡 | 我只有两天.许巍精选 | 许巍 |
-| 183 | Bubbly | So Fresh - The Hits Of Autumn 2008 | Colbie Caillat |
-| 184 | 勇敢的心 | 勇敢的心 | 汪峰 |
-| 185 | 我很好 | I'm fine | 刘沁 |
-| 186 | 江南 | 他是…JJ林俊杰 | 林俊杰 |
-| 187 | 年少有为 | 耳朵 | 李荣浩 |
-| 188 | Price Tag | Price Tag | Jessie J / B.o.B |
-| 189 | The Sound of Silence_轻音乐 | The Best Pan Pipes in the World...Ever! | Panpipes |
-| 190 | Eversleeping | Eversleeping | Xandria |
-| 191 | Breaking My Heart | Unreleased | Lana Del Rey |
-| 192 | Dying In the Sun | Bury the Hatchet | The Cranberries |
-| 193 | See You Again | See You Again | See You Again |
-| 194 | I Am You | I Am You | Kim Taylor |
-| 195 | I'm Yours | I'm Yours | Jason Mraz |
-| 196 | Innocence | The Best Damn Thing: Deluxe Edition | Avril Lavigne |
-| 197 | 路口-张震岳 | OK | 张震岳 |
-| 198 | 如果这都不算爱-张学友 | 学友 热 | 张学友 |
-| 199 | 一生所爱 | 齐天周大圣之西游双记 电影歌乐游唱版 | 卢冠廷 / 莫文蔚 |
-| 200 | 潇洒地走 | 潇洒地走 | 张蔷 |
-| 201 | Apologize | Dreaming Out Loud (Tour Edition) | OneRepublic |
-| 202 | Better Than One | The Score EP 2 | The Score |
-| 203 | 停格 | 停格 | 蔡健雅 |
-| 204 | When You're Gone | When You're Gone | Avril Lavigne |
-| 205 | Astronomia | Astronomia | Vicetone / Tony Igy |
-| 206 | 容易受伤的女人 | 阿菲正传 | 王菲 |
-| 207 | River Flows In You | Kuschelklassik Piano Dreams, Vol. 2 | Martin Ermen |
-| 208 | 倔强 | 神的孩子都在跳舞 | 五月天 |
-| 209 | 牛仔很忙 | 我很忙 | 周杰伦 |
-| 210 | 凄美地-郭顶 | 飞行器的执行周期 | 郭顶 |
-| 211 | 面会菜-林生祥 | [大佛普拉斯] 电影配乐 | 林生祥 |
-| 212 | 当爱在靠近 | Love & the City | 刘若英 |
-| 213 | 日晷之梦 | 幸福时光 精选辑 | Kevin Kern |
-| 214 | Last Reunion | Lament of Valkyrie (Epicmusicvn Series) | Peter Roe |
-| 215 | 起风了 | 起风了 | 吴青峰 |
-| 216 | Concerning Hobbits | The Lord of the Rings: The Fellowship of the Ring (Original Motion Picture Soundtrack) | Howard Shore |
-| 217 | 叱咤红人 | 相依为命: 20年精彩印记 | 陈小春 |
-| 218 | 天才白痴梦 | 天才与白痴 | 许冠杰 |
-| 219 | 分手以后才知道最珍贵 | 回到家乡 | 胡力 |
-| 220 | 往事只能回味 | 怀念老歌一 | 高胜美 |
-| 221 | 原来你也在这里 | 我的失败与伟大 | 刘若英 |
-| 222 | 我这家伙的答案是你 | AsuRa BalBalTa | Leessang / 河琳 |
-| 223 | 往事只能回味 | 我是歌手第四季 第9期 | 金志文 |
-| 224 | 勇敢的心 | 最新热歌慢摇88 | Various Artists |
-| 225 | 等一分钟 | 滕爱Teng Love | 徐誉滕 |
-| 226 | 我想大声告诉你 (《蜗居》电视剧片尾曲) | 我想大声告诉你 | 樊凡 |
-| 227 | 光阴的故事 | 光阴的故事 | 黄晓明 邓超 佟大为 |
-| 228 | 越长大越孤单 | 越长大越孤单 | 牛奶咖啡 |
-| 229 | 2002年的第一场雪-刀郎 | 2002年的第一场雪 | 刀郎 |
-| 230 | 往事只能回味 | 说时依旧 | 好妹妹 |
-| 231 | 知足 | 知足 最真杰作选 | 五月天 |
-| 232 | 一起摇摆 | 生来彷徨 | 汪峰 |
-| 233 | 演员 | 绅士 | 薛之谦 |
-| 234 | 南方姑娘 | 赵小雷 | 赵雷 |
-| 235 | 我最亲爱的 | 你在看我吗 | 张惠妹 |
-| 236 | 篇章-张韶涵 / 王赫野 | 篇章 | 张韶涵 / 王赫野 |
-| 237 | 你的样子 | 罗大佑自选辑 | 罗大佑 |
-| 238 | 문을 여시오 (New Ver.) 请开门 | 문을 여시오 | 任昌丁 / 金昌烈 |
-| 239 | Cornfield Chase | Interstellar (Original Motion Picture Soundtrack) | Hans Zimmer |
-| 240 | Riverside | Philharmonics (Deluxe Edition) | Agnes Obel |
-| 241 | Gotta Have You | Say I Am You | The Weepies |
-| 242 | Big Big World | Big Big World | Emilia |
-| 243 | 认错 | 自定义 | 许嵩 |
-| 244 | My Heart Will Go On | Love Ballads | Kenny G |
-| 245 | 月光下的凤尾竹 (葫芦丝) | 金耳朵.发烧民乐 | 纯音乐 |
-| 246 | Love The Way You Lie | Life After Recovery | Eminem / Rihanna |
-| 247 | 好汉歌 | 好汉歌 | 刘欢 |
-| 248 | 布拉格广场 | 看我72变 | 蔡依林 / 周杰伦 |
-| 249 | 粉红色的回忆 | 粉红色的回忆 | 韩宝仪 |
-| 250 | 大敦煌-刀郎 | 谢谢你 | 刀郎 |
-| 251 | Childhood Memory 童年 | Sunny Bay | Bandari |
-| 252 | Dream Catcher 追梦人 | Relaxation - Dreams | Bandari |
-| 253 | 小苹果 | 老男孩之猛龙过江 电影原声 | 筷子兄弟 |
-| 254 | 穿越时空的思念 (DiESi Remix) | 穿越时空的思念 | DiESi |
-| 255 | Hello | Hello | Adele |
-| 256 | Chiru (Saisei No Uta) | Nostalgic | Robert de Boron |
-| 257 | Southampton | Titanic: Music from the Motion Picture Soundtrack | James Horner |
-| 258 | 雪见·落入凡尘 | 仙剑奇侠传三 电视剧原声带 | 麦振鸿 |
-| 259 | 时间都去哪儿了 | 听得到的时间 | 王铮亮 |
-| 260 | 土耳其进行曲 | 土耳其进行曲 | Various Artists |
-| 261 | That's Not My Name | That's Not My Name | The Ting Tings |
-| 262 | The Mountain of Women | Song of the Irish Whistle | Joanie Madden |
-| 263 | Hymn To The Sea | Titanic: Music from the Motion Picture Soundtrack | James Horner |
-| 264 | Don't push me | Jade - silver edition | sweetbox |
-| 265 | Just Give Me A Reason | The Truth About Love | P!nk Nate Ruess |
-| 266 | いつも何度でも | Prime Selection | 宗次郎 |
-| 267 | 光年之外 | 光年之外 | G.E.M.邓紫棋 |
-| 268 | 差生 | 少年中国 | 李宇春 |
-| 269 | 人民不需要自由 | 108个关键词（李志的自我修养2012年度汇报演出） | 李志 |
-| 270 | Nocturne No. 2 in E Flat Major, Op. 9, No. 2 | The Chopin Collection: The Nocturnes | Arthur Rubinstein |
-| 271 | 青花瓷 | 我很忙 | 周杰伦 |
-| 272 | Beyond The Memory | Beyond The Memory | July |
-| 273 | 十年 | 黑白灰 | 陈奕迅 |
-| 274 | All of Me-John Legend | Love In The Future | John Legend |
-| 275 | 送别 | 送别 | 朴树 |
-| 276 | 曹操 | 曹操 | 林俊杰 |
-| 277 | 涛声依旧-毛宁 | 请让我的情感留在你身边 | 毛宁 |
-| 278 | 一辈子的孤单 | 涩女郎 电视原声带 | 刘若英 |
-| 279 | 黑板情书 | 黑板情书 | 后弦 |
-| 280 | I can't let this go on any further | I can't let this go on any further | Savior |
-| 281 | 因为爱情 | Stranger Under My Skin | 陈奕迅 王菲 |
-| 282 | New Morning 清晨 | Mist | Bandari |
-| 283 | Love the Way You Lie Part III (Original Demo) | Don't Look Down | Skylar Grey |
-| 284 | 我从崖边跌落 | 算云烟 | 谢春花 |
-| 285 | 往事只能回味 | 往事只能回味 | 岳云鹏 / 宋小宝 |
-| 286 | 兰亭序 (慢四版)-周杰伦 | 兰亭序 | 周杰伦 |
-| 287 | 君が好きだと叫びたい~TV Version~（好想大声说爱你）-BAAD | Slam Dunk Complete Vocal Collection ~TV Version~ | BAAD |
-| 288 | 我只在乎你-齐秦 | 柒年·七个音乐故事 | 齐秦 |
-| 289 | それが大事（最重要的事） | それが大事 | 大事MANブラザーズバンド / 渡辺禎史 |
-| 290 | Never An Absolution | Titanic: Music from the Motion Picture Soundtrack | James Horner |
-| 291 | Rose | Titanic: Music from the Motion Picture Soundtrack | James Horner |
-| 292 | Secrets | Secrets | OneRepublic |
-| 293 | 突然的自我 | 忘情1015精选辑 | 伍佰 & China Blue |
-| 294 | 赤木の不安-徳永暁人 | Slam Dunk Complete Vocal Collection ~TV Version~ | 徳永暁人 |
-| 295 | 春风十里 | 所有的酒，都不如你 | 鹿先森乐队 |
-| 296 | Roses and Gold | Dust Diaries | Robin Jackson |
-| 297 | Yesterday Once More | Yesterday Once More | Carpenters |
-| 298 | 星座书上 | 自定义 | 许嵩 |
-| 299 | 粉末 | 粉末 | 李宇春 |
-| 300 | 苏州城外的微笑 | 很有爱 | 后弦 |
-| 301 | Hey Jude | It's a Battle | John Lennon / Paul McCartney / It's a Cover Up |
-| 302 | 天下 | 明天过后 | 张杰 |
-| 303 | Last Dance | 爱情的尽头 | 伍佰 & China Blue |
-| 304 | May It Be(电影《指环王：魔戒再现》插曲)-Enya | The Lord of the Rings: The Fellowship of the Ring (Original Motion Picture Soundtrack) | Enya |
-| 305 | The 1950's-Zhao Jiping | Lifetimes (Vivre!) [Original Motion Picture Soundtrack] | Zhao Jiping |
-| 306 | Miss Misery | Good Will Hunting (Music from the Miramax Motion Picture) | Elliott Smith |
-| 307 | 风继续吹 | 风继续吹 | 张国荣 |
-| 308 | Rain after Summer | Rain after Summer | 羽肿 |
-| 309 | 宝贝 (in the night) | Original | 张悬 |
-| 310 | 不再犹豫 | Beyond The Stage | Beyond |
-| 311 | 舞女-韩宝仪 | 舞女 | 韩宝仪 |
-| 312 | Take a Bow | Good Girl Gone Bad | Rihanna |
-| 313 | 泡沫 | Xposed | G.E.M.邓紫棋 |
-| 314 | 天堂 (Live)-腾格尔 | 歌手2018 第7期 | 腾格尔 |
-| 315 | 夕焼けの歌（夕阳之歌） | Matchy Best | 近藤真彦 |
-| 316 | 梦醒时分-伍佰 & China Blue | 单程车票 | 伍佰 & China Blue |
-| 317 | 无论你多怪异我还是会喜欢你-江惠莲 | 刺客伍六七 动画歌曲OST | 江惠莲 |
-| 318 | 没有什么不同 | 我的歌声里 | 曲婉婷 |
-| 319 | 夜太黑 | 夜太黑 | 林忆莲 |
-| 320 | Rise - Epic Music | Rise - Epic Music | John Dreamer |
-| 321 | 故乡的原风景 | 武侠音乐精装特辑 | 宗次郎 |
-| 322 | 亲爱的那不是爱情 | Ang 5.0 | 张韶涵 |
-| 323 | 红色高跟鞋 | 若你碰到他 | 蔡健雅 |
-| 324 | The End of the World | The End of the World | Skeeter Davis |
-| 325 | 怒放的生命 | 怒放的生命 | 汪峰 |
-| 326 | 有多少爱可以重来-迪克牛仔 | 别港 | 迪克牛仔 |
-| 327 | 大约在冬季 | 冬雨 | 齐秦 |
-| 328 | 喜欢你 | 喜欢你 | G.E.M. 邓紫棋 |
-| 329 | 挪威的森林 | 爱情的尽头 | 伍佰 & China Blue |
-| 330 | 本草纲目 | 依然范特西 | 周杰伦 |
-| 331 | 小刀会序曲 | 武侠音乐系列之豪气中天 | 商易 / 夏飞云 / 上海民族乐团 |
-| 332 | 红尘客栈-周杰伦 | 十二新作 | 周杰伦 |
-| 333 | 问题出现我再告诉大家-五条人 | 县城记 | 五条人 |
-| 334 | Nijamena | Nijamena | Anurag Kulkarni /Anup Rubens |
-| 335 | 2 Soon | Not Thinking Bout 2morrow | Jon Young |
-| 336 | 彩云追月 | Edell.Love | 爱戴 |
-| 337 | 我要去西藏-乌兰托娅 | 我要去西藏 | 乌兰托娅 |
-| 338 | 忧伤倒数 | 夫妻那些事 电视剧原声带 | 小昔米 |
-| 339 | 爱情转移 | 认了吧 | 陈奕迅 |
-| 340 | 阳光下的我们 | Say The Words | 曲婉婷 |
-| 341 | 今天 | 真永远 | 刘德华 |
-| 342 | 隐形的翅膀 | 潘朵拉 | 张韶涵 |
-| 343 | 称王称圣任纵横-游戏科学、8082Audio | 《黑神话：悟空》游戏音乐精选集 | 游戏科学 / 8082Audio |
-| 344 | 蝴蝶泉边 | 崽崽 | 黄雅莉 |
-| 345 | Tassel | Dulcet Series spring special collection | Cymophane |
-| 346 | 生如夏花 | 生如夏花 | 朴树 |
-| 347 | Sugar | V | Maroon 5 |
-| 348 | 七里香 | 七里香 | 周杰伦 |
-| 349 | 辞·九门回忆 | 辞·九门回忆 | 冰幽 / 解忧草 |
-| 350 | 庐州月 | 寻雾启示 | 许嵩 |
-| 351 | 我可以抱你吗-张惠妹 | 我可以抱你吗？爱人 | 张惠妹 |
-| 352 | Only Time | Only Time: The Collection (Box Set) | Enya |
-| 353 | 香水有毒 (DJ版) | 香水有毒(宣传单曲) | 胡杨林 |
-| 354 | 有何不可 | 自定义 | 许嵩 |
-| 355 | 真的爱你 | BEYOND IV | Beyond |
-| 356 | Blurred Lines | Blurred Lines | Robin Thicke / T.I. / Pharrell Williams |
-| 357 | Remember The Time | The Ultimate Collection | Michael Jackson |
-| 358 | 漫步人生路-刘惜君 | 惜 . 君 | 刘惜君 |
-| 359 | 你的样子 | 一个人的样子 | 林志炫 |
-| 360 | Teenage Dream | Teenage Dream | Katy Perry |
-| 361 | 莫扎特：《小夜曲》第一乐章 | 2008-2011 演奏实况合集 | 中国国家交响乐团 |
-| 362 | Loves Me Not | t.A.T.u. - The Best | t.A.T.u. |
-| 363 | 幸せ（幸福）-中岛美雪 | Singles 2000 | 中島みゆき |
-| 364 | 穿越时空的思念2 时代を超える想い2 | 映画“犬夜叉 时代を越える想い 音楽篇” | 和田薫 |
-| 365 | 毕业说分手 | 毕业说分手 | 冰冰超人 |
-| 366 | The South Wind | Song of the Irish Whistle | Joanie Madden |
-| 367 | 精忠报国-屠洪刚 | 精忠报国 | 屠洪刚 |
-| 368 | 所念皆星河 | 所念皆星河 | CMJ |
-| 369 | 可能 | 可能 | 程响 |
-| 370 | The Scientist | The Scientist | Coldplay |
-| 371 | 大海 | 70老男孩 | 张雨生 |
-| 372 | 八年的爱 | 八年的爱 | 冰冰超人 |
-| 373 | 漫步人生路-邓丽君 | 邓丽君-传奇的诞生 | 邓丽君 |
-| 374 | TiK ToK | Animal | Kesha |
-| 375 | Underneath Your Clothes | Laundry Service | Shakira |
-| 376 | My Heart Will Go On | My Love: Ultimate Essential Collection (North American Version) | Celine Dion |
-| 377 | Rock House Jail | The Rock (Original Motion Picture Score) | Nick Glennie-Smith / Hans Zimmer / Harry Gregson-Williams |
-| 378 | 有何不可（自白版）-许嵩 | 自定义 | 许嵩 |
-| 379 | 我变了 我没变 | 我变了 我没变 | 杨宗纬 |
-| 380 | Trip | Trip | Axero |
-| 381 | 断桥残雪 | 断桥残雪 | 许嵩 |
-| 382 | 春天里 | 信仰在空中飘扬 | 汪峰 |
-| 383 | Lifetimes-Zhao Jiping | Lifetimes (Vivre!) [Original Motion Picture Soundtrack] | Zhao Jiping |
-| 384 | 未来へ (向着未来) | 長い間 ～キロロの森～ | Kiroro (キロロ) |
-| 385 | What A Wonderful World | All Time Greatest Hits | Louis Armstrong |
-| 386 | 光明 | 信仰在空中飘扬 | 汪峰 |
-| 387 | 光辉岁月 | 光辉岁月 | Beyond |
-| 388 | Rhythm Of The Rain | Let It Be Me | Jason Donovan |
-| 389 | Five Hundred Miles (《醉乡民谣》电影主题曲|《一路繁花相送》电视剧插曲) | Inside Llewyn Davis: Original Soundtrack Recording | Justin Timberlake / Carey Mull |
-| 390 | 关山酒-等什么君(邓寓君) | 关山酒 | 等什么君(邓寓君) |
-| 391 | 画皮-刀郎 | 山歌寥哉 | 刀郎 |
-| 392 | 21 Guns | 21st Century Breakdown | Green Day |
-| 393 | The truth that you leave | The truth that you leave | Pianoboy高至豪 |
-| 394 | 雨过天不晴 | 雨过天不晴 | 柯柯柯啊 |
-| 395 | Snowdreams 雪之梦 | Rhine River | Bandari |
-| 396 | Not a Single Day 하루도 | Rain's World (Special Edition) | Rain |
-| 397 | Summer Vibe | Summer Vibe | Walk off the Earth |
-| 398 | We Are One | Super Deluxe Sound I | Kelly Sweet |
-| 399 | 北京北京 | 勇敢的心 | 汪峰 |
-| 400 | Don't Wanna Know/We Don't Talk Anymore | Don't Wanna Know/We Don't Talk Anymore | Sam Tsui / Alex Blue |
-| 401 | We Don't Talk Anymore | We Don't Talk Anymore | Alex Blue TJ Brown |
-| 402 | Will and Elizabeth | Pirates of the Caribbean: The Curse of the Black Pearl | Klaus Badelt |
-| 403 | You Got Me | Breakthrough | Colbie Caillat |
-| 404 | Where Is the Love | Best of Both Worlds | Josh Vietti |
-| 405 | Love Story | Women's Day 2019 | Taylor Swift |
-| 406 | I Do | I Do | Colbie Caillat |
-| 407 | BLUE | Blue Neighbourhood (Deluxe) | Troye Sivan Alex Hope |
-| 408 | A Little Story | My View | Valentin |
-| 409 | ひとり上手（习惯孤独） | 大吟醸 | 中島みゆき |
-| 410 | Memories | 마녀유희 OST | 金有京 |
-| 411 | MELANCHOLY | MELANCHOLY | White Cherry |
-| 412 | Sundial Dreams | In the Enchanted Garden | Kevin Kern |
-| 413 | If | 마녀유희 OST | 全慧彬 |
-| 414 | 相思赋予谁 | 春生 | 好妹妹 |
-| 415 | 小河淌水-龚琳娜 | 小河淌水 | 龚琳娜 |
-| 416 | 画离弦 (柯柯吉他版) | 画离弦 | 柯柯柯啊 |
-| 417 | 筝锋 | 功夫 电影原声大碟 | 黄英华 |
-| 418 | Thinking Out Loud | NOW That's What I Call Music! 90 | Ed Sheeran |
-| 419 | Righteous Path | Introducing Mellow | Blazo |
-| 420 | Somebody That I Used To Know | Making Mirrors | Gotye Kimbra |
-| 421 | Hard to Sleep | This Is What It Feels Like | Gracie Abrams |
-| 422 | Aloha Heja He | Melancholie und Sturmflut (Bonus Tracks Edition) | Achim Reichel |
-| 423 | Palace Memories | Sound. Earth. Nature. Spirit. - Vol. Sound | S.E.N.S. |
-| 424 | 回家(萨克斯风) | 金耳朵Ⅲ | Kenny G |
-| 425 | Breath and Life | The Platinum Series III: Eterna | Audiomachine |
-| 426 | East of Eden | East of Eden | Zella Day |
-| 427 | Carpe Diem | Dead Poets Society | Maurice Jarre |
-| 428 | 姑娘别哭泣-柯柯柯啊 | 姑娘别哭泣 | 柯柯柯啊 |
-| 429 | Beautiful In White (Demo) | Beautiful In White (Demo) | Shane Filan |
-| 430 | 萱草花-张小斐 | 你好，李焕英 电影原声大碟 | 张小斐 |
-| 431 | Keating's Triumph | Dead Poets Society | Maurice Jarre |
-| 432 | Better Man | Sing When You're Winning | Robbie Williams |
-| 433 | 理想三旬（女声版）-藤柒吖 | 理想三旬 | 藤柒吖 |
-| 434 | Bridge of Faith(缘分一道桥)-王力宏、谭维维 | The Great Wall (Original Motion Picture Soundtrack) | 王力宏 / 谭维维 |
-| 435 | Love Me Like You Do | Delirium | Ellie Goulding |
-| 436 | Summer | ENCORE | 久石譲 |
-| 437 | Viva La Vida | Viva La Vida Or Death And All His Friends | Coldplay |
-| 438 | 诺言 (郭有才版) | 诺言（郭有才版） | 郭有才 |
-| 439 | 爱向着我来的那天 사랑아 내게 오기만 해 (PartⅠ) | 마녀유희 OST | Ashily |
-| 440 | You're Beautiful | So Beautiful 1 | James Blunt |
-| 441 | 思念是一种病 | OK | 张震岳 / 蔡健雅 |
-| 442 | Careless Whisper-George Michael | Ladies And Gentlemen... The Best Of George Michael | George Michael |
-| 443 | 难却 (DJ细霖版|待上浓妆好戏开场) | 难却 | 平生不晚 |
-| 444 | 月光-胡彦斌 | 音乐斌潮 | 胡彦斌 |
-| 445 | Sunburst | Sunburst | Tobu / Itro |
-| 446 | 须尽欢-钟棋煜 (渡) | 须尽欢 | 钟棋煜 (渡) |
-| 447 | 像风一样自由-许巍 | 在路上…… | 许巍 |
-| 448 | The Mass-Era | The Mass | Era |
-| 449 | 精卫-30年前，50年后 | 丧失年轻，勿失年华 | 30年前，50年后 |
-| 450 | Farewell to Camraw | When the Pipers Play | Black Kilts Berlin /Robert Mathieson |
-| 451 | 想太多 | 想太多 | 李玖哲 |
-| 452 | Booty Music | Git Fresh | Deep Side |
-| 453 | Genie | THE BEST ~New Edition~ | 少女时代 |
-| 454 | Caravan-a_hisa | Single Collection | a_hisa |
-| 455 | 樱花草 | 花言乔语 (精装版) | Sweety |
-| 456 | Girlfriend | The Best Damn Thing: Deluxe Edition | Avril Lavigne |
-| 457 | 出山-花粥、王胜娚 | 粥请客（四） | 花粥 / 王胜娚 |
-| 458 | 道山靓仔-五条人 | 县城记 | 五条人 |
-| 459 | 精卫-一颗狼星_许篮心 | 精卫（戏腔） | 一颗狼星_许篮心 |
-| 460 | Remember The Name | Sampler Mixtape | Fort Minor |
-| 461 | Right Here Waiting (Piano) | Right Here Waiting (Piano) | Basil Jose /Richard Marx |
-| 462 | The Long Way Home | The Bright Side | Lenka |
-| 463 | 单车恋人 | 9公主 | 后弦 |
-| 464 | 愤怒的消失 그게 말이죠 | 마녀유희 OST | 木单车 |
-| 465 | 西厢 | 古·玩 | 后弦 |
-| 466 | Bye Bye Bye | Rising Love | Lovestoned |
-| 467 | Star of the County Down | Musique Celtic | Rosheen |
-| 468 | 同桌的你-刘若英 | 在一起 | 刘若英 |
-| 469 | 一格格-卫兰 | 一格格 | 卫兰 |
-| 470 | Main Title (The Godfather Waltz) | The Godfather I | Nino Rota |
-| 471 | 命运的恶作剧 운명의 장난 | 마녀유희 OST | MC 真理 / 哈哈 |
-| 472 | Far Away From Home | Greatest Hits | Groove Coverage |
-| 473 | Damn You | The Unreleased Collection | Lana Del Rey |
-| 474 | The Happy Troll (Griefing Theme Song)-D1ofaquavibe | The Happy Troll (Griefing Theme Song) | D1ofaquavibe |
-| 475 | 乌兰巴托之夜-谭维维 | 高原之心 | 谭维维 |
-| 476 | Love Yourself (Natio Remix) | Love Yourself (Natio Remix) | Natio / Justin Bieber / Conor Maynard |
-| 477 | Red River Valley | Journey Home | Bronn Journey |
-| 478 | 去年夏天 | 去年夏天 | 王大毛 |
-| 479 | 冲动的惩罚-刀郎 | 2002年的第一场雪 | 刀郎 |
-| 480 | My Happy Ending | Under My Skin (Special Edition) | Avril Lavigne |
-| 481 | 友谊之光 | 监狱风云 | 玛莉亚 |
-| 482 | The Moon Represents My Heart | Love Ballads | Kenny G |
-| 483 | Auld Lang Syne | The Greatest Gift | Charlie Landsborough |
-| 484 | 口弦 | 听见凉山 电视剧原声带 | 赵艺涵 |
-| 485 | 芦苇飞-泡芙芙Scarlett | 芦苇飞 | 泡芙芙Scarlett |
-| 486 | 奇异恩典 | 最新热歌慢摇73 | Various Artists |
-| 487 | 吻别-张学友 | 吻别 | 张学友 |
-| 488 | Flower Dance | A Cup Of Coffee | DJ Okawari |
-| 489 | Come And Get It | Chartsurfer Vol. 30 | Selena Gomez |
-| 490 | 我们的纪念-李雅微 | 我们的纪念 | 李雅微 |
-| 491 | Heartbeats | Swings and Roundabouts | Amy Deasismont |
-| 492 | Hero | Hero | Enrique Iglesias |
-| 493 | 春不晚 (女生版)-冰洁 | 春不晚 (DJ阿卓版) | 冰洁 |
-| 494 | 风中有朵雨做的云-孟庭苇 | 风中有朵雨做的云 | 孟庭苇 |
-| 495 | I Just Wanna Run | Take Action! Volume 9 | The Downtown Fiction |
-| 496 | Payphone-Boyce Avenue | Cover Sessions, Vol. 2 | Boyce Avenue |
-| 497 | 莫失莫忘 | 仙剑奇侠传 电视原创配乐 | 麦振鸿 |
-| 498 | I Want You to Know | I Want You to Know | Zedd / Selena Gomez |
-| 499 | We Are Young | Dancing Bear Best Of 2012 International | Fun. Janelle Monáe |
-| 500 | 罗刹海市-刀郎 | 山歌寥哉 | 刀郎 |
-| 501 | The Day You Went Away | The Day You Went Away: The Best of M2M | M2M |
-| 502 | Sleepyhead | Acoustic Daydreams | Galen Crew |
-| 503 | Moon As My Heart | Harmonica Sound of Hong Kong | Robert Bonfiglio |
-| 504 | Solstice-K-391 | Solstice | K-391 |
-| 505 | 西海情歌-刀郎 | 刀郎Ⅲ | 刀郎 |
-| 506 | 卡农D大调 | 胎教音乐 | 群星 |
-| 507 | My Soul | Time... | July |
-| 508 | 爱你-徐俊雅 | 我的秘密 | 徐俊雅 |
-| 509 | 弱水三千-周传雄 | 蓝色土耳其 | 周传雄 |
-| 510 | Conquest of Paradise-Vangelis | 1492 - Conquest Of Paradise | Vangelis |
-| 511 | 富士山下 | What's Going On…? | 陈奕迅 |
-| 512 | New Soul | Irlande | Vox Angeli |
-| 513 | 乌兰巴托的夜 (丹正母子版) | 乌兰巴托的夜 | 丹正母子 |
-| 514 | 青丝-唐伯虎Annie | 青丝 | 唐伯虎Annie |
-| 515 | If I Die Young | If I Die Young - Single | The Band Perry |
-| 516 | The Godfather (Love Theme) | The Godfather I | Nino Rota |
-| 517 | 原来你也在这里-周笔畅 | 原来你也在这里 | 周笔畅 |
-| 518 | Moves Like Jagger-Maroon 5、Christina Aguilera | Moves Like Jagger | Maroon 5 / Christina Aguilera |
-| 519 | Hero's Theme-Steven Burke | Kameo: Elements of Power O.S.T | Steven Burke |
-| 520 | My Love (Radio Edit) | Coast to Coast | Westlife |
-| 521 | What Are Words | What Are Words | Chris Medina |
-| 522 | 弱水三千 (抒情版)-瑕吕汀汀 | 弱水三千 (抒情版) | 瑕吕汀汀 |
-| 523 | 离别开出花-就是南方凯 | 离别开出花 | 就是南方凯 |
-| 524 | Young For You | Young For You | GALA |
-| 525 | The Ludlows | Legends Of The Fall Original Motion Picture Soundtrack | James Horner |
-| 526 | 雪の華（雪之花）-中岛美嘉 | 雪の華 | 中島美嘉 |
-| 527 | Believer-Imagine Dragons | Believer | Imagine Dragons / Lil Wayne |
-| 528 | 让我欢喜让我忧-周华健 | 让我欢喜让我忧 | 周华健 |
-| 529 | Pop Danthology 2012 | Pop Danthology | DJ Daniel Kim |
-| 530 | 向云端-小霞&海洋Bo | 向云端 | 小霞 / 海洋Bo |
-| 531 | 城南花已开 | 城南花已开 | 三亩地 |
-| 532 | Paris | Paris | Else |
-| 533 | Monsters (Live)-周深 | 歌手·当打之年 第5期 | 周深 |
-| 534 | 颠倒歌-刀郎 | 山歌寥哉 | 刀郎 |
-| 535 | 花心 | Keep Wakin 1987-2002 周而复始 | 周华健 |
-| 536 | 呼唤 오나라 I | 대장금 OST | 김지현 |
-| 537 | 爱向着我来的那天2 사랑아 내게 오기만 해 (Part II) | 마녀유희 OST | Ashily |
-| 538 | 再见 | 再见 | 张震岳 |
-| 539 | 千千阙歌 | 千千阙歌 | 陈慧娴 |
-| 540 | Night Crusing(夜间巡航) (Inst.)-牛尾憲輔 | ピンポン OST | 牛尾憲輔 (agraph) |
-| 541 | 萍聚 | 萍聚/珍重再见 | 李翊君 / 李富兴 |
-| 542 | Kiss The Rain 비를 맞다 | The Best - Reminiscent 10th Anniversary | Yiruma |
-| 543 | 黄风起兮-熊竹英、游戏科学、8082Audio | 《黑神话：悟空》游戏音乐精选集 | 熊竹英、游戏科学、8082Audio |
-| 544 | 千百度-许嵩 | 苏格拉没有底 | 许嵩 |
-| 545 | Runner | Runner | Dustin O'Halloran |
-| 546 | This Is the Life | Weathered | Angie Miller |
-| 547 | 从头再来 | 从头再来 | 刘欢 |
-| 548 | Dead Poets Society (Finale) | Filmharmonic II | The Royal Philharmonic Orchestra Maurice Jarre |
-| 549 | The sally gardens | Arias Ancora | Laure Green |
-| 550 | Friendships-Pascal Letoublon | Friendships | Pascal Letoublon |
-| 551 | 序曲：天地孤影任我行 | 东邪西毒(电影音乐) | 陈勋奇 |
-| 552 | 送别 | 送别 | 韩红 |
-| 553 | 安静 钢琴版 | 纯音乐流行歌曲钢琴版 | Paul Liu |
-| 554 | Wrecking Ball | Wrecking Ball | Miley Cyrus |
-| 555 | 是啊 그래 | 마녀유희 OST | 나창현 |
-| 556 | Six Feet Under | Six Feet Under | Billie Eilish |
-| 557 | 穿越时空的思念1 时代を超える想い1 | 映画“犬夜叉 时代を越える想い 音楽篇” | 和田薫 |
-| 558 | 千千阙歌 (Live)-周深 | 聚划算55青春选择之夜晚会Live | 周深 |
-| 559 | 偷功 | 太极张三丰 电影原声带 | 胡伟立 |
-| 560 | Umbrella | Now That's What I Call Music! 25 Years | Rihanna / Jay-Z |
-| 561 | Waka Waka (Esto Es África) | Waka Waka (This Time For Africa) (The Official 2010 Fifa World Cup Song) | Shakira |
-| 562 | 假如爱有天意(电视剧《最食人间烟火色》插曲)-贺三 | 假如爱有天意 | 贺三 |
-| 563 | In The End | In The End | Linkin Park |
-| 564 | Shots (Broiler Remix)-Imagine Dragons | Shots | Broiler / Imagine Dragons |
-| 565 | Monody | Monody | TheFatRat / Laura Brehm |
-| 566 | The Show | The Show | Lenka |
-| 567 | 野子 (Live) | 我是歌手第四季 第3期 | 苏运莹 |
-| 568 | Gee | The First Mini Album Gee | 少女时代 (소녀시대) |
-| 569 | Ship In The Sand | Dear Me, Look Up | Marble Sounds |
-| 570 | Summertime Sadness | Summertime Sadness | Lana Del Rey |
-| 571 | Trouble Is A Friend-Lenka | Trouble Is A Friend - The Remixes | Lenka |
-| 572 | 慕情 (M-4) | 犬夜叉 音楽篇 | 和田薫 |
-| 573 | 最浪漫的事-赵咏华&好妹妹 | 追梦人 | 赵咏华 / 好妹妹 |
-| 574 | Honor (Main Title Theme from "The Pacific") | The Pacific (Music From the HBO Miniseries) | Hans Zimmer / Geoff Zanelli / Blake Neely |
-| 575 | 花妖-刀郎 | 山歌寥哉 | 刀郎 |
-| 576 | 爱-小虎队 | 爱 | 小虎队 |
-| 577 | 兰亭序 (粤语版)-邓千荧 | 兰亭序 | 邓千荧 |
-| 578 | Requiem For A Tower | Escala | Escala |
-| 579 | 乌兰巴托的夜-左小祖咒 | 美国 The U.S.A（电影原声配乐） | 左小祖咒 |
-| 580 | I Love You (Remix) | I Love You | United Idol |
-| 581 | 你还要我怎样 | 意外 | 薛之谦 |
-| 582 | 发现爱 | 西界 | 林俊杰 / 金莎 |
-| 583 | 轻轻地告诉你-杨钰莹 | 月亮船 | 杨钰莹 |
-| 584 | 黑色毛衣-周杰伦 | 十一月的萧邦 | 周杰伦 |
-| 585 | 思念是一种病+爱人同志+爱如潮水+你现在还好吗(Live)-纵贯线 | Live in Taipei 出发/终点站 | 纵贯线 |
-| 586 | 桥边姑娘 | 桥边姑娘 | 海伦 |
-| 587 | 犯错 | 犯错 | 顾峰 / 斯琴高丽 |
-| 588 | 那年初夏 | 毕业了我们一无所有 | 任然 |
-| 589 | 北京欢迎你 | 北京2008年奥运会歌曲专辑 | 群星 |
-| 590 | Red River Valley | Cowboy Songs | Michael Martin Murphey |
-| 591 | 500 Miles | Buck The Trend | Peter, Paul & Mary |
-| 592 | 500 Miles | Christ Is My Hope | The Innocence Mission |
-| 593 | 500 Miles | Let's Folk | The Brothers Four |
-| 594 | 画离弦 (柯柯版) | 画离弦 | 柯柯柯啊 |
-| 595 | Ferrari-Jayvine Ramma | Ferrari | Jayvine Ramma |
-| 596 | Annie's Wonderland 安妮的仙境 | Wonderland | Bandari |
-| 597 | 阿凡达与屌丝男 | 心花路放 电影原声带 | 许鹤缤 |
-| 598 | 花 ~すべての人に心の花を~ (オリジナル・ヴァージョン) | ザ・ニュー・ベスト・オブ・喜納昌吉＆チャンプルース | 喜納昌吉 (きな しょうきち) |
-| 599 | Princesses Don't Cry-CARYS | Songs About Boys | CARYS |
-| 600 | Skinny Love | Skinny Love | Birdy |
-| 601 | 我的歌声里 | 我的歌声里 | 李代沫 |
-| 602 | 情人 | 海阔天空 | Beyond |
-| 603 | 给我一个吻-杨子姗 | 重返20岁 电影原声带 | 杨子姗 |
-| 604 | 桔梗谣 | 노들강변 매화타령 민요 | 노들강변 매화타령 민요 |
-| 605 | 为爱痴狂 | 《中国好声音》2012跨年演唱会 | 金志文 |
-| 606 | Mariage d'amour | Lettre à ma Mère | Richard Clayderman |
-| 607 | 我可以抱你吗 (Live)-孟根花 | 我可以抱你吗 | 孟根花 |
-| 608 | 世界第一等 | 世界第一等 | 浪哥 |
-| 609 | 晴天-周杰伦 | 叶惠美 | 周杰伦 |
-| 610 | Unable To Stay, Unwilling To Leave | Titanic: Music from the Motion Picture Soundtrack | James Horner |
-| 611 | 带我到山顶 | 听见凉山 | 赵艺涵 |
-| 612 | Baby | Baby | Justin Bieber / Ludacris |
-| 613 | 美丽的神话(Endless Love 2)-韩红、孙楠 | 恋曲神话 | 韩红 / 孙楠 |
-| 614 | 须尽欢(人间烟火)-海伦、刘兆宇 | 须尽欢·人间烟火 | 海伦 / 刘兆宇 |
-| 615 | 春娇与志明 | 春娇与志明 | 街道办GDC /欧阳耀莹 |
-| 616 | Nevada | Monstercat - Best of 2016 | Vicetone / Cozi Zuehlsdorff |
-| 617 | 听妈妈的话 | 依然范特西 | 周杰伦 |
-| 618 | Whataya Want from Me-Adam Lambert | For Your Entertainment (Tour Edition) | Adam Lambert |
-| 619 | Jambalaya | 不朽的声音(人生最难忘的歌) | Carpenters |
-| 620 | 红尘情歌 | 情路无悔 | 高安 /黑鸭子组合 |
-| 621 | 海角七号-东来东往 | 路过.爱 | 东来东往 |
-| 622 | 须尽欢 (女版)-弹棉花的小花 | 须尽欢 (女版) | 弹棉花的小花 |
-| 623 | 莉莉安-宋冬野 | 安和桥北 | 宋冬野 |
-| 624 | Prendre sa main | Cri d'amour | Angel Lover |
-| 625 | 安静 | 范特西 | 周杰伦 |
-| 626 | 梦中蝶影 | 歌曲合辑 | 华语群星 |
-| 627 | 姑娘我爱你 | 姑娘我爱你 | 索朗扎西 |
-| 628 | 借我 | 算云烟 | 谢春花 |
-| 629 | Always With Me | 幸福的味道 | 木村弓 / 奥户巴寿 |
-| 630 | 총맞은것처럼 (像中枪一样)-白智英 | Sensibility | 白智英 (백지영) |
-| 631 | 兰亭序 | 魔杰座 | 周杰伦 |
-| 632 | The Red Sun | 20 Years of Achievement around the World | Richard Clayderman |
-| 633 | 快乐崇拜-潘玮柏、张韶涵 | Wu Ha | 潘玮柏 / 张韶涵 |
-| 634 | 纯真年代 | 大小世界 | 爱朵女孩 |
-| 635 | Vincent | Legendary Don McLean | Don McLean |
-| 636 | 平凡之路 | 猎户星座 | 朴树 |
-| 637 | 李白 | 模特 | 李荣浩 |
-| 638 | You | YOU | Approaching Nirvana |
-| 639 | Coming Home | Coming Home | Skylar Grey / Diddy-Dirty Money |
-| 640 | Turnin' | Young Rising Sons | Young Rising Sons |
-| 641 | 意外 | 意外 | 薛之谦 |
-| 642 | Promise | Promise | sapientdream |
-| 643 | 那些年 | 那些年，我们一起追的女孩 电影原声带 | 胡夏 |
-| 644 | 有一种爱叫做放手 | 有一种爱叫做放手 | 阿木 |
-| 645 | 童年 | 童年 | 北京天使合唱团 |
-| 646 | 弱水三千 (抒情女声戏腔版)-柳桐非 | 弱水三千 (抒情女声戏腔版) | 柳桐非 |
-| 647 | Still D.R.E (Instrumental Version)-Dr. Dre Snoop Dogg | Still D.R.E. | Dr. Dre / Snoop Dogg |
-| 648 | 赤伶(DJ版) | 赤伶 | DJ名龙 |
-| 649 | 我最亲爱的 | 我的歌声里 | 李代沫 |
-| 650 | April 四月之春 | Sunrise Hill | Bandari |
-| 651 | Fight | Fight | BeatBrothers |
-| 652 | 我希望 | 匆匆那年 电视原声带 | 杨玏 |
-| 653 | 笑傲江湖曲(琴箫合奏)-胡伟立 | 武侠音乐系列之疗伤神法 | 胡伟立 |
-| 654 | 恋曲1990-高胜美 | 经典金选1 哭砂 | 高胜美 |
-| 655 | 知道不知道 | Rene | 刘若英 |
-| 656 | 屁-者来女、游戏科学、8082Audio | 《黑神话：悟空》游戏音乐精选集 | 者来女 / 游戏科学 / 8082Audio |
-| 657 | 春庭雪（DJ小瑞版） | 春庭雪（DJ小瑞版） | 小瑞 |
-| 658 | Jiazhen Leaves Fughi-Zhao Jiping | Lifetimes (Vivre!) [Original Motion Picture Soundtrack] | Zhao Jiping |
-| 659 | 花-喜納昌吉 | The Celebrations | 喜納昌吉 / チャンプルーズ |
-| 660 | Don't Worry Be Happy | Pretty Donkey Girl | Holly Dolly |
-| 661 | Say Hello | These Friends Of Mine | Rosie Thomas / Sufjan Stevens |
-| 662 | 大风吹 (Live)-刘惜君、王赫野 | 天赐的声音第二季 第12期 | 刘惜君 /王赫野 |
-| 663 | 海阔天空-G.E.M.邓紫棋 | T.I.M.E. | G.E.M.邓紫棋 |
-| 664 | 我记得 | 署前街少年 | 赵雷 |
-| 665 | The Right Path | Age of Innocence (Original Soundtrack) | Thomas Greenberg |
-| 666 | 相思 | 腔.调 | 毛阿敏 |
-| 667 | 云宫迅音-许镜清 | 西游记 电视剧配乐原声 | 许镜清 |
-| 668 | Seven Lonely Days | Remember When? - 25 Golden Memories | Georgia Gibbs |
-| 669 | 相对 | 子曰 第一册 | 子曰乐队 |
-| 670 | Sally Gardens | Spring | The O'Neill Brothers |
-| 671 | 2 Phút Hơn (KAIZ Remix) | 2 Phút Hơn (KAIZ Remix) | Pháo / KAIZ |
-| 672 | 你的酒馆对我打了烊-陈雪凝 | 你的酒馆对我打了烊 | 陈雪凝 |
-| 673 | Valder Fields | A Plea en Vendredi | Tamas Wells |
-| 674 | 诺言(中视八点档《孽海花》片头曲)-李翊君 | 诺言 | 李翊君 |
-| 675 | 刚好遇见你 | 刚好遇见你 | 李玉刚 |
-| 676 | Way Back then | 오징어게임 OST | 郑在日 (정재일) |
-| 677 | 轻轻地告诉你(电影《独行月球》七夕推广曲)-沈腾、马丽 | Moon Man (Original Motion Picture Soundtrack) - (《独行月球》电影原声专辑) | 沈腾 / 马丽 |
-| 678 | 探故知 (超梦幻DJ版)-浅影阿 | 探故知 | 浅影阿 |
-| 679 | 爱要坦荡荡-萧潇 | Beautiful Angel | 萧潇 |
-| 680 | 你的答案-阿冗 | 你的答案 | 阿冗 |
-| 681 | 借口-周杰伦 | 七里香 | 周杰伦 |
-| 682 | 敢问路在何方-蒋大为 | 中国歌唱大师名家经典 蒋大为 | 蒋大为 |
-| 683 | 桃花诺(电视剧《上古情歌》片尾曲)-G.E.M.邓紫棋 | 上古情歌 电视剧原声带 | G.E.M.邓紫棋 |
-| 684 | Luv Letter | 髙橋大輔～フェイヴァリット・ミュージック～ | 神津裕之 |
-| 685 | 海阔天空 | 一声所爱 大地飞歌（第九期） | 汪小敏 |
-| 686 | 半妖-和田薫 | TVアニメーション「犬夜叉」オリジナルサウンドトラックアルバム「犬夜叉 音楽篇」 | 和田薫 |
-| 687 | 男と女（男和女） | Standing Ovation | CHAGE and ASKA |
-| 688 | 万水千山总是情 | 万水千山总是情 电视剧原声带 | 汪明荃 |
-| 689 | 希望 | Grace & Charm | 陈慧琳 |
-| 690 | Anak (remix: Freddie Aguilar|Remix) | 清尘 | 清尘 |
-| 691 | Liability | Melodrama | Lorde |
-| 692 | Never Say Good Bye | 마이걸 | Mario & Nesty (마리오&네스티) |
-| 693 | 城府 | 自定义 | 许嵩 |
-| 694 | Rompasso-Angetenar（DEITIES remix）-DEITIES Ghetto Artist | Angetenar (DEITIES Remix) | DEITIES / Ghetto Artist |
-| 695 | All Falls Down | All Falls Down | Alan Walker / Noah Cyrus / Digital Farm Animals / Juliander |
-| 696 | 梦中的婚礼 | Richard Clayderman | Richard Clayderman |
-| 697 | Ferrari-Bebe Rexha | Expectations | Bebe Rexha |
-| 698 | Faded | Faded | Alan Walker / Iselin Solheim |
-| 699 | 须尽欢 (释怀版)-王梓钰 | 须尽欢（释怀版） | 王梓钰 |
-| 700 | 被遗忘的时光-蔡琴 | 出塞曲 | 蔡琴 |
-| 701 | Take It From Me | Say I Am You | The Weepies / Deb Talan / Steve Tannen |
-| 702 | You Belong To Me | To You | Carla Bruni |
-| 703 | 鼓楼 | 无法长大 | 赵雷 |
-| 704 | 发如雪 | 十一月的萧邦 | 周杰伦 |
-| 705 | Bad Romance (Radio Edit)-Lady Gaga | Bad Romance | Lady Gaga |
-| 706 | Windy Hill（风之谷） | Windy Hill | 羽肿 |
-| 707 | Bloom of Youth | クドわふたー オリジナル サウンドトラック | 清水淳一 |
-| 708 | Your Man | Double Cream 5: 20 Years of Nashville #1's 1992-2012 | Josh Turner |
-| 709 | 天地龙鳞(大型纪录片《紫禁城》主题歌)-王力宏 | 大型纪录片《紫禁城》主题歌音乐专辑 | 王力宏 |
-| 710 | 鸿雁-额尔古纳乐队 | 往日时光 | 额尔古纳乐队 |
-| 711 | 热爱105°C的你 | 热爱105°C的你 | 腾格尔 / 艾伦 / 沈腾 |
-| 712 | Eventide | Eventide | Nylon |
-| 713 | Because of You | Because Of You | Kelly Clarkson |
-| 714 | 等爱的玫瑰-凤凰传奇 | 吉祥如意 | 凤凰传奇 |
-| 715 | Demons | Continued Silence EP | Imagine Dragons |
-| 716 | Take Me To Church | Bravo Hits 86 | Hozier |
-| 717 | Just One Last Dance (Album Version) | Key To My Soul | Sarah Connor /Marc Terenzi |
-| 718 | Love The Way You Lie (Part III (Original Demo)) | Relaxing Acoustic | Skylar Grey |
-| 719 | 可能否-木小雅 | 可能否 | 木小雅 |
-| 720 | 老男孩 | 父亲 | 筷子兄弟 |
-| 721 | 安和桥（女声版）-藤柒吖 | 安和桥 | 藤柒吖 |
-| 722 | 我是一只小小鸟 | 我是一只小小鸟 | 赵传 |
-| 723 | 漂洋过海来看你-刘明湘 | 我不要再比了 | 刘明湘 |
-| 724 | 星晴-周杰伦 | Jay | 周杰伦 |
-| 725 | Shots-Imagine Dragons | Shots | Imagine Dragons |
-| 726 | Fragile-George Skaroulis | Reunion | George Skaroulis |
-| 727 | 青丝（DJ小瑞版） | 青丝（一缕青丝一声叹） | 小瑞 |
-| 728 | 独家记忆 | 独家记忆 (Hong Kong Version) | 陈小春 |
-| 729 | Be What You Wanna Be | Darin | Darin |
-| 730 | 好久不见 | 认了吧 | 陈奕迅 |
-| 731 | A Place Called You | Enchanted | Emma Stevens |
-| 732 | Young And Beautiful | Triple J Hottest 100 Vol 21 | Lana Del Rey |
-| 733 | 长路漫漫任我闯 | 林子祥精选之天长地久 | 林子祥 |
-| 734 | Frail Love | Frail Love | Cloves |
-| 735 | Scarborough Fair | The Very Best of Sarah Brightman 1990-2000 | Sarah Brightman |
-| 736 | 从头再来 | 经典20年 珍藏锦集 | 刘欢 |
-| 737 | 浮夸 | U-87 | 陈奕迅 |
-| 738 | Asphyxia 窒息 | asphyxia | 逆时针向 |
-| 739 | The Ocean (Radio Edit) | The Ocean | Mike Perry / SHY Martin |
-| 740 | 琴师-要不要买菜 | 琴师 | 要不要买菜 |
-| 741 | 西海情歌-黑鸭子 | 典盛集5 | 黑鸭子 |
-| 742 | 乌兰巴托的夜-葱香科学家（王悠然） | 乌兰巴托的夜 | 葱香科学家（王悠然） |
-| 743 | 听 | 拾 | 张杰 |
-| 744 | Lonely | Nana | Nana |
-| 745 | 冰雨-刘德华 | 爱在刻骨铭心时 | 刘德华 |
-| 746 | Unity | Sounds of Syndication, Vol .1 (Presented by Syndicate) | TheFatRat |
-| 747 | Hey, Soul Sister | Save Me, San Francisco | Train |
-| 748 | Waltz No.6 'Petit Chien' in D Flat Major Op.40-1 | 越听越聪明 1 | Classical Artists |
-| 749 | 我们的纪念-弦子 | 我们的纪念 | 弦子 |
-| 750 | Elsinore Revisited(重访埃尔西诺) | Rosencrantz & Guildenstern are Undead | Sean Lennon |
-| 751 | Too Far | King in the Mirror | Anna F |
-| 752 | Inspire | Serenity | Capo Productions |
-| 753 | 映山红(电影《闪闪的红星》插曲)-刘欢 | 六十年代生人 | 刘欢 |
-| 754 | Happy-Pharrell Williams | Happy (From "Despicable Me 2") | Pharrell Williams |
-| 755 | 让我偷偷看你 | 阿弥陀佛么么哒·一个孩子的心愿 | 赵雷 |
-| 756 | やわらかな光(柔和之光)-やまだ豊 | フジテレビ系ドラマ「僕のいた時間」オリジナルサウンドトラック - (日剧《我存在的时间》原声带) | やまだ豊 |
-| 757 | 夜的钢琴曲五 | 夜的钢琴曲 Demo集 | 石进 |
-| 758 | Sutter's Mill | The Music of Dan Fogelberg | Dan Fogelberg |
-| 759 | Please Don't Go | Please Don't Go | Joel Adams |
-| 760 | 曾经的你 | 每一刻都是崭新的 | 许巍 |
-| 761 | 最伟大的作品-周杰伦 | 最伟大的作品 | 周杰伦 |
-| 762 | Don't Let Me Fall-Lenka | Lenka (Expanded Edition) | Lenka |
-| 763 | Stay Here Forever | Valentine's Day OST | Jewel |
-| 764 | 存在 | 生无所求 | 汪峰 |
-| 765 | Stay Alive | The Secret Life Of Walter Mitty (Music From And Inspired By The Motion Picture) | José González |
-| 766 | Counting Stars-OneRepublic | Native (Deluxe Version) | OneRepublic |
-| 767 | 往生咒（黑神话：悟空）-游戏科学 | 黑神话：悟空（Black Myth：WuKong） | 游戏科学 |
-| 768 | 我就喜欢你这样的丫头 | 匆匆那年 电视原声带 | 杜维瀚 |
-| 769 | Everybody | Everybody | Ingrid Michaelson |
-| 770 | 传奇 | 传奇 | 王菲 |
-| 771 | 易燃易爆炸 | 如也 | 陈粒 |
-| 772 | 飞向别人的床 | 飞向别人的床 | 沉珂（C.K）& 光光 |
-| 773 | 赤伶 (弹唱版) | 赤伶 | 孙鹏凯 |
-| 774 | Astronomia（黑人抬棺古风版） | 黑人抬棺古风版 | litterzy、水玥儿 |
-| 775 | I Want My Tears Back | Imaginaerum | Nightwish |
-| 776 | 红颜 | MuSiC混合体 | 胡彦斌 |
-| 777 | 혼자시킨 사랑 独自的爱情 | 명랑소녀 성공기 OST | True Bird |
-| 778 | 潮湿的心 | 蜕变1少女的心情故事 | 卓依婷 |
-| 779 | brave heart | brave heart | 宮崎歩 |
-| 780 | 世界第一等-伍佰 | 滚石香港黄金十年 伍佰精选 | 伍佰 |
-| 781 | 明天过后 | 明天过后 | 张杰 |
-| 782 | 暖暖-1个球 | 暖暖 | 1个球 |
-| 783 | Love Theme | 명랑소녀 성공기 OST | 吴振宇 |
-| 784 | Read My Mind | Jade | Sweetbox |
-| 785 | 千里之外-周杰伦、费玉清 | 依然范特西 | 周杰伦/费玉清 |
-| 786 | Let It Out | Let It Out | Frances |
-| 787 | Love Song | 명랑소녀 성공기 OST | 赵长赫 |
-| 788 | 芒种(梦幻西游普陀山门派曲)-腾格尔 | 芒种 | 腾格尔 |
-| 789 | 飞得更高 | 笑着哭 | 汪峰 |
-| 790 | 花火 | 花火 | 汪峰 |
-| 791 | 直到永远 | 生死不离 我们在一起 | 汪峰 |
-| 792 | 跟往事干杯 | 不朽金曲精选 Ⅰ | 姜育恒 |
-| 793 | 枫-周杰伦 | 十一月的萧邦 | 周杰伦 |
-| 794 | 蓝莲花 | 时光.漫步 | 许巍 |
-| 795 | 娃娃脸 | 娃娃脸 | 后弦 |
-| 796 | 我爱你中国 | 怒放的生命 | 汪峰 |
-| 797 | 星象仪 プラネタリウム | プラネタリウム | 大塚爱 |
-| 798 | 推理(オリジナル・ヴァージョン)-大野克夫 | 「名探偵コナン」サントラ・スーパー・ベスト- (名侦探柯南) | 大野克夫 |
-| 799 | 一直很安静 | 寂寞在唱歌 | 阿桑 |
-| 800 | 生活不止眼前的苟且 | 生活不止眼前的苟且 | 许巍 |
-| 801 | Mark's Theme-顾嘉辉 | 英雄本色1&2 | 顾嘉辉 |
-| 802 | Tears Of A Clown | Mastercutor | U.D.O. |
-| 803 | 運命のルーレット廻して (转动命运之轮) | 運命のルーレット廻して | ZARD (ザード) |
-| 804 | The Dawn-Dreamtale | Beyond Reality (Japanese Edition) | Dreamtale |
-| 805 | 兰亭序 (粤语版) (Single Version) | 兰亭序 | 王十三 |
-| 806 | For Free | Folk For Kids | Lana Del Rey / Zella Day / Weyes Blood |
-| 807 | Poker Face-Lady Gaga | Poker Face | Lady Gaga |
-| 808 | My Destiny (我的命运) | 별에서 온 그대 OST Part 1 | LYn (린) |
-| 809 | 亲爱的路人 | 亲爱的路人 | 刘若英 |
-| 810 | Casablanca(卡萨布兰卡)-Bertie Higgins | Movie 930 | Bertie Higgins |
-| 811 | 等不到的爱 | 裸婚时代 电视剧原声带 | 文章 |
-| 812 | Call Me Maybe | Call Me Maybe | Carly Rae Jepsen |
-| 813 | 花开在眼前 | 花开在眼前 | 韩磊 |
-| 814 | 如果不能好好爱 | 如果不能好好爱 | 吴克群 |
-| 815 | 童年 | 纵贯线演唱会 | 罗大佑、李宗盛、张震岳、周华健 |
-| 816 | 魔訶不思議アドベンチャー! | ドラゴンボール全曲集 | 高橋洋樹 |
-| 817 | 我是一只小小鸟-任贤齐&李宗盛 | 台湾男儿任贤齐认真精选辑 | 任贤齐 / 李宗盛 |
-| 818 | 白羊座的忧伤-石进 | 夜的钢琴曲Ⅱ | 石进 |
-| 819 | One Night In 北京 | SHIN 同名专辑 | 信乐团 |
-| 820 | The Monster | The Monster | Eminem / Rihanna |
-| 821 | 1%-Oscar Scheller、Lily Allen | 1% | Oscar Scheller / Lily Allen |
-| 822 | Groundhog Day | Groundhog Day | Em Beihold |
-| 823 | 我期待-张雨生 | 卡拉OK.台北.我 | 张雨生 |
-| 824 | Amazing Grace 天赐恩宠 | 苏格兰音乐之旅 苏格兰风笛 | 群星 |
-| 825 | 童年-张艾嘉 | 童年 | 张艾嘉 |
-| 826 | 漂洋过海来看你-孙露 | 寂寞女人心 | 孙露 |
-| 827 | 兰亭序【笛子版】-亿只张勤洗 | 兰亭序 | 亿只张勤洗 |
-| 828 | 小仙女 | 武侠音乐系列之缠绵悱恻 （截取版） | 麦振鸿 |
-| 829 | Élan | Élan | Nightwish |
-| 830 | 美丽的神话Ⅰ(Endless Love 1)-成龙、金喜善 | 神话 电影原声带 | 成龙 / 金喜善 |
-| 831 | 下个路口见 （完整版）-藤柒吖 | 下个路口见 | 藤柒吖 |
-| 832 | 爱你在心口难开-高胜美 | 怀念老歌七 | 高胜美 |
-| 833 | Fengxia Leaves Her Parents-Zhao Jiping | Lifetimes (Vivre!) [Original Motion Picture Soundtrack] | Zhao Jiping |
-| 834 | The Hampster Dance Song-Hampton the Hampster | The Hamsterdance Album | Hampton the Hampster |
-| 835 | Dans la maison (Thème)-Philippe Rombi | Dans la maison | Philippe Rombi |
-| 836 | 一千年以后(A Thousand Years Later)-林俊杰 | 编号89757 | 林俊杰 |
-| 837 | 「名探偵コナン」~メインテーマ-大野克夫 | 「名探偵コナン」メインテーマ | 大野克夫 |
-| 838 | 万里の長城-太田美知彦 | 中華一番! スペシャルTVオンエアーミックス& ― オリジナル・サウンドトラック | 太田美知彦 |
-| 839 | 喜剧之王 | 喜剧之王 | 李荣浩 |
-| 840 | Tennessee-Hans Zimmer | Pearl Harbor [O.S.T] | Hans Zimmer |
-| 841 | 浮沉的兄弟-戎祥 | 浮沉的兄弟 | 戎祥 |
-| 842 | 幸せ（幸福）-小林幸子 | 小林幸子全曲集 2013 | 小林幸子 |
-| 843 | Liekkas | Assogattis: By The Embers | Sofia Jannok |
-| 844 | 不是因为寂寞才想你-T.R.Y. | 精彩TRY | T.R.Y. |
-| 845 | 郎的诱惑-凤凰传奇 | 最炫民族风 | 凤凰传奇 |
-| 846 | 我真的受伤了-张学友 | 学友 热 | 张学友 |
-| 847 | 我想和你一起去海边-江惠莲 | 伍六七 原声大碟 | 江惠莲 |
-| 848 | For the World-谭盾 | Late Night Tales: Air | 谭盾 |
-| 849 | Scotland the Brave 苏格兰勇士 | 苏格兰音乐之旅 苏格兰风笛 | 群星 |
-| 850 | 月牙湾 | 爱.歌姬 | F.I.R. |
-| 851 | Gangsta Bop | Konvicted | Akon |
-| 852 | Hallelujah | Warmer In The Winter (Deluxe Edition) | Lindsey Stirling |
-| 853 | Nijamena (BGM版) | Nijamena | H2s |
-| 854 | 兰亭序-Simyee陈芯怡 | 兰亭序（粤语完整版） | Simyee陈芯怡 |
-| 855 | 弱水三千-唐伯虎Annie、伯爵Johnny | 弱水三千 | 唐伯虎Annie / 伯爵Johnny |
-| 856 | O Come O Come Emmanuel-Tommee Profitt | The Birth Of A King | Tommee Profitt |
-| 857 | 二泉映月 | 阿炳全集 | 阿炳 |
-| 858 | 男儿当自强 | 笑傲歌坛 传世经典 | 林子祥 |
-| 859 | 上海滩 | 上海滩 | 叶丽仪 |
-| 860 | 我和你 | 北京2008 奥运会、残奥会开闭幕式主题歌曲专辑 | 刘欢 / Sarah Brightman |
-| 861 | 算你狠 | 绝对收藏 | 陈小春 |
-| 862 | 黄种人 | 黄·锋 | 谢霆锋 |
-| 863 | 时间煮雨(电影《小时代》主题曲)-郁可唯 | 小时代 电影原声带 | 郁可唯 |
-| 864 | Croatian Rhapsody | The Piano Player | Maksim Mrvica |
-| 865 | He's a Pirate | Pirates of the Caribbean: The Curse of the Black Pearl | Klaus Badelt |
-| 866 | Natural-Imagine Dragons | Origins (Deluxe) | Imagine Dragons |
-| 867 | 星月神话 | 女人又一次哭泣 | 金莎 |
-| 868 | 夜上海 | 夜上海精选 | 周璇 |
-| 869 | 带你去旅行 | 带你去旅行 | 校长（张驰） |
-| 870 | 天下第一 | 武侠音乐系列之豪气中天 （截取版） | 麦振鸿 / 罗坚 |
-| 871 | 飘洋过海来看你-文武贝 | 文武贝钢琴改编作品集（2015年全集） | 文武贝 |
-| 872 | 没有你的日子我真的好孤单-韩晶 | 不要用我的爱来伤害我 | 韩晶 |
-| 873 | 给我一个吻-张露 | 群星会 38 张露 (珍藏系列) | 张露 |
-| 874 | '97爱情宣言 | 狼 97黄金自选辑 | 齐秦 |
-| 875 | 东风破-欧阳耀莹 | 欧阳耀莹 Cover合辑 | 欧阳耀莹 |
-| 876 | 外面的世界 | 燃烧爱情（狼之旅） | 齐秦 |
-| 877 | 兄弟情谊-赵季平 | 水浒传 原声音乐 | 赵季平 |
-| 878 | 小酒窝 | JJ陆 | 林俊杰 / 蔡卓妍 |
-| 879 | Past Lives | Drowning | Slushii |
-| 880 | 往事随风 | 痛并快乐着 | 齐秦 |
-| 881 | Go Time | Go Time | Mark Petrie |
-| 882 | Only Love(电视剧《妙手仁心 II》插曲)-Trademark | #Love | Trademark |
-| 883 | 日不落-蔡依林 | 特务J - (Agent J) | 蔡依林 |
-| 884 | 晚秋-毛宁 | 晚秋 | 毛宁 |
-| 885 | 难念的经(1997年TVB版电视剧《天龙八部》片头曲)-周华健 | 电视剧歌曲大全 | 周华健 |
-| 886 | 李香兰-张学友 | Jacky Cheung 15 | 张学友 |
-| 887 | Someone to Stay | Someone to Stay | Vancouver Sleep Clinic |
-| 888 | The Portrait | Titanic: Special Edition | James Horner |
-| 889 | 看见-陈鸿宇、游戏科学、8082Audio | 《黑神话：悟空》游戏音乐精选集 | 陈鸿宇 / 游戏科学 / 8082Audio |
-| 890 | 假如爱有天意-李健 | 李健 | 李健 |
-| 891 | 那年我双手插兜 不知道什么叫做对手 | 那年我双手插兜 不知道什么叫做对手（语录版） | 黑左 / 莎馬淑鳐 / 刘liu创意人 |
-| 892 | 你还欠我一个拥抱 | 很有爱 | 后弦 / Sara |
-| 893 | Strength of a Thousand Men | Archangel | Two Steps From Hell |
-| 894 | 匆匆那年 | 匆匆那年 电影原声带 | 王菲 |
-| 895 | 说好的幸福呢-周杰伦 | 魔杰座 | 周杰伦 |
-| 896 | 存在-雷婷 | 存在 | 雷婷 |
-| 897 | 麻雀-李荣浩 | 麻雀 | 李荣浩 |
-| 898 | 一路 | 匆匆那年 电视原声带 | 白敬亭 / 杨玏 / 杜维瀚 |
-| 899 | Spirit of the Wild | Age of Wonders | BrunuhVille |
-| 900 | 命运 운명 | 풀 하우스 OST (KBS 미니시리즈) | Why |
-| 901 | 青い空に出逢えた(TV Mix) | 中華一番! スペシャルTVオンエアーミックス& ― オリジナル・サウンドトラック | 辻尾有紗 |
-| 902 | 大海~ | Asia | THE JAYWALK |
-| 903 | 男人海洋-周传雄 | 男人.海洋 | 周传雄 |
-| 904 | 映山红-韩红 | 红歌② | 韩红 |
-| 905 | 热爱105°C的你 | 热爱105°C的你 | 阿肆 |
-| 906 | Flavor Of Life | Flavor Of Life | 宇多田ヒカル |
-| 907 | 披着羊皮的狼-刀郎 | 披着羊皮的狼 | 刀郎 |
-| 908 | 我的未来不是梦-张雨生 | 6个朋友 | 张雨生 |
-| 909 | 阳光宅男-周杰伦 | 我很忙 | 周杰伦 |
-| 910 | 我们的纪念-弦子 | 我们的纪念 | 弦子 |
-| 911 | Death Of Titanic | Titanic: Music from the Motion Picture Soundtrack | James Horner |
-| 912 | Lordly (Instrumental Mix)-Feder | Lordly (Instrumental Mix) | Feder |
-| 913 | 最浪漫的事-赵咏华 | 我的爱我的梦我的家 | 赵咏华 |
-| 914 | 孤勇者_凤凰传奇 | 孤勇者 | 凤凰传奇 |
-| 915 | 不如不见 | What's Going On…? | 陈奕迅 |
-| 916 | Distant Memories | Titanic: Music from the Motion Picture Soundtrack | James Horner |
-| 917 | 偏爱 | 破天荒 | 张芸京 |
-| 918 | 爱的代价(The Price of Love 电影《念念》首波宣传曲)-张艾嘉 | 爱的代价 | 张艾嘉 |
-| 919 | 大侠霍元甲(电视剧《大侠霍元甲》主题曲)-叶振棠 | 叶振棠精选全集(珍藏版) | 叶振棠 |
-| 920 | 我们的纪念-徐薇 | 我们的纪念 | 徐薇 |
-| 921 | Diamonds | Diamonds | Rihanna |
-| 922 | 風の住む街（风居住的街道）-磯村由紀子 | 風の住む街 | 磯村由紀子 |
-| 923 | 还有我-任贤齐 | 如果没有你 | 任贤齐 |
-| 924 | 太多(电视剧《穿越时空的爱恋》片头曲)-陈冠蒲 | 就让你走 | 陈冠蒲 |
-| 925 | 绅士-薛之谦 | 绅士 | 薛之谦 |
-| 926 | Je m'appelle Hélène | Hélène | Hélène Rolles |
-| 927 | 我欲成仙 | 西游记后传片头曲 | 刘欢 |
-| 928 | 阿普的思念(写给爷爷的歌)-诺米么Lodmemo | risingstar12.6 | 诺米么Lodmemo |
-| 929 | 新套马杆-乌兰托娅 | 新套马杆 | 乌兰托娅 |
-| 930 | 希望 (国语) | 我是阳光的 | 陈慧琳 |
-| 931 | 双截棍-周杰伦 | 范特西 | 周杰伦 |
-| 932 | 我想当风(电影《抓娃娃》片尾曲)-鹿先森乐队 | 我想当风 | 鹿先森乐队 |
-| 933 | Something Just Like This | Something Just Like This | The Chainsmokers / Coldplay |
-| 934 | 暖暖 (香皂泡DJ版)-香皂泡 | 暖暖 | 香皂泡 |
-| 935 | 探故知-浅影阿、汐音社 | 探故知 | 浅影阿 / 汐音社 |
-| 936 | 玫瑰花的葬礼-许嵩 | 许嵩单曲集 | 许嵩 |
-| 937 | 花海-周杰伦 | 魔杰座 | 周杰伦 |
-| 938 | Children of the Dark | Together Till the End | Mono Inc. / Joachim Witt / Tilo Wolff / Chris Harms |
-| 939 | 極楽浄土 | 約束 -Promise code- | GARNiDELiA |
-| 940 | 作曲家 | 李荣浩 | 李荣浩 |
-| 941 | 辞九门回忆(DJ版) | 未知 | 未知 |
-| 942 | 当爱已成往事(电影《霸王别姬》主题曲)-林忆莲、李宗盛 | 我们的主打歌 | 林忆莲 / 李宗盛 |
-| 943 | 黑色幽默-周杰伦 | Jay | 周杰伦 |
-| 944 | 须尽欢(正式授权版)-要不要买菜 | 须尽欢 | 要不要买菜 |
-| 945 | 盗将行-花粥、马雨阳 | 粥请客（二） | 花粥 / 马雨阳 |
-| 946 | 诺言 (正式版)-海来阿木 | 诺言 (正式版) | 海来阿木 |
-| 947 | Maga-Such a Whore（Maga remix）-Maga | Such a Whore | Maga |
-| 948 | 闯将令-香港中乐团 于会咏 胡登跳 | 功夫 电影原声大碟 | 香港中乐团 / 于会咏 / 胡登跳 |
-| 949 | 黑暗中的舞者 | 寂静的天空 | 黛青塔娜 / HAYA乐团 |
-| 950 | 亲爱的旅人啊-周深 | 亲爱的旅人啊《千与千寻》（Cover 木村弓） | 周深 |
-| 951 | 銀の龍の背に乗って | 銀の龍の背に乗って | 中島みゆき |
-| 952 | She Is My Sin-Nightwish | Tales from the Elvenpath | Nightwish |
-| 953 | To Ramona | The Complete Album Collection Vol.1 | Bob Dylan |
-| 954 | Azul | Acoustik Guitar | John H. Clarke |
-| 955 | 痴情冢（完整版）-吴严武 | 痴情冢（完整版） | 吴严武 |
-| 956 | Opening | 少林足球 电影原声带 | 黄英华 |
-| 957 | Natural-Imagine Dragons | Origins (Deluxe) | Imagine Dragons |
-| 958 | Feel Me-Selena Gomez | Feel Me | Selena Gomez |
-| 959 | Hummell Gets The Rockets | The Rock (Original Motion Picture Score) | Nick Glennie-Smith /Harry Gregson-Williams |
-| 960 | 星の下での邂逅-赵大鼾 | 星の下での邂逅 | 赵大鼾 |
-| 961 | Impossible-Two Steps From Hell | Unleashed | Two Steps From Hell |
-| 962 | 爱是你我(Live)-徐子尧、刀郎 | 爱是你我 | 徐子尧、刀郎 |
-| 963 | Love From Me-Johnson Rodgie | Love From Me | Johnson Rodgie |
-| 964 | 猜不透 | 我爱上的 | 丁当 |
-| 965 | Samba-Ludovico Einaudi | I Giorni | Ludovico Einaudi |
-| 966 | Håll Om Mig-Nanne Grönvall | Melodifestivalen 1958-2013 | Nanne Grönvall |
-| 967 | 难却 | 难却 | 平生不晚 |
-| 968 | Until You-Shayne Ward | Breathless | Shayne Ward |
-| 969 | 梦醒时分-杨钰莹 | 我有一段情 | 杨钰莹 |
-| 970 | 王招君 (你看你拉住我的模样)(《寻汉计》电影推广曲)-任素汐 | 王招君 (你看你拉住我的模样) | 任素汐 |
-| 971 | Old Threads-Deep East Music | Vintage Sunshine | Deep East Music |
-| 972 | 甜甜的-周杰伦 | 我很忙 | 周杰伦 |
-| 973 | Not Angry-Chris James | Not Angry | Chris James |
-| 974 | 萤火之森-CMJ | 萤火之森 | CMJ |
-| 975 | 万疆-李玉刚 | 万疆 | 李玉刚 |
-| 976 | 日不落(温柔抒情版)-藤柒吖 | 日不落 | 藤柒吖 |
-| 977 | 友谊天长地久-杨钰莹、毛宁 | 快乐时光（12）世界名歌精选（一） | 杨钰莹 / 毛宁 |
-| 978 | 珊瑚海-周杰伦、Lara梁心颐 | 十一月的萧邦 | 周杰伦 / Lara梁心颐 |
-| 979 | Closer-The Chainsmokers、Halsey | Closer | The Chainsmokers / Halsey |
-| 980 | 慢慢喜欢你-莫文蔚 | 我们在中场相遇 | 莫文蔚 |
-| 981 | Opening Credits-Hans Zimmer | Call of Duty: Modern Warfare 2 OST | Hans Zimmer |
-| 982 | 青花瓷-Simyee陈芯怡 | 青花瓷 (粤语版) | Simyee陈芯怡 |
-| 983 | 茉莉花(江苏民歌)-龚琳娜 | 走西口 | 龚琳娜 |
-| 984 | 沈园外 (DJ版)-阿YueYue、戾格、小田音乐社 | 沈园外 | 阿YueYue / 戾格 / 小田音乐社 |
-| 985 | 棉花糖-至上励合 | 降临 | 至上励合 |
-| 986 | Samsara-Tungevaag & Raaban | Club Sounds Vol.73 | Tungevaag & Raaban |
-| 987 | Dream-Priscilla Ahn | A Good Day | Priscilla Ahn |
-| 988 | 今天你要嫁给我(Marry Me Today)-蔡依林、陶喆 | 太美丽 | 蔡依林 / 陶喆 |
-| 989 | The X-Files (Original Version)-Mark Snow | The X Files? | Mark Snow |
-| 990 | 蓝色土耳其-周传雄 | 蓝色土耳其 | 周传雄 |
-| 991 | BOOM-Tiësto / Sevenn | BOOM | Tiësto / Sevenn |
-| 992 | 初识太极 | 太极张三丰 电影原声带 | 胡伟立 |
-| 993 | At Anchor | The Airship | Port Blue |
-| 994 | 以父之名-周杰伦 | 叶惠美 | 周杰伦 |
-| 995 | 愿得一人心-李行亮 | 愿得一人心 | 李行亮 |
-| 996 | 青花-周传雄 | 蓝色土耳其 | 周传雄 |
-| 997 | 难却 (DJ版0.85x|待上浓妆好戏开场) | 难却 | 平生不晚 |
-| 998 | 我落泪情绪零碎-周杰伦 | 跨时代 | 周杰伦 |
-| 999 | 同桌的你(电影《同桌的你》片尾主题曲)-胡夏 | 同桌的你 | 胡夏 |
-| 1000 | 悬溺-葛东琪 | 第二街区 | 葛东琪 |
-| 1001 | 我要你(电影《驴得水》主题曲)-任素汐 | 我要你 | 任素汐 |
-| 1002 | 遇上你是我的缘-央金兰泽 | 爱琴海 | 央金兰泽 |
-| 1003 | Special Ops-Silver Screen | Under Siege | Silver Screen |
-| 1004 | Frontier-Doctor Vox | Level Up | Doctor Vox |
-| 1005 | 芦苇飞（哈市DJ小鹏2024）-泡芙芙Scarlett | 芦苇飞（哈市DJ小鹏2024） | 泡芙芙Scarlett |
-| 1006 | Electric Romeo | Themes for Orchestra and Choir 2 - Abbey Road | Immediate Music |
-| 1007 | 賭神 | 赌神 电影原声 | 卢冠廷 |
-| 1008 | 那盏茶 (新编版)-金志文 | 那盏茶 (新编版) | 金志文 |
-| 1009 | 下雨天-南拳妈妈 | 优の良曲 南搞小孩 | 南拳妈妈 |
-| 1010 | 姑娘别哭泣（弹唱版）-柯柯柯啊 | 姑娘别哭泣 | 柯柯柯啊 |
-| 1011 | 美酒加咖啡-邓丽君 | 花样年华 | 邓丽君 |
-| 1012 | 真心英雄 (Live)-纵贯线 | Live in Taipei 出发/终点站 | 纵贯线 |
-| 1013 | 秘密-卡洛儿 | 秘密 | 卡洛儿 |
-| 1014 | Time (Official)-MKJ | Time After Time | MKJ |
-| 1015 | 琴师-音频怪物 | 老妖的奇异之旅 | 音频怪物 |
-| 1016 | 我的地盘-周杰伦 | 七里香 | 周杰伦 |
-| 1017 | 但愿人长久-邓丽君 | 但愿人长久 15周年纪念集 | 邓丽君 |
-| 1018 | The Next Episode | The Next Episode | Dr. Dre / Snoop Dogg / Kurupt / Nate Dogg |
-| 1019 | 会呼吸的痛-梁静茹 | 崇拜 | 梁静茹 |
-| 1020 | 纸短情长 (完整版)-烟把儿 | 纸短情长 | 烟把儿 |
-| 1021 | 你潇洒我漂亮-韩宝仪 | 台湾福建 畅销金曲沙龙镭射效果音乐 | 韩宝仪 |
-| 1022 | 驼铃-刀郎 | 披着羊皮的狼 | 刀郎 |
-| 1023 | 爱要坦荡荡 (Live)-丁丁 | 《中国好声音》2012跨年演唱会 | 丁丁 |
-| 1024 | Italia e voi（Orginal Mix）-HSHK | Italia e voi | HSHK / 贰皮 / VodKa / Pnan |
-| 1025 | かごめと犬夜叉 | TVアニメーション「犬夜叉」オリジナルサウンドトラックアルバム「犬夜叉 音楽篇」 | 和田薫 |
-| 1026 | Rather Be(宁愿)-Clean Bandit、Jess Glynne | Rather Be | Clean Bandit / Jess Glynne |
-| 1027 | 琵琶语-林海 | 林海影视配乐精选 | 林海 |
-| 1028 | 비오는 소리 (Intro)下雨的声音-July | To Heaven | July |
-| 1029 | 北国之春-邓丽君 | 邓丽君 纪念特别专辑 第二辑 | 邓丽君 |
-| 1030 | アシタカせっ記 (The Legend of Ashitaka)-久石让 | もののけ姫 イメージアルバム | 久石让 (ひさいし じょう) |
-| 1031 | Past Lives-Jasper、Martin Arteta | Past Lives | Jasper / Martin Arteta / 11:11 Music Group |
-| 1032 | 我们的爱-F.I.R. | 同名专辑 | F.I.R. |
-| 1033 | K歌之王-陈奕迅 | 打得火热 | 陈奕迅 |
-| 1034 | Winter Without You-Gloria Kim | Winter Without You | Gloria Kim |
-| 1035 | 泪桥-伍佰 | 泪桥 | 伍佰 & China Blue |
-| 1036 | 喀什噶尔胡杨-刀郎 | 喀什噶尔胡杨 | 刀郎 |
-| 1037 | 成全(电视剧《梦想成真》片头曲)-刘若英 | 年华 | 刘若英 |
-| 1038 | Run Me Out-Zola Jesus | How to Get Away with Murder | Zola Jesus |
-| 1039 | Pilgrimage-Jannik | Pilgrimage Epic Orchestral | Jannik |
-| 1040 | 青花瓷 | 再醉一次.精选二 | 刘芳 |
-| 1041 | 情人-刀郎 | 2002年的第一场雪 | 刀郎 |
-| 1042 | 云宫迅音（Black Myth：WuKong）-游戏科学 | 黑神话：悟空（Black Myth：WuKong） | 游戏科学 |
-| 1043 | We No Speak Americano(UK Radio Edit)-Yolanda Be Cool | We No Speak Americano | Yolanda Be Cool |
-| 1044 | 门楼-赵季平 | 大宅门 音乐专辑 | 赵季平 |
-| 1045 | 桔梗谣-卢爱兰 | 朝鲜族民歌 《桔梗谣 . 道拉基》中国音乐地图 听见吉林 | 卢爱兰 |
-| 1046 | 爱的飞行日记-周杰伦、杨瑞代 | 跨时代 | 周杰伦 / 杨瑞代 |
-| 1047 | Just the Way You Are-Bruno Mars | The Brit Awards Album 2011 | Bruno Mars |
-| 1048 | 关山月-路南 | 关山月 | 路南 |
-| 1049 | 那盏茶-金志文 | 热门华语149 | 金志文 |
-| 1050 | 荷塘月色-凤凰传奇 | 我从草原来 新歌+精选 | 凤凰传奇 |
-| 1051 | 芦苇荡(电影《大话西游》插曲)-赵季平 | 热门华语20 | 赵季平 |
-| 1052 | 友谊天长地久-黑鸭子 | 伴你二十年特辑 黑鸭子圣诞经典 | 黑鸭子 |
-| 1053 | Deflagration-Silver Screen | Under Siege | Silver Screen |
-| 1054 | The Boys | 'The Boys' The 3rd Album | 少女时代 |
-| 1055 | 万物生 (国语)-萨顶顶 | 万物生 | 萨顶顶 |
-| 1056 | 我用什么把你留住-福禄寿FloruitShow | 我用什么把你留住 | 福禄寿FloruitShow |
-| 1057 | 春不晚-李常超 (Lao乾妈) | 春不晚 | 李常超 (Lao乾妈) |
-| 1058 | 退后-周杰伦 | 依然范特西 | 周杰伦 |
-| 1059 | 黄金甲-周杰伦 | 黄金甲 | 周杰伦 |
-| 1060 | 须尽欢(热播女声版)-糯米Nomi、余子林 | 须尽欢 | 糯米Nomi / 余子林 |
-| 1061 | 弱水三千 (0.9x版)-阮言Ruany | 弱水三千 | 阮言Ruany |
-| 1062 | What Do You Mean?-Justin Bieber | What Do You Mean? | Justin Bieber |
-| 1063 | Wicked Wonderland (Radio Edit)-Martin Tungevaag | Wicked Wonderland | Martin Tungevaag |
-| 1064 | 幽默-胡伟立 | 九品芝麻官之白面包青天 电影原声 | 胡伟立 |
-| 1065 | 半岛铁盒-周杰伦 | 八度空间 | 周杰伦 |
-| 1066 | 不将就(电影《何以笙箫默》片尾主题曲)-李荣浩 | 有理想 | 李荣浩 |
-| 1067 | Alone-Alan Walker | Alone | Alan Walker |
-| 1068 | Time Back-Bad Style | 最新热歌慢摇63 | Bad Style |
-| 1069 | Numb Encore | Look Out For Detox | Dr. Dre / 50 Cent / JAY-Z / Eminem / Linkin Park |
-| 1070 | Star Sky-Two Steps From Hell | Battlecry | Two Steps From Hell |
-| 1071 | Oceanside | Melody Lane | Lainey Lou |
-| 1072 | One Day In Spring | One Day In Spring | Bandari |
-| 1073 | 明明就-周杰伦 | 十二新作 | 周杰伦 |
-| 1074 | Deadwood-Really Slow Motion | Deadwood | Really Slow Motion |
-| 1075 | Promises | Promises | Ryn Weaver |
-| 1076 | 我知道-By2 | Twins | By2 |
-| 1077 | Between Worlds | X I I | Roger Subirana |
-| 1078 | Dream It Possible | Dream It Possible | Delacey |
-| 1079 | 桔梗谣-金栄実 | 伽倻琴演奏《与你一起》 | 金栄実 |
-| 1080 | 桔梗谣-이금미 | Korea: Folk Songs I - Songs Of Kyonggido District | 이금미 |
-| 1081 | Simon Birch | The Bucket List (Original Motion Picture Soundtrack) | Marc Shaiman |
-| 1082 | Firework | Teenage Dream | Katy Perry |
-| 1083 | Everything at Once | Two | Lenka |
-| 1084 | 口弦-妙子 | 独家爱唱Ⅲ | 妙子 |
-| 1085 | 可能否-腾格尔 | 可能否 | 腾格尔 |
-| 1086 | Murder In My Mind-Kordhell | Murder In My Mind | Kordhell |
-| 1087 | 秦颂(The Emperor's Song / 电影《秦颂》片尾曲)-赵季平 | 秦颂 | 赵季平 |
-| 1088 | 敢问路在何方（黑神话：悟空）-黑神话：悟空、Benjamin·Scott、杨洪基 | 《黑神话：悟空》游戏原声带 | 黑神话：悟空 / Benjamin·Scott / 杨洪基 |
-| 1089 | 一千个伤心的理由-张学友 | 刻骨铭心 | 张学友 |
-| 1090 | 在你的身边 (0.8x)-慢热的气球 | 在你的身边 (0.8x) | 慢热的气球 |
-| 1091 | Once Upon a Time in America: Deborah's Theme-Ennio Morricone | The Grandmaster (Original Score) | Ennio Morricone |
-| 1092 | 童年 (童声版)-宋小睿 | 宋小睿的电台 | 宋小睿 |
-| 1093 | Morsmordre-Crazy Donkey | Morsmordre | Crazy Donkey |
-| 1094 | 旅行的意义(TRAVEL IS MEANINGFUL) | 渺渺 电影原声 | 陈绮贞 |
-| 1095 | 空 (TV Mix) | 中華一番! スペシャルTVオンエアーミックス& ― オリジナル・サウンドトラック | 大黒摩季 |
-| 1096 | 模特 | 模特 | 李荣浩 |
-| 1097 | FourFiveSeconds | FourFiveSeconds | Rihanna / Kanye West / Paul McCartney |
-| 1098 | Psycho, Pt. 2-Russ | Psycho, Pt. 2 | Russ |
-| 1099 | Anacreon-Bear McCreary | Foundation: Season 1 (Apple TV+ Original Series Soundtrack) | Bear McCreary |
-| 1100 | 风居住的街道（Piano ver） (翻自 磯村由紀子）-饭碗的彼岸 | Piano Cover | 饭碗的彼岸 |
-| 1101 | 爱转角 | Best Show | 罗志祥 |
-| 1102 | 须尽欢 (0.8x)-郑浩 | 须尽欢 | 郑浩 |
-| 1103 | Sing You To Sleep-Matt Cab | Sing You To Sleep | Matt Cab |
-| 1104 | 我真的受伤了(电影《Delete爱人》插曲)-王菀之 | Audiophile Compilations | 王菀之 |
-| 1105 | Like That-Bea Miller | Chapter Two: Red | Bea Miller |
-| 1106 | Take Me Home Country Roads-John Denver | Take Me Home: The John Denver Story | John Denver |
-| 1107 | 江湖笑(张纪中版《神雕侠侣》片尾曲)-周华健 | 雨人 | 周华健 |
-| 1108 | Maps | Maps | Maroon 5 |
-| 1109 | 寂寞沙洲冷-周传雄 | 星空下的传说 | 周传雄 |
-| 1110 | One Match-Sarah Harmer | oh little fire | Sarah Harmer |
-| 1111 | 半生雪-七叔-叶泽浩 | 半生雪 | 七叔-叶泽浩 |
-| 1112 | MR.TAXI(Korean ver.) | 'The Boys' The 3rd Album | 少女时代 |
-| 1113 | Gentle-Isaac Shepard | Deep Joy | Isaac Shepard |
-| 1114 | 故人泪-麦小兜 | 故人泪 | 麦小兜 |
-| 1115 | May It Be-Bandari | MistyLand | Bandari |
-| 1116 | 龙拳-周杰伦 | 八度空间 | 周杰伦 |
-| 1117 | 秘密-王珺 | 一尘不染 | 王珺 |
-| 1118 | 赤伶-李玉刚 | 赤伶 | 李玉刚 |
-| 1119 | My Songs Know What You Did In The Dark (Light Em Up) (2 Chainz Remix) | My Songs Know What You Did In The Dark (Light Em Up) | Fall Out Boy |
-| 1120 | 一生最爱的人-伍佰 | 白鸽 | 伍佰 & China Blue |
-| 1121 | Emerald-Ariel | Elan | Ariel |
-| 1122 | River Flows In You | Tales Of Dusk And Dawn Chapter II | Various Artists |
-| 1123 | Roar | Roar | Katy Perry |
-| 1124 | 同桌的你-老狼 | 龙凤金歌榜 | 老狼 |
-| 1125 | Just Blue-Space | Just Blue | Space |
-| 1126 | Secrets AMFB Onerepublic | Time Machine (Part 1) | Bryson Andres |
-| 1127 | 止战之殇-周杰伦 | 七里香 | 周杰伦 |
-| 1128 | 弱水三千 (阮言版) | 弱水三千 (阮言版) | 阮言Ruany |
-| 1129 | 一路向北-周杰伦 | J III MP3 Player | 周杰伦 |
-| 1130 | 纸短情长-花粥 | 纸短情长 | 花粥 |
-| 1131 | Sign-DEAMN | Sign | DEAMN |
-| 1132 | 当爱已成往事-张国荣 | 最红 | 张国荣 |
-| 1133 | Titanium-David Guetta / Sia | Best Of... | David Guetta / Sia |
-| 1134 | The Telephone Box | The Magic Empire | Uniform Motion |
-| 1135 | 探故知 (DJlucky小阳版)-浅影阿 | 探故知 | 浅影阿 |
-| 1136 | 在你的身边-盛哲 | 在你的身边 | 盛哲 |
-| 1137 | Why-Sabrina Carpenter | Why | Sabrina Carpenter |
-| 1138 | Sunrise | waiting for the light | Catie Mckinney |
-| 1139 | Walk on By-Noosa | Wonderland | Noosa |
-| 1140 | 春庭雪-邓寓君(等什么君) | 春庭雪 | 邓寓君(等什么君) |
-| 1141 | Shiver-skel | Shiver | skel |
-| 1142 | 映山红-刀郎 | 红色经典 | 刀郎 |
-| 1143 | Liberators-Epic Score | Vengeance - ES033 | Epic Score |
-| 1144 | Dismantle-Peter Sandberg | Dismantle | Peter Sandberg |
-| 1145 | 小宇-张震岳 | OK | 张震岳 |
-| 1146 | 彩虹-周杰伦 | 我很忙 | 周杰伦 |
-| 1147 | Older-Sasha Alex Sloan | Older | Sasha Alex Sloan |
-| 1148 | Radius-Hi-Finesse | Axiom | Hi-Finesse |
-| 1149 | The Final Countdown | The Final Countdown: The Best Of Europe | Europe |
-| 1150 | 世界第一等-刘德华 | 爱在刻骨铭心时 | 刘德华 |
-| 1151 | 春庭雪（0.8x_DJ小瑞） | 春庭雪 | 小瑞 |
-| 1152 | 友谊天长地久-亚洲天使童声合唱团 | 天使在唱歌 | 亚洲天使童声合唱团 |
-| 1153 | 上海滩(无线电视剧《上海滩》主题曲) | 上海滩 | 叶丽仪 |
-| 1154 | Hyacinth-July | In Love | July |
-| 1155 | 我们的纪念-徐薇 | 我们的纪念 | 徐薇 |
-| 1156 | 遺憾-陈洁仪 | 重譯 陳潔儀.重奏 | 陈洁仪 |
-| 1157 | 须尽欢-郑浩 | 须尽欢 | 郑浩 |
-| 1158 | So Far Away(遥不可及) | So Far Away | Martin Garrix / David Guetta / Jamie Scott / Romy Dya |
-| 1159 | One More Light(又一道光芒)-Linkin Park | One More Light | Linkin Park |
-| 1160 | 敢问路在何方-刀郎 | 电视剧新西游记主题曲 | 刀郎 |
-| 1161 | 时を越えて かごめ | 犬夜叉 音楽撰集 | 和田薫 |
-| 1162 | Lovin' You On My Mind-Josh Turner | Haywire (Deluxe Edition) | Josh Turner |
-| 1163 | 隐形的翅膀 (Live)-腾格尔 | 聚划算99划算盛典Live | 腾格尔 |
-| 1164 | The Party Troll-D1ofaquavibe | The Party Troll | D1ofaquavibe |
-| 1165 | 有形的翅膀-张韶涵 | 有形的翅膀 | 张韶涵 |
-| 1166 | Novera-Dark Winter Music | Epic World Volume2 Return 归来(2014) | Dark Winter Music |
-| 1167 | SCARSONG-flash8 | 最新热歌慢摇3 | flash8 |
-| 1168 | Concerto No. 4 in F minor, Op. 8, RV 297, "L'inverno" (Winter): II. Largo | The Four Seasons: The Vivaldi Album | Anne Akiko Meyers / English Chamber Orchestra / David Lockington |
-| 1169 | 光阴的故事(Live)-纵贯线 | Live in Taipei 出发/终点站 | 纵贯线 |
-| 1170 | Somewhere | Somewhere | July |
-| 1171 | If We Ever Broke Up-Mae Stephens | If We Ever Broke Up | Mae Stephens |
-| 1172 | 东风破-刘芳 | 再醉一次 | 刘芳 |
-| 1173 | Close Eyes (Slowed + Reverb)-DVRST | Close Eyes (Slowed + Reverb) | DVRST |
-| 1174 | 别再闹了(电影《来电狂响》暖冬主题曲)-毛不易 | 别再闹了 | 毛不易 |
-| 1175 | 月亮代表我的心-张国荣 | Miss You Much, Leslie | 张国荣 |
-| 1176 | Look4You-Alberto Ciccarini | Look4You | Alberto Ciccarini |
-| 1177 | 北国の春-木村好夫 | 木村好夫-ギター演歌名曲全集2 | 木村好夫 |
-| 1178 | 那些花儿(电影《那时花开》片尾曲)-朴树 | 我去2000年 | 朴树 |
-| 1179 | 等你下课 (with 杨瑞代)-周杰伦 | 等你下课 | 周杰伦 |
-| 1180 | 不得不爱-潘玮柏、弦子 | 夏日撒糖情歌 | 潘玮柏 / 弦子 |
-| 1181 | Future Funk-Varien | Pick Your Poison Vol. 01 | Varien |
-| 1182 | Balenciaga-T3nzu | Balenciaga | T3nzu |
-| 1183 | cocoon-林ゆうき | 「トライアングル」オリジナル・サウンドトラック | 林ゆうき |
-| 1184 | A Quiet Departure-Josh Leake | Benjamin | Josh Leake |
-| 1185 | A Mozart Reincarnated-Ennio Morricone | La Leggenda del Pianista Sull'oceano | Ennio Morricone |
-| 1186 | Best Moments (feat. Kondor)-Blazo | Alone Journey | Blazo |
-| 1187 | As It Was-PREP | As It Was | PREP |
-| 1188 | 舞女泪-韩宝仪 | 怀念金曲 | 韩宝仪 |
-| 1189 | 道别-陈光荣 | 无间道Ⅲ 终极无间 | 陈光荣 |
-| 1190 | Becoming a Legend-John Dreamer | Becoming a Legend - Single | John Dreamer |
-| 1191 | 下一站天后(电影《下一站天后》主题曲)-Twins | 我们相爱6年(新曲+精选) | Twins |
-| 1192 | Beloved-Dan Gibson | Native Harmony | Dan Gibson |
-| 1193 | 手写的从前-周杰伦 | 哎呦，不错哦 | 周杰伦 |
-| 1194 | 夏日之梦-傅许 | 夏日之梦 | 傅许 |
-| 1195 | 明天会更好-群星 | 明天会更好 | 群星 |
-| 1196 | 返璞归真-胡伟立 | 太极张三丰 电影原声带 | 胡伟立 |
-| 1197 | 须尽欢-柯柯柯啊 | 须尽欢 | 柯柯柯啊 |
-| 1198 | 套马杆-乌兰托娅 | 我要去西藏 | 乌兰托娅 |
-| 1199 | 我的楼兰-云朵 | 倔强 | 云朵 |
-| 1200 | 全是爱-凤凰传奇 | 最炫民族风 | 凤凰传奇 |
-| 1201 | 弱水三千 (0.8x DJ苏熠鸣) | 弱水三千 (DJ苏熠鸣版) | 苏熠鸣 |
-| 1202 | 我怀念的-孙燕姿 | 逆光 - (Against The Light) | 孙燕姿 |
-| 1203 | Brotherhood-John Dreamer | Brotherhood | John Dreamer |
-| 1204 | 我们的纪念-李雅微 | 我们的纪念 | 李雅微 |
-| 1205 | 昨夜星辰-高胜美 | 旧情绵绵(珍藏版3) | 高胜美 |
-| 1206 | 爱在西元前-周杰伦 | 范特西 | 周杰伦 |
-| 1207 | Hello Zepp-Charlie Clouser | Saw (Original Motion Picture Soundtrack) | Charlie Clouser |
-| 1208 | 晚秋-毛宁 | 二十世纪原创经典典藏 龙凤金歌榜 | 毛宁 |
-| 1209 | Mind Heist(电影《盗梦空间》预告片配乐) | Inception Trailer | Zack Hemsey |
-| 1210 | RAVE-Dxrk ダーク | RAVE | Dxrk ダーク |
-| 1211 | Golden Key-Isgaard | Golden Key [#2] | Isgaard |
-| 1212 | Uptown Funk-Mark Ronson、Bruno Mars | Uptown Funk | Mark Ronson / Bruno Mars |
-| 1213 | Koko-Ariel | Koko | Ariel |
-| 1214 | Anatomy | Anatomy | DJRUSTAM / FIZO FAOUEZ |
-| 1215 | 爱的初体验-张震岳 | 这个下午很无聊 | 张震岳 |
-| 1216 | 苏慕遮-张晓棠 | 苏幕遮 | 张晓棠 |
-| 1217 | 新鸳鸯蝴蝶梦(电视剧《包青天》片尾曲)-黄安 | 新鸳鸯蝴蝶梦 | 黄安 |
-| 1218 | 万物生 (梵语)-萨顶顶 | 万物生 | 萨顶顶 |
-| 1219 | Eye of the Tiger-Survivor | Eye Of The Tiger | Survivor |
-| 1220 | 甜蜜蜜(Sweet)-邓丽君 | 宝丽金经典中文金曲 | 邓丽君 |
-| 1221 | 遗憾(新加坡电视剧《实况剧场》主题曲)-许美静 | 遗憾 | 许美静 |
-| 1222 | Famous-Ivy Adara | Famous | Ivy Adara |
-| 1223 | 耍猴儿(百鬼夜行) (唢呐版)-Harry来了 | 未知 | Harry来了 |
-| 1224 | 丁香花-唐磊 | 丁香花 | 唐磊 |
-| 1225 | 无问(电影《无问西东》宣传曲)-毛不易 | 无问 | 毛不易 |
-| 1226 | 1901-Birdy | Birdy (Deluxe Version) | Birdy |
-| 1227 | 童年-叶蒨文 | Inside Out | 叶蒨文 |
-| 1228 | 2002 (Acoustic)-Amber Leigh Irish | Unplugged Acoustic, Vol. 2 | Amber Leigh Irish |
-| 1229 | 水星记-郭顶 | 飞行器的执行周期 | 郭顶 |
-| 1230 | golden hour-JVKE | this is what ____ feels like (Vol. 1-4) | JVKE |
-| 1231 | The Black Rose-Joanie Madden | Celtic Twilight 2 | Joanie Madden |
-| 1232 | My Sunset (Original Mix)-Feint | Feint EP2 | Feint |
-| 1233 | 雨空-α·Pav | Colors | α·Pav |
-| 1234 | One Day-Matisyahu | One Day | Matisyahu |
-| 1235 | 白色风车-周杰伦 | 依然范特西 | 周杰伦 |
-| 1236 | 兰花草-叶蒨文 | Inside Out | 叶蒨文 |
-| 1237 | Tuesday-Burak Yeter Danelle | Dance 2017 - Armada Music | Burak Yeter / Danelle |
-| 1238 | 红玫瑰-陈奕迅 | 认了吧 | 陈奕迅 |
-| 1239 | Welcome to Jurassic World(电影《侏罗纪世界》配乐)-Michael Giacchino | Jurassic World (Original Motion Picture Soundtrack)- (侏罗纪世界) | Michael Giacchino |
-| 1240 | PDD洪荒之力-Hoaprox | #Lov3 #Ngẫu Hứng | Hoaprox |
-| 1241 | Because I Love You-Shakin' Stevens | Strawberry Love | Shakin' Stevens |
-| 1242 | 飘洋过海来看你（钢琴唯美版） | 李宗盛经典金曲钢琴版 | QQ音乐·助眠减压俱乐部 |
-| 1243 | 告白之夜（纯音乐）-CMJ | 告白の夜 | CMJ |
-| 1244 | 爱你一万年-伍佰 | 爱你伍佰年 | 伍佰 & China Blue |
-| 1245 | 青丝-时光胶囊 | 记忆给他的礼物 | 时光胶囊 |
-| 1246 | 匆匆那年 (纯音乐)-梁翘柏 | 匆匆那年 电影原声带 | 梁翘柏 |
-| 1247 | 兰亭序-吴紫涵 | 情动心弦 | 吴紫涵 |
-| 1248 | 往事只能回味-韩宝仪 | 旧情绵绵 | 韩宝仪 |
-| 1249 | Ghost Bride Prelude-Nate Connelly | 僵尸 电影原声大碟 | Nate Connelly |
-| 1250 | You-Approaching Nirvana | Blocking the Sky Redux | Approaching Nirvana |
-| 1251 | Whisper Of Hope (Main)-Gothic Storm | Epic Emotional Piano | Gothic Storm |
-| 1252 | The Imperial March(帝国进行曲)-John Williams | Music from the Star Wars Saga- (星球大战) | John Williams |
-| 1253 | Young Hearts-Dirk Reichardt | Kokowääh 2 (Original Motion Picture Soundtrack) | Dirk Reichardt |
-| 1254 | James Bond Theme-John Barry Monty Norman | Dr. No (Original Motion Picture Soundtrack) | John Barry / Monty Norman |
-| 1255 | 轨迹-周杰伦 | 寻找周杰伦 | 周杰伦 |
-| 1256 | 友情岁月-陈小春 | 夜生活 | 陈小春 |
-| 1257 | Welcome To New York-Taylor Swift | reputation Stadium Tour Surprise Song Playlist | Taylor Swift |
-| 1258 | 铁血丹心(1983年TVB版电视剧《射雕英雄传之铁血丹心》主题曲)-罗文、甄妮 | 射雕英雄传 | 罗文 / 甄妮 |
-| 1259 | A Little Bit Broken-Spritely | A Little Bit Broken | Spritely |
-| 1260 | メインテーマ「永遠の一瞬」（主题「永恒的一瞬」）-伊藤賢治 | この青空に約束をー~ようこそつぐみ寮へ~Piano Stories | 伊藤賢治 |
-| 1261 | 潮鳴り-折戸伸治 | CLANNAD ORIGINAL SOUNDTRACK | 折戸伸治 |
-| 1262 | The Pink Panther Theme-Henry Mancini | In the Pink | Henry Mancini |
-| 1263 | 白いスーツのテーマ(白色西装主题曲)-市川淳 | TBS系 金曜ドラマ うぬぼれ刑事 オリジナル・サウンドトラック | 市川淳 |
-| 1264 | 爱是你我-刀郎、云朵、王翰仪 | 谢谢你 | 刀郎、云朵、王翰仪 |
-| 1265 | 穿越时空的爱恋-CMJ | 穿越时空的爱恋 | CMJ |
-| 1266 | 红色高跟鞋（温柔版）-藤柒吖 | 红色高跟鞋 | 藤柒吖 |
-| 1267 | 像我这样的人-毛不易 | 平凡的一天 | 毛不易 |
-| 1268 | 北国の春(北国之春)-渥美二郎 | 全日傳 砂金之卷+鉑環之卷 | 渥美二郎 |
-| 1269 | Dusk Till Dawn | Piano Acoustic Covers Vol 2 | Kurt Hugo Schneider / Kirsten Collins / Blake Rose |
-| 1270 | Dreamland-Liquid Mind | Liquid Mind XI: Deep Sleep | Liquid Mind |
-| 1271 | 月亮之上-凤凰传奇 | 月亮之上 | 凤凰传奇 |
-| 1272 | 浮光 (The History)-Jannik | 浮光 (The History) | Jannik |
-| 1273 | Criminals-F.O.O.L | Revenger | F.O.O.L |
-| 1274 | 黄昏-周传雄 | Transfer | 周传雄 |
-| 1275 | P.I.M.P-TangTian | P.I.M.P | TangTian |
-| 1276 | 射雕英雄传(电影《射雕英雄传之东成西就》片尾曲)-林穆 | 笑傲歌坛 传世经典 | 林穆 |
-| 1277 | 赤伶-是二智呀 | 赤伶（民谣版） | 是二智呀 |
-| 1278 | Halloween Theme - Main Title | Greatest Hits | John Carpenter |
-| 1279 | 王进打高俅-赵季平 | 水浒传 原声音乐 | 赵季平 |
-| 1280 | 平凡的一天-毛不易 | 平凡的一天 | 毛不易 |
-| 1281 | きっとまたいつか（album version）(午后柠檬树下的阳光)-DEPAPEPE | Ciao!Bravo!! | DEPAPEPE |
-| 1282 | 七月上-Jam | 阿敬的单曲集 | Jam |
-| 1283 | 梦醒时分(电视剧《1989一念间》插曲)-陈淑桦 | 1989一念间 电视原声带 | 陈淑桦 |
-| 1284 | 无名的人(电影《雄狮少年》主题曲)-毛不易 | 无名的人 | 毛不易 |
-| 1285 | 流浪者之歌-Budapest Festival Orchestra 诹访内晶子 | 惠威试音专用Ⅱ | Budapest Festival Orchestra / 诹访内晶子 |
-| 1286 | 恨爱交加-麦振鸿 | 天地传说之创世纪乐章 | 麦振鸿 |
-| 1287 | 最长的电影-周杰伦 | 我很忙 | 周杰伦 |
-| 1288 | Payphone-Maroon 5、Wiz Khalifa | Overexposed | Maroon 5 / Wiz Khalifa |
-| 1289 | 虞兮叹-闻人听書_ | 虞兮叹 | 闻人听書_ |
-| 1290 | 淘汰-陈奕迅 | 认了吧 | 陈奕迅 |
-| 1291 | 消愁-毛不易 | 平凡的一天 | 毛不易 |
-| 1292 | 高山流水-王昌元 | 中国古筝名家名曲——中国民族器乐精品系列 | 王昌元 |
-| 1293 | 美丽拍挡-胡伟立 | 国产凌凌漆 | 胡伟立 |
-| 1294 | Polska-Sava | Aire | Sava |
-| 1295 | 乡间的小路-北京天使合唱团 | 我的快乐天堂 | 北京天使合唱团 |
-| 1296 | 我是如此相信-周杰伦 | 我是如此相信 | 周杰伦 |
-| 1297 | Dehors(外面)-JORDANN | Dehors | JORDANN |
-| 1298 | Curtain-凌晨一点的莱茵猫 | Curtain falls | 凌晨一点的莱茵猫 |
-| 1299 | 奢香夫人-凤凰传奇 | 最炫民族风 | 凤凰传奇 |
-| 1300 | 金三角 (恐怖纯音乐) | 金三角（恐怖纯音乐） | R̶ᴇ̶ɢ̶ʀ̶ᴇ̶ᴛ̶. |
-| 1301 | sans.-Toby Fox | UNDERTALE Soundtrack | Toby Fox |
-| 1302 | 美酒加咖啡-高胜美 | 美丽的回忆 | 高胜美 |
-| 1303 | 一荤一素-毛不易 | 平凡的一天 | 毛不易 |
-| 1304 | 一程山路-毛不易 | 小王 | 毛不易 |
-| 1305 | 夏夜-四季音色 | 春夏之交，轻旋淡律 | 四季音色 |
-| 1306 | 人形の館-岩崎琢 | 黒執事 サウンドコンプリート BLACK BOX | 岩崎琢 |
-| 1307 | Single Ladies (Put a Ring on It)-Beyoncé | Single Ladies (Put A Ring On It) - Dance Remixes | Beyoncé |
-| 1308 | 十面埋伏(琵琶独奏)-群星 | 中国古典音乐历朝黄金年鉴 | 群星 |
-| 1309 | 她的微笑 (original Mix)-阳山伟伟 | 她的微笑 (original Mix) | 阳山伟伟 |
-| 1310 | 映山红-黄英 | Cover Girls | 黄英 |
-| 1311 | Mystery of Love-Luke Pickman | Mystery of Love | Luke Pickman |
-| 1312 | 西厢寻他-伯爵Johnny / 唐伯虎Annie | 西厢寻他 | 伯爵Johnny / 唐伯虎Annie |
-| 1313 | 西楼别序-尹昔眠 / 小田音乐社 | 西楼别序 | 尹昔眠 / 小田音乐社 |
-| 1314 | 青天-胡伟立 | 九品芝麻官之白面包青天 电影原声 | 胡伟立 |
-| 1315 | 青空-Candy_Wind | 拂晓车站 | Candy_Wind |
-| 1316 | 勇往直前-胡伟立 | 唐伯虎点秋香 | 胡伟立 |
-| 1317 | 遗憾-李代沫 | 我的歌声里 | 李代沫 |
-| 1318 | 执迷不悟-铁脑袋mp3 | 执迷不悟 | 铁脑袋mp3 |
-| 1319 | 小心な侵入者-根岸貴幸 | カードキャプターさくら オリジナル・サウンドトラック4 | 根岸貴幸 |
-| 1320 | 弱水三千-石头、张晓棠 | 念 | 石头 / 张晓棠 |
-| 1321 | 小鱼儿与花无缺片头音乐-麦振鸿 | 武侠音乐系列之豪气中天 （截取版） | 麦振鸿 |
-| 1322 | 菊花台-周杰伦 | 依然范特西 | 周杰伦 |
-| 1323 | 雨的舞步-赵大鼾 | 雨的舞步 | 赵大鼾 |
-| 1324 | Lost Love (Instrumental)-Lunnna Janey杰尼 | Memories | Lunnna / Janey杰尼 |
-| 1325 | 我从草原来-凤凰传奇 | 我从草原来 新歌+精选 | 凤凰传奇 |
-| 1326 | 起风了(BILIBILI 11周年演讲)-周深 | 起风了 | 周深 |
-| 1327 | Betrayal Voices | Horror/Sci-Fi #1 | Immediate Music |
-| 1328 | Theme from Mission: Impossible-Danny Elfman | Mission Impossible [Original Score] | Danny Elfman |
-| 1329 | 樱花草 (治愈版)-藤柒吖 | 樱花草 | 藤柒吖 |
-| 1330 | 明月夜-张国荣 | 兜风心情 | 张国荣 |
-| 1331 | 匆匆那年-周深 | 匆匆那年 | 周深 |
-| 1332 | 童年-卓依婷 | 校园青春乐 | 卓依婷 |
-| 1333 | Trinity: Con la Stella Di Vicesceriffo-Franco Micalizzi | Lo Chiamavano Trinita (They Call Me Trinity) | Franco Micalizzi |
-| 1334 | 大笨钟-周杰伦 | 十二新作 | 周杰伦 |
-| 1335 | Dum Dum Dum-RENEE | Extending Playground | RENEE |
-| 1336 | Theme From Jurassic Park (From "Jurassic Park" Soundtrack)-John Williams | Jurassic Park (Soundtrack) | John Williams |
-| 1337 | 说了再见-周杰伦 | 跨时代 | 周杰伦 |
-| 1338 | 弱水三千 (0.7x)-张晓棠、石头、赵允哲、DJ Wave | 弱水三千 (0.7x) | 张晓棠 /石头 /赵允哲 /DJ Wave |
-| 1339 | 天路 (世界音乐版)-韩红 | 感动 | 韩红 |
-| 1340 | 萍聚-卓依婷 | 蜕变1少女的心情故事 | 卓依婷 |
-| 1341 | 春不晚 (DJHZ版)-RE-D、郑浩 | 春不晚 (Remixes) | RE-D / 郑浩 |
-| 1342 | 认真的雪 (温柔版)-藤柒吖 | 认真的雪 | 藤柒吖 |
-| 1343 | We Can't Stop-Boyce Avenue、Bea Miller | Cover Sessions, Vol. 3 | Boyce Avenue / Bea Miller |
-| 1344 | 至少还有你-林忆莲 | 林忆莲's | 林忆莲 |
-| 1345 | 简单爱-周杰伦 | 范特西 | 周杰伦 |
-| 1346 | 二泉映月(The Moon Reflected in Er-Quan)-中国广播民族乐团 | 彩云追月 - (Moon Rising in the Rosy Clouds) | 中国广播民族乐团 |
-| 1347 | 须尽欢(DJ弹鼓版)-沐泽 | 须尽欢 | 沐泽 |
-| 1348 | 春庭雪（DJ弹鼓版）-DJ光头 | 春庭雪 （DJ弹鼓版） | DJ光头 |
-| 1349 | 春庭雪 (DJ名龙 Mix) | 春庭雪 (DJ名龙 Mix) | DJ名龙 |
-| 1350 | 漂洋过海来看你-周深 | 漂洋过海来看你 周深翻唱精选Vol. 2 | 周深 |
-| 1351 | 梦醒时分-迪克牛仔 | 咆哮 | 迪克牛仔 |
-| 1352 | 刀马旦-CoCo李玟、周杰伦 | Promise | CoCo李玟 / 周杰伦 |
-| 1353 | 再见(Live)-纵贯线 | Live in Taipei 出发/终点站 | 纵贯线 |
-| 1354 | 不能说的秘密-周杰伦 | 不能说的秘密 电影原声带 | 周杰伦 |
-| 1355 | 暗号-周杰伦 | 八度空间 | 周杰伦 |
-| 1356 | 下个，路口，见-李宇春 | 李宇春 同名专辑 | 李宇春 |
-| 1357 | 暖暖 (香皂泡版) | 暖暖 | 香皂泡 |
-| 1358 | 漂洋过海来看你-周深 | 漂洋过海来看你 | 周深 |
-| 1359 | 告白气球-周杰伦 | 周杰伦的床边故事 | 周杰伦 |
-| 1360 | Luminous-贝奇Becky | Luminous | 贝奇Becky |
-| 1361 | 不再犹豫-Twins | 青春重置计划之BEYOND 40 | Twins |
-| 1362 | 搁浅-周杰伦 | 七里香 | 周杰伦 |
-| 1363 | 最炫民族风-凤凰传奇 | 最炫民族风 | 凤凰传奇 |
-| 1364 | 园游会-周杰伦 | 七里香 | 周杰伦 |
-| 1365 | 勇气-梁静茹 | 勇气 | 梁静茹 |
-| 1366 | 春风再美也比不上你的笑，没见过你的人自然不会明了。（Demo） | 一个人跨年的你看啊，今晚月色真美。 | 十指流玉 |
-| 1367 | 自由飞翔-凤凰传奇 | 吉祥如意 | 凤凰传奇 |
-| 1368 | Octopus-ALan | Octopus | ALan |
-| 1369 | 一剪梅(电视剧《一剪梅》主题曲)-费玉清 | 一剪梅 | 费玉清 |
-| 1370 | 霍元甲-周杰伦 | 霍元甲 | 周杰伦 |
-| 1371 | 暖暖-梁静茹 | 亲亲 | 梁静茹 |
-| 1372 | 光阴的故事-张艾嘉 | 童年 | 张艾嘉 |
-| 1373 | All of Me-John Legend | Love In The Future | John Legend |
-| 1374 | 迷迭香-周杰伦 | 依然范特西 | 周杰伦 |
-| 1375 | 恋曲1980 (Live)-纵贯线 | Live in Taipei 出发/终点站 | 纵贯线 |
-| 1376 | 光阴的故事-北京天使合唱团 | 光阴的故事 | 北京天使合唱团 |
-| 1377 | 欢沁-林海 | 林海影视配乐精选 | 林海 |
-| 1378 | No Glory | No Glory | Krale / M.I.M.E / Drama B / Skan |
-| 1379 | Shape Of My Heart(电影《这个杀手不太冷》片尾曲)-Sting | Fifteen Healing Bites | Sting |
-| 1380 | 这，就是爱-张杰 | 这，就是爱 | 张杰 |
-| 1381 | 断了的弦-周杰伦 | 寻找周杰伦 | 周杰伦 |
-| 1382 | Angel-Sarah McLachlan | Closer: The Best Of Sarah McLachlan | Sarah McLachlan |
-| 1383 | 青丝（～迷乱我双眼）-DJLH | DJ-LH说唱版Mix旋律版} | DJLH |
-| 1384 | I Really Like You-Carly Rae Jepsen | I Really Like You | Carly Rae Jepsen |
-| 1385 | 春庭雪 (DJ默涵版) | 春庭雪 (DJ默涵版) | DJ默涵 |
-| 1386 | Criticalpoint-凌晨一点的莱茵猫 | Criticalpoint | 凌晨一点的莱茵猫 |
-| 1387 | 青藏高原-韩红 | 醒了 | 韩红 |
-| 1388 | Letting Go-藤柒吖 | Letting Go | 藤柒吖 |
-| 1389 | 夜曲-周杰伦 | 十一月的萧邦 | 周杰伦 |
-| 1390 | 烟花易冷-周杰伦 | 跨时代 | 周杰伦 |
-| 1391 | 你是落日弥漫的橘，天边透亮的星-Hea2t | 你是落日弥漫的橘，天边透亮的星 | Hea2t |
-| 1392 | 爷爷泡的茶-周杰伦 | 八度空间 | 周杰伦 |
-| 1393 | 蒲公英的约定-周杰伦 | 我很忙 | 周杰伦 |
-| 1394 | 夜的第七章-周杰伦、潘儿 | 依然范特西 | 周杰伦 /潘儿 |
-| 1395 | 我会好好的-伍佰 | 诗情摇滚 | 伍佰 & China Blue |
-| 1396 | 粉色海洋-周杰伦 | 最伟大的作品 | 周杰伦 |
-| 1397 | 说好不哭-周杰伦 | 说好不哭 | 周杰伦 |
-| 1398 | 恋曲1990(Live)-纵贯线 | Live in Taipei 出发/终点站 | 纵贯线 |
-| 1399 | 可爱女人-周杰伦 | Jay | 周杰伦 |
-| 1400 | 爱是你我-云朵、刀郎 | 云朵 | 云朵 /刀郎 |
-| 1401 | 给我一首歌的时间-周杰伦 | 魔杰座 | 周杰伦 |
-| 1402 | 十送红军-刀郎、云朵 | 红色经典 | 刀郎 / 云朵 |
-| 1403 | 再不疯狂我们就老了-李宇春 | 再不疯狂我们就老了 | 李宇春 |
-| 1404 | 梦回大唐 (钢琴萧声版)-沈波 | 梦回大唐 (纯音乐) | 沈波 |
-| 1405 | 龙卷风-周杰伦 | Jay | 周杰伦 |
-| 1406 | 反方向的钟-周杰伦 | Jay | 周杰伦 |
-| 1407 | 友谊天长地久-北海雄哥 | 友谊天长地久 | 北海雄哥 |
-| 1408 | 我不配-周杰伦 | 我很忙 | 周杰伦 |
-| 1409 | 夏天的风-火羊瞌睡了 | 夏天的风 | 火羊瞌睡了 |
-| 1410 | Lifestyle-HMHK | Lifestyle | HMHK |
-| 1411 | 映山红-刀郎 | 红色经典 | 刀郎 |
-| 1412 | 映山红-黑鸭子 | 红色经典特别版 | 黑鸭子 |
-| 1413 | 春娇与志明 (咚鼓版)-陈毅 | 愁深几许 | 陈毅 |
-| 1414 | 回到过去-周杰伦 | 八度空间 | 周杰伦 |
-| 1415 | 轻轻的告诉你-卓依婷 | 春语1 | 卓依婷 |
-| 1416 | 爱你爱到死-李宇春 | 在吗？ | 李宇春 |
-| 1417 | 潇洒走一回(电影《京城四少》主题曲)-叶蒨文 | 潇洒走一回 | 叶蒨文 |
-| 1418 | Mojito-周杰伦 | Mojito | 周杰伦 |
-| 1419 | 红颜如霜-周杰伦 | 最伟大的作品 | 周杰伦 |
-| 1420 | 送别-亚洲天使童声合唱团 | 天使在唱歌 | 亚洲天使童声合唱团 |
-| 1421 | 乡间的小路-卓依婷 | 校园民谣 | 卓依婷 |
-| 1422 | 绣红旗-刀郎、徐子尧 | 绣红旗 | 刀郎、徐子尧 |
-| 1423 | 爱你爱到死-杨荞安、同恩、夏宇童 | 海角七号 电影原声带 | 杨荞安 / 同恩 / 夏宇童 |
-| 1424 | 外婆-周杰伦 | 七里香 | 周杰伦 |
-| 1425 | 开不了口-周杰伦 | 范特西 | 周杰伦 |
-| 1426 | 乡间的小路-刘文正 | 阿美!阿美! | 刘文正 |
+| 180 | 李白的酒杜甫的愁-王一佳 | 李白的酒杜甫的愁 | 王一佳 |
+| 181 | 追梦人 | 浮世情怀 | 凤飞飞 |
+| 182 | 小鱼儿的思绪 | 武侠音乐系列第二部之思情篇（截取版） | 麦振鸿 |
+| 183 | 故乡 | 我只有两天.许巍精选 | 许巍 |
+| 184 | Bubbly | So Fresh - The Hits Of Autumn 2008 | Colbie Caillat |
+| 185 | 勇敢的心 | 勇敢的心 | 汪峰 |
+| 186 | 我很好 | I'm fine | 刘沁 |
+| 187 | 江南 | 他是…JJ林俊杰 | 林俊杰 |
+| 188 | 年少有为 | 耳朵 | 李荣浩 |
+| 189 | Price Tag | Price Tag | Jessie J / B.o.B |
+| 190 | The Sound of Silence_轻音乐 | The Best Pan Pipes in the World...Ever! | Panpipes |
+| 191 | Eversleeping | Eversleeping | Xandria |
+| 192 | Breaking My Heart | Unreleased | Lana Del Rey |
+| 193 | Dying In the Sun | Bury the Hatchet | The Cranberries |
+| 194 | See You Again | See You Again | See You Again |
+| 195 | I Am You | I Am You | Kim Taylor |
+| 196 | I'm Yours | I'm Yours | Jason Mraz |
+| 197 | Innocence | The Best Damn Thing: Deluxe Edition | Avril Lavigne |
+| 198 | 路口-张震岳 | OK | 张震岳 |
+| 199 | 如果这都不算爱-张学友 | 学友 热 | 张学友 |
+| 200 | 一生所爱 | 齐天周大圣之西游双记 电影歌乐游唱版 | 卢冠廷 / 莫文蔚 |
+| 201 | 潇洒地走 | 潇洒地走 | 张蔷 |
+| 202 | Apologize | Dreaming Out Loud (Tour Edition) | OneRepublic |
+| 203 | Better Than One | The Score EP 2 | The Score |
+| 204 | 停格 | 停格 | 蔡健雅 |
+| 205 | When You're Gone | When You're Gone | Avril Lavigne |
+| 206 | Astronomia | Astronomia | Vicetone / Tony Igy |
+| 207 | 容易受伤的女人 | 阿菲正传 | 王菲 |
+| 208 | River Flows In You | Kuschelklassik Piano Dreams, Vol. 2 | Martin Ermen |
+| 209 | 倔强 | 神的孩子都在跳舞 | 五月天 |
+| 210 | 牛仔很忙 | 我很忙 | 周杰伦 |
+| 211 | 凄美地-郭顶 | 飞行器的执行周期 | 郭顶 |
+| 212 | 面会菜-林生祥 | [大佛普拉斯] 电影配乐 | 林生祥 |
+| 213 | 当爱在靠近 | Love & the City | 刘若英 |
+| 214 | 日晷之梦 | 幸福时光 精选辑 | Kevin Kern |
+| 215 | Last Reunion | Lament of Valkyrie (Epicmusicvn Series) | Peter Roe |
+| 216 | 起风了 | 起风了 | 吴青峰 |
+| 217 | Concerning Hobbits | The Lord of the Rings: The Fellowship of the Ring (Original Motion Picture Soundtrack) | Howard Shore |
+| 218 | 叱咤红人 | 相依为命: 20年精彩印记 | 陈小春 |
+| 219 | 天才白痴梦 | 天才与白痴 | 许冠杰 |
+| 220 | 分手以后才知道最珍贵 | 回到家乡 | 胡力 |
+| 221 | 往事只能回味 | 怀念老歌一 | 高胜美 |
+| 222 | 原来你也在这里 | 我的失败与伟大 | 刘若英 |
+| 223 | 我这家伙的答案是你 | AsuRa BalBalTa | Leessang / 河琳 |
+| 224 | 往事只能回味 | 我是歌手第四季 第9期 | 金志文 |
+| 225 | 勇敢的心 | 最新热歌慢摇88 | Various Artists |
+| 226 | 等一分钟 | 滕爱Teng Love | 徐誉滕 |
+| 227 | 我想大声告诉你 (《蜗居》电视剧片尾曲) | 我想大声告诉你 | 樊凡 |
+| 228 | 光阴的故事 | 光阴的故事 | 黄晓明 邓超 佟大为 |
+| 229 | 越长大越孤单 | 越长大越孤单 | 牛奶咖啡 |
+| 230 | 2002年的第一场雪-刀郎 | 2002年的第一场雪 | 刀郎 |
+| 231 | 往事只能回味 | 说时依旧 | 好妹妹 |
+| 232 | 知足 | 知足 最真杰作选 | 五月天 |
+| 233 | 红色高跟鞋-西柚 | 红色高跟鞋 | 西柚 |
+| 234 | 一起摇摆 | 生来彷徨 | 汪峰 |
+| 235 | 演员 | 绅士 | 薛之谦 |
+| 236 | 南方姑娘 | 赵小雷 | 赵雷 |
+| 237 | 我最亲爱的 | 你在看我吗 | 张惠妹 |
+| 238 | 篇章-张韶涵 / 王赫野 | 篇章 | 张韶涵 / 王赫野 |
+| 239 | 你的样子 | 罗大佑自选辑 | 罗大佑 |
+| 240 | 문을 여시오 (New Ver.) 请开门 | 문을 여시오 | 任昌丁 / 金昌烈 |
+| 241 | Cornfield Chase | Interstellar (Original Motion Picture Soundtrack) | Hans Zimmer |
+| 242 | Riverside | Philharmonics (Deluxe Edition) | Agnes Obel |
+| 243 | Gotta Have You | Say I Am You | The Weepies |
+| 244 | Big Big World | Big Big World | Emilia |
+| 245 | 认错 | 自定义 | 许嵩 |
+| 246 | My Heart Will Go On | Love Ballads | Kenny G |
+| 247 | 月光下的凤尾竹 (葫芦丝) | 金耳朵.发烧民乐 | 纯音乐 |
+| 248 | Love The Way You Lie | Life After Recovery | Eminem / Rihanna |
+| 249 | 好汉歌 | 好汉歌 | 刘欢 |
+| 250 | 布拉格广场 | 看我72变 | 蔡依林 / 周杰伦 |
+| 251 | 粉红色的回忆 | 粉红色的回忆 | 韩宝仪 |
+| 252 | 大敦煌-刀郎 | 谢谢你 | 刀郎 |
+| 253 | Childhood Memory 童年 | Sunny Bay | Bandari |
+| 254 | Dream Catcher 追梦人 | Relaxation - Dreams | Bandari |
+| 255 | 小苹果 | 老男孩之猛龙过江 电影原声 | 筷子兄弟 |
+| 256 | 穿越时空的思念 (DiESi Remix) | 穿越时空的思念 | DiESi |
+| 257 | Hello | Hello | Adele |
+| 258 | Chiru (Saisei No Uta) | Nostalgic | Robert de Boron |
+| 259 | Southampton | Titanic: Music from the Motion Picture Soundtrack | James Horner |
+| 260 | 雪见·落入凡尘 | 仙剑奇侠传三 电视剧原声带 | 麦振鸿 |
+| 261 | 时间都去哪儿了 | 听得到的时间 | 王铮亮 |
+| 262 | 土耳其进行曲 | 土耳其进行曲 | Various Artists |
+| 263 | That's Not My Name | That's Not My Name | The Ting Tings |
+| 264 | The Mountain of Women | Song of the Irish Whistle | Joanie Madden |
+| 265 | Hymn To The Sea | Titanic: Music from the Motion Picture Soundtrack | James Horner |
+| 266 | Don't push me | Jade - silver edition | sweetbox |
+| 267 | Just Give Me A Reason | The Truth About Love | P!nk Nate Ruess |
+| 268 | いつも何度でも | Prime Selection | 宗次郎 |
+| 269 | 光年之外 | 光年之外 | G.E.M.邓紫棋 |
+| 270 | 差生 | 少年中国 | 李宇春 |
+| 271 | 人民不需要自由 | 108个关键词（李志的自我修养2012年度汇报演出） | 李志 |
+| 272 | Nocturne No. 2 in E Flat Major, Op. 9, No. 2 | The Chopin Collection: The Nocturnes | Arthur Rubinstein |
+| 273 | 青花瓷 | 我很忙 | 周杰伦 |
+| 274 | Beyond The Memory | Beyond The Memory | July |
+| 275 | 十年 | 黑白灰 | 陈奕迅 |
+| 276 | All of Me-John Legend | Love In The Future | John Legend |
+| 277 | 送别 | 送别 | 朴树 |
+| 278 | 曹操 | 曹操 | 林俊杰 |
+| 279 | 涛声依旧-毛宁 | 请让我的情感留在你身边 | 毛宁 |
+| 280 | 一辈子的孤单 | 涩女郎 电视原声带 | 刘若英 |
+| 281 | 黑板情书 | 黑板情书 | 后弦 |
+| 282 | I can't let this go on any further | I can't let this go on any further | Savior |
+| 283 | 因为爱情 | Stranger Under My Skin | 陈奕迅 王菲 |
+| 284 | New Morning 清晨 | Mist | Bandari |
+| 285 | Love the Way You Lie Part III (Original Demo) | Don't Look Down | Skylar Grey |
+| 286 | 我从崖边跌落 | 算云烟 | 谢春花 |
+| 287 | 往事只能回味 | 往事只能回味 | 岳云鹏 / 宋小宝 |
+| 288 | 兰亭序 (慢四版)-周杰伦 | 兰亭序 | 周杰伦 |
+| 289 | 君が好きだと叫びたい~TV Version~（好想大声说爱你）-BAAD | Slam Dunk Complete Vocal Collection ~TV Version~ | BAAD |
+| 290 | 我只在乎你-齐秦 | 柒年·七个音乐故事 | 齐秦 |
+| 291 | それが大事（最重要的事） | それが大事 | 大事MANブラザーズバンド / 渡辺禎史 |
+| 292 | Never An Absolution | Titanic: Music from the Motion Picture Soundtrack | James Horner |
+| 293 | Rose | Titanic: Music from the Motion Picture Soundtrack | James Horner |
+| 294 | Secrets | Secrets | OneRepublic |
+| 295 | 突然的自我 | 忘情1015精选辑 | 伍佰 & China Blue |
+| 296 | 儿时-刘昊霖 | 鱼干铺里 | 刘昊霖 |
+| 297 | 赤木の不安-徳永暁人 | Slam Dunk Complete Vocal Collection ~TV Version~ | 徳永暁人 |
+| 298 | 春风十里 | 所有的酒，都不如你 | 鹿先森乐队 |
+| 299 | Roses and Gold | Dust Diaries | Robin Jackson |
+| 300 | Yesterday Once More | Yesterday Once More | Carpenters |
+| 301 | 星座书上 | 自定义 | 许嵩 |
+| 302 | 粉末 | 粉末 | 李宇春 |
+| 303 | 苏州城外的微笑 | 很有爱 | 后弦 |
+| 304 | Hey Jude | It's a Battle | John Lennon / Paul McCartney / It's a Cover Up |
+| 305 | 天下 | 明天过后 | 张杰 |
+| 306 | Last Dance | 爱情的尽头 | 伍佰 & China Blue |
+| 307 | May It Be(电影《指环王：魔戒再现》插曲)-Enya | The Lord of the Rings: The Fellowship of the Ring (Original Motion Picture Soundtrack) | Enya |
+| 308 | The 1950's-Zhao Jiping | Lifetimes (Vivre!) [Original Motion Picture Soundtrack] | Zhao Jiping |
+| 309 | Miss Misery | Good Will Hunting (Music from the Miramax Motion Picture) | Elliott Smith |
+| 310 | 风继续吹 | 风继续吹 | 张国荣 |
+| 311 | Rain after Summer | Rain after Summer | 羽肿 |
+| 312 | 宝贝 (in the night) | Original | 张悬 |
+| 313 | 不再犹豫 | Beyond The Stage | Beyond |
+| 314 | Call End（phonk）山花终将灿烂-Justin G、DJ21、DJ清心 | Call End(DeepPlay)山花终将灿烂 | Justin G / DJ21 / DJ清心 |
+| 315 | 舞女-韩宝仪 | 舞女 | 韩宝仪 |
+| 316 | Take a Bow | Good Girl Gone Bad | Rihanna |
+| 317 | 泡沫 | Xposed | G.E.M.邓紫棋 |
+| 318 | 天堂 (Live)-腾格尔 | 歌手2018 第7期 | 腾格尔 |
+| 319 | 夕焼けの歌（夕阳之歌） | Matchy Best | 近藤真彦 |
+| 320 | 梦醒时分-伍佰 & China Blue | 单程车票 | 伍佰 & China Blue |
+| 321 | 无论你多怪异我还是会喜欢你-江惠莲 | 刺客伍六七 动画歌曲OST | 江惠莲 |
+| 322 | 没有什么不同 | 我的歌声里 | 曲婉婷 |
+| 323 | 夜太黑 | 夜太黑 | 林忆莲 |
+| 324 | Rise - Epic Music | Rise - Epic Music | John Dreamer |
+| 325 | 故乡的原风景 | 武侠音乐精装特辑 | 宗次郎 |
+| 326 | 亲爱的那不是爱情 | Ang 5.0 | 张韶涵 |
+| 327 | 红色高跟鞋 | 若你碰到他 | 蔡健雅 |
+| 328 | The End of the World | The End of the World | Skeeter Davis |
+| 329 | 怒放的生命 | 怒放的生命 | 汪峰 |
+| 330 | 有多少爱可以重来-迪克牛仔 | 别港 | 迪克牛仔 |
+| 331 | 大约在冬季 | 冬雨 | 齐秦 |
+| 332 | 喜欢你 | 喜欢你 | G.E.M. 邓紫棋 |
+| 333 | 挪威的森林 | 爱情的尽头 | 伍佰 & China Blue |
+| 334 | 本草纲目 | 依然范特西 | 周杰伦 |
+| 335 | 小刀会序曲 | 武侠音乐系列之豪气中天 | 商易 / 夏飞云 / 上海民族乐团 |
+| 336 | 红尘客栈-周杰伦 | 十二新作 | 周杰伦 |
+| 337 | 问题出现我再告诉大家-五条人 | 县城记 | 五条人 |
+| 338 | Nijamena | Nijamena | Anurag Kulkarni /Anup Rubens |
+| 339 | 2 Soon | Not Thinking Bout 2morrow | Jon Young |
+| 340 | 彩云追月 | Edell.Love | 爱戴 |
+| 341 | 我要去西藏-乌兰托娅 | 我要去西藏 | 乌兰托娅 |
+| 342 | 忧伤倒数 | 夫妻那些事 电视剧原声带 | 小昔米 |
+| 343 | 爱情转移 | 认了吧 | 陈奕迅 |
+| 344 | 阳光下的我们 | Say The Words | 曲婉婷 |
+| 345 | 今天 | 真永远 | 刘德华 |
+| 346 | 隐形的翅膀 | 潘朵拉 | 张韶涵 |
+| 347 | 称王称圣任纵横-游戏科学、8082Audio | 《黑神话：悟空》游戏音乐精选集 | 游戏科学 / 8082Audio |
+| 348 | 蝴蝶泉边 | 崽崽 | 黄雅莉 |
+| 349 | Tassel | Dulcet Series spring special collection | Cymophane |
+| 350 | 生如夏花 | 生如夏花 | 朴树 |
+| 351 | Sugar | V | Maroon 5 |
+| 352 | 七里香 | 七里香 | 周杰伦 |
+| 353 | 辞·九门回忆 | 辞·九门回忆 | 冰幽 / 解忧草 |
+| 354 | 庐州月 | 寻雾启示 | 许嵩 |
+| 355 | 我可以抱你吗-张惠妹 | 我可以抱你吗？爱人 | 张惠妹 |
+| 356 | Only Time | Only Time: The Collection (Box Set) | Enya |
+| 357 | 香水有毒 (DJ版) | 香水有毒(宣传单曲) | 胡杨林 |
+| 358 | 有何不可 | 自定义 | 许嵩 |
+| 359 | 真的爱你 | BEYOND IV | Beyond |
+| 360 | Blurred Lines | Blurred Lines | Robin Thicke / T.I. / Pharrell Williams |
+| 361 | Remember The Time | The Ultimate Collection | Michael Jackson |
+| 362 | 漫步人生路-刘惜君 | 惜 . 君 | 刘惜君 |
+| 363 | 你的样子 | 一个人的样子 | 林志炫 |
+| 364 | Teenage Dream | Teenage Dream | Katy Perry |
+| 365 | 莫扎特：《小夜曲》第一乐章 | 2008-2011 演奏实况合集 | 中国国家交响乐团 |
+| 366 | Loves Me Not | t.A.T.u. - The Best | t.A.T.u. |
+| 367 | 幸せ（幸福）-中岛美雪 | Singles 2000 | 中島みゆき |
+| 368 | 穿越时空的思念2 时代を超える想い2 | 映画“犬夜叉 时代を越える想い 音楽篇” | 和田薫 |
+| 369 | 毕业说分手 | 毕业说分手 | 冰冰超人 |
+| 370 | The South Wind | Song of the Irish Whistle | Joanie Madden |
+| 371 | 精忠报国-屠洪刚 | 精忠报国 | 屠洪刚 |
+| 372 | 所念皆星河 | 所念皆星河 | CMJ |
+| 373 | 可能 | 可能 | 程响 |
+| 374 | The Scientist | The Scientist | Coldplay |
+| 375 | 大海 | 70老男孩 | 张雨生 |
+| 376 | 八年的爱 | 八年的爱 | 冰冰超人 |
+| 377 | 漫步人生路-邓丽君 | 邓丽君-传奇的诞生 | 邓丽君 |
+| 378 | TiK ToK | Animal | Kesha |
+| 379 | Underneath Your Clothes | Laundry Service | Shakira |
+| 380 | My Heart Will Go On | My Love: Ultimate Essential Collection (North American Version) | Celine Dion |
+| 381 | Rock House Jail | The Rock (Original Motion Picture Score) | Nick Glennie-Smith / Hans Zimmer / Harry Gregson-Williams |
+| 382 | 有何不可（自白版）-许嵩 | 自定义 | 许嵩 |
+| 383 | 我变了 我没变 | 我变了 我没变 | 杨宗纬 |
+| 384 | Trip | Trip | Axero |
+| 385 | 断桥残雪 | 断桥残雪 | 许嵩 |
+| 386 | 春天里 | 信仰在空中飘扬 | 汪峰 |
+| 387 | Lifetimes-Zhao Jiping | Lifetimes (Vivre!) [Original Motion Picture Soundtrack] | Zhao Jiping |
+| 388 | 未来へ (向着未来) | 長い間 ～キロロの森～ | Kiroro (キロロ) |
+| 389 | What A Wonderful World | All Time Greatest Hits | Louis Armstrong |
+| 390 | 光明 | 信仰在空中飘扬 | 汪峰 |
+| 391 | 光辉岁月 | 光辉岁月 | Beyond |
+| 392 | Rhythm Of The Rain | Let It Be Me | Jason Donovan |
+| 393 | Five Hundred Miles (《醉乡民谣》电影主题曲|《一路繁花相送》电视剧插曲) | Inside Llewyn Davis: Original Soundtrack Recording | Justin Timberlake / Carey Mull |
+| 394 | 关山酒-等什么君(邓寓君) | 关山酒 | 等什么君(邓寓君) |
+| 395 | 画皮-刀郎 | 山歌寥哉 | 刀郎 |
+| 396 | 21 Guns | 21st Century Breakdown | Green Day |
+| 397 | The truth that you leave | The truth that you leave | Pianoboy高至豪 |
+| 398 | 雨过天不晴 | 雨过天不晴 | 柯柯柯啊 |
+| 399 | Snowdreams 雪之梦 | Rhine River | Bandari |
+| 400 | Not a Single Day 하루도 | Rain's World (Special Edition) | Rain |
+| 401 | Summer Vibe | Summer Vibe | Walk off the Earth |
+| 402 | We Are One | Super Deluxe Sound I | Kelly Sweet |
+| 403 | 北京北京 | 勇敢的心 | 汪峰 |
+| 404 | Don't Wanna Know/We Don't Talk Anymore | Don't Wanna Know/We Don't Talk Anymore | Sam Tsui / Alex Blue |
+| 405 | We Don't Talk Anymore | We Don't Talk Anymore | Alex Blue TJ Brown |
+| 406 | Will and Elizabeth | Pirates of the Caribbean: The Curse of the Black Pearl | Klaus Badelt |
+| 407 | You Got Me | Breakthrough | Colbie Caillat |
+| 408 | Where Is the Love | Best of Both Worlds | Josh Vietti |
+| 409 | Love Story | Women's Day 2019 | Taylor Swift |
+| 410 | I Do | I Do | Colbie Caillat |
+| 411 | BLUE | Blue Neighbourhood (Deluxe) | Troye Sivan Alex Hope |
+| 412 | A Little Story | My View | Valentin |
+| 413 | ひとり上手（习惯孤独） | 大吟醸 | 中島みゆき |
+| 414 | Memories | 마녀유희 OST | 金有京 |
+| 415 | Lover-Taylor Swift | Lover | Taylor Swift |
+| 416 | MELANCHOLY | MELANCHOLY | White Cherry |
+| 417 | Sundial Dreams | In the Enchanted Garden | Kevin Kern |
+| 418 | If | 마녀유희 OST | 全慧彬 |
+| 419 | 相思赋予谁 | 春生 | 好妹妹 |
+| 420 | 小河淌水-龚琳娜 | 小河淌水 | 龚琳娜 |
+| 421 | 画离弦 (柯柯吉他版) | 画离弦 | 柯柯柯啊 |
+| 422 | 筝锋 | 功夫 电影原声大碟 | 黄英华 |
+| 423 | Thinking Out Loud | NOW That's What I Call Music! 90 | Ed Sheeran |
+| 424 | 土坡上的狗尾草 (藏语版)-宫巴 | 土坡上的狗尾巴草（藏语版） | 宫巴 |
+| 425 | Righteous Path | Introducing Mellow | Blazo |
+| 426 | Somebody That I Used To Know | Making Mirrors | Gotye Kimbra |
+| 427 | Hard to Sleep | This Is What It Feels Like | Gracie Abrams |
+| 428 | Aloha Heja He | Melancholie und Sturmflut (Bonus Tracks Edition) | Achim Reichel |
+| 429 | Palace Memories | Sound. Earth. Nature. Spirit. - Vol. Sound | S.E.N.S. |
+| 430 | 回家(萨克斯风) | 金耳朵Ⅲ | Kenny G |
+| 431 | Breath and Life | The Platinum Series III: Eterna | Audiomachine |
+| 432 | East of Eden | East of Eden | Zella Day |
+| 433 | Carpe Diem | Dead Poets Society | Maurice Jarre |
+| 434 | 姑娘别哭泣-柯柯柯啊 | 姑娘别哭泣 | 柯柯柯啊 |
+| 435 | Beautiful In White (Demo) | Beautiful In White (Demo) | Shane Filan |
+| 436 | 萱草花-张小斐 | 你好，李焕英 电影原声大碟 | 张小斐 |
+| 437 | Keating's Triumph | Dead Poets Society | Maurice Jarre |
+| 438 | Better Man | Sing When You're Winning | Robbie Williams |
+| 439 | 理想三旬（女声版）-藤柒吖 | 理想三旬 | 藤柒吖 |
+| 440 | Bridge of Faith(缘分一道桥)-王力宏、谭维维 | The Great Wall (Original Motion Picture Soundtrack) | 王力宏 / 谭维维 |
+| 441 | Love Me Like You Do | Delirium | Ellie Goulding |
+| 442 | Summer | ENCORE | 久石譲 |
+| 443 | Viva La Vida | Viva La Vida Or Death And All His Friends | Coldplay |
+| 444 | 诺言 (郭有才版) | 诺言（郭有才版） | 郭有才 |
+| 445 | 爱向着我来的那天 사랑아 내게 오기만 해 (PartⅠ) | 마녀유희 OST | Ashily |
+| 446 | You're Beautiful | So Beautiful 1 | James Blunt |
+| 447 | 思念是一种病 | OK | 张震岳 / 蔡健雅 |
+| 448 | Careless Whisper-George Michael | Ladies And Gentlemen... The Best Of George Michael | George Michael |
+| 449 | 难却 (DJ细霖版|待上浓妆好戏开场) | 难却 | 平生不晚 |
+| 450 | 月光-胡彦斌 | 音乐斌潮 | 胡彦斌 |
+| 451 | Sunburst | Sunburst | Tobu / Itro |
+| 452 | 须尽欢-钟棋煜 (渡) | 须尽欢 | 钟棋煜 (渡) |
+| 453 | 像风一样自由-许巍 | 在路上…… | 许巍 |
+| 454 | The Mass-Era | The Mass | Era |
+| 455 | 精卫-30年前，50年后 | 丧失年轻，勿失年华 | 30年前，50年后 |
+| 456 | Farewell to Camraw | When the Pipers Play | Black Kilts Berlin /Robert Mathieson |
+| 457 | 想太多 | 想太多 | 李玖哲 |
+| 458 | Booty Music | Git Fresh | Deep Side |
+| 459 | Genie | THE BEST ~New Edition~ | 少女时代 |
+| 460 | Caravan-a_hisa | Single Collection | a_hisa |
+| 461 | 樱花草 | 花言乔语 (精装版) | Sweety |
+| 462 | Girlfriend | The Best Damn Thing: Deluxe Edition | Avril Lavigne |
+| 463 | 出山-花粥、王胜娚 | 粥请客（四） | 花粥 / 王胜娚 |
+| 464 | 道山靓仔-五条人 | 县城记 | 五条人 |
+| 465 | 精卫-一颗狼星_许篮心 | 精卫（戏腔） | 一颗狼星_许篮心 |
+| 466 | Remember The Name | Sampler Mixtape | Fort Minor |
+| 467 | Right Here Waiting (Piano) | Right Here Waiting (Piano) | Basil Jose /Richard Marx |
+| 468 | The Long Way Home | The Bright Side | Lenka |
+| 469 | 单车恋人 | 9公主 | 后弦 |
+| 470 | 愤怒的消失 그게 말이죠 | 마녀유희 OST | 木单车 |
+| 471 | 西厢 | 古·玩 | 后弦 |
+| 472 | Bye Bye Bye | Rising Love | Lovestoned |
+| 473 | Star of the County Down | Musique Celtic | Rosheen |
+| 474 | 同桌的你-刘若英 | 在一起 | 刘若英 |
+| 475 | 一格格-卫兰 | 一格格 | 卫兰 |
+| 476 | Main Title (The Godfather Waltz) | The Godfather I | Nino Rota |
+| 477 | 命运的恶作剧 운명의 장난 | 마녀유희 OST | MC 真理 / 哈哈 |
+| 478 | Far Away From Home | Greatest Hits | Groove Coverage |
+| 479 | Damn You | The Unreleased Collection | Lana Del Rey |
+| 480 | The Happy Troll (Griefing Theme Song)-D1ofaquavibe | The Happy Troll (Griefing Theme Song) | D1ofaquavibe |
+| 481 | 乌兰巴托之夜-谭维维 | 高原之心 | 谭维维 |
+| 482 | Love Yourself (Natio Remix) | Love Yourself (Natio Remix) | Natio / Justin Bieber / Conor Maynard |
+| 483 | Red River Valley | Journey Home | Bronn Journey |
+| 484 | 去年夏天 | 去年夏天 | 王大毛 |
+| 485 | 冲动的惩罚-刀郎 | 2002年的第一场雪 | 刀郎 |
+| 486 | My Happy Ending | Under My Skin (Special Edition) | Avril Lavigne |
+| 487 | 友谊之光 | 监狱风云 | 玛莉亚 |
+| 488 | The Moon Represents My Heart | Love Ballads | Kenny G |
+| 489 | Auld Lang Syne | The Greatest Gift | Charlie Landsborough |
+| 490 | 口弦 | 听见凉山 电视剧原声带 | 赵艺涵 |
+| 491 | 芦苇飞-泡芙芙Scarlett | 芦苇飞 | 泡芙芙Scarlett |
+| 492 | 奇异恩典 | 最新热歌慢摇73 | Various Artists |
+| 493 | 吻别-张学友 | 吻别 | 张学友 |
+| 494 | Flower Dance | A Cup Of Coffee | DJ Okawari |
+| 495 | Come And Get It | Chartsurfer Vol. 30 | Selena Gomez |
+| 496 | 我们的纪念-李雅微 | 我们的纪念 | 李雅微 |
+| 497 | Heartbeats | Swings and Roundabouts | Amy Deasismont |
+| 498 | Hero | Hero | Enrique Iglesias |
+| 499 | 春不晚 (女生版)-冰洁 | 春不晚 (DJ阿卓版) | 冰洁 |
+| 500 | 风中有朵雨做的云-孟庭苇 | 风中有朵雨做的云 | 孟庭苇 |
+| 501 | I Just Wanna Run | Take Action! Volume 9 | The Downtown Fiction |
+| 502 | Payphone-Boyce Avenue | Cover Sessions, Vol. 2 | Boyce Avenue |
+| 503 | 莫失莫忘 | 仙剑奇侠传 电视原创配乐 | 麦振鸿 |
+| 504 | I Want You to Know | I Want You to Know | Zedd / Selena Gomez |
+| 505 | We Are Young | Dancing Bear Best Of 2012 International | Fun. Janelle Monáe |
+| 506 | 罗刹海市-刀郎 | 山歌寥哉 | 刀郎 |
+| 507 | The Day You Went Away | The Day You Went Away: The Best of M2M | M2M |
+| 508 | Sleepyhead | Acoustic Daydreams | Galen Crew |
+| 509 | Moon As My Heart | Harmonica Sound of Hong Kong | Robert Bonfiglio |
+| 510 | Solstice-K-391 | Solstice | K-391 |
+| 511 | 西海情歌-刀郎 | 刀郎Ⅲ | 刀郎 |
+| 512 | 卡农D大调 | 胎教音乐 | 群星 |
+| 513 | My Soul | Time... | July |
+| 514 | 爱你-徐俊雅 | 我的秘密 | 徐俊雅 |
+| 515 | 弱水三千-周传雄 | 蓝色土耳其 | 周传雄 |
+| 516 | Conquest of Paradise-Vangelis | 1492 - Conquest Of Paradise | Vangelis |
+| 517 | 富士山下 | What's Going On…? | 陈奕迅 |
+| 518 | New Soul | Irlande | Vox Angeli |
+| 519 | 莫问归期 (DZC-remix|Remix)-蒋雪儿Snow.J | 莫问归期 （DZC-remix） | 蒋雪儿Snow.J |
+| 520 | 乌兰巴托的夜 (丹正母子版) | 乌兰巴托的夜 | 丹正母子 |
+| 521 | 青丝-唐伯虎Annie | 青丝 | 唐伯虎Annie |
+| 522 | If I Die Young | If I Die Young - Single | The Band Perry |
+| 523 | The Godfather (Love Theme) | The Godfather I | Nino Rota |
+| 524 | Call End（DeepPlay Slow）-KKK、Mike | Call End（Deep House） | KKK / Mike |
+| 525 | 原来你也在这里-周笔畅 | 原来你也在这里 | 周笔畅 |
+| 526 | Moves Like Jagger-Maroon 5、Christina Aguilera | Moves Like Jagger | Maroon 5 / Christina Aguilera |
+| 527 | Hero's Theme-Steven Burke | Kameo: Elements of Power O.S.T | Steven Burke |
+| 528 | My Love (Radio Edit) | Coast to Coast | Westlife |
+| 529 | What Are Words | What Are Words | Chris Medina |
+| 530 | 弱水三千 (抒情版)-瑕吕汀汀 | 弱水三千 (抒情版) | 瑕吕汀汀 |
+| 531 | 离别开出花-就是南方凯 | 离别开出花 | 就是南方凯 |
+| 532 | Young For You | Young For You | GALA |
+| 533 | The Ludlows | Legends Of The Fall Original Motion Picture Soundtrack | James Horner |
+| 534 | 雪の華（雪之花）-中岛美嘉 | 雪の華 | 中島美嘉 |
+| 535 | Believer-Imagine Dragons | Believer | Imagine Dragons / Lil Wayne |
+| 536 | 让我欢喜让我忧-周华健 | 让我欢喜让我忧 | 周华健 |
+| 537 | Pop Danthology 2012 | Pop Danthology | DJ Daniel Kim |
+| 538 | 向云端-小霞&海洋Bo | 向云端 | 小霞 / 海洋Bo |
+| 539 | 城南花已开 | 城南花已开 | 三亩地 |
+| 540 | Paris | Paris | Else |
+| 541 | Monsters (Live)-周深 | 歌手·当打之年 第5期 | 周深 |
+| 542 | 颠倒歌-刀郎 | 山歌寥哉 | 刀郎 |
+| 543 | 花心 | Keep Wakin 1987-2002 周而复始 | 周华健 |
+| 544 | 呼唤 오나라 I | 대장금 OST | 김지현 |
+| 545 | 爱向着我来的那天2 사랑아 내게 오기만 해 (Part II) | 마녀유희 OST | Ashily |
+| 546 | 再见 | 再见 | 张震岳 |
+| 547 | Catch My Breath-Kelly Clarkson | Greatest Hits - Chapter One | Kelly Clarkson |
+| 548 | 千千阙歌 | 千千阙歌 | 陈慧娴 |
+| 549 | Night Crusing(夜间巡航) (Inst.)-牛尾憲輔 | ピンポン OST | 牛尾憲輔 (agraph) |
+| 550 | 萍聚 | 萍聚/珍重再见 | 李翊君 / 李富兴 |
+| 551 | Kiss The Rain 비를 맞다 | The Best - Reminiscent 10th Anniversary | Yiruma |
+| 552 | 黄风起兮-熊竹英、游戏科学、8082Audio | 《黑神话：悟空》游戏音乐精选集 | 熊竹英、游戏科学、8082Audio |
+| 553 | 千百度-许嵩 | 苏格拉没有底 | 许嵩 |
+| 554 | Runner | Runner | Dustin O'Halloran |
+| 555 | This Is the Life | Weathered | Angie Miller |
+| 556 | 从头再来 | 从头再来 | 刘欢 |
+| 557 | Dead Poets Society (Finale) | Filmharmonic II | The Royal Philharmonic Orchestra Maurice Jarre |
+| 558 | The sally gardens | Arias Ancora | Laure Green |
+| 559 | Friendships-Pascal Letoublon | Friendships | Pascal Letoublon |
+| 560 | 序曲：天地孤影任我行 | 东邪西毒(电影音乐) | 陈勋奇 |
+| 561 | 送别 | 送别 | 韩红 |
+| 562 | 安静 钢琴版 | 纯音乐流行歌曲钢琴版 | Paul Liu |
+| 563 | Wrecking Ball | Wrecking Ball | Miley Cyrus |
+| 564 | 是啊 그래 | 마녀유희 OST | 나창현 |
+| 565 | Six Feet Under | Six Feet Under | Billie Eilish |
+| 566 | 穿越时空的思念1 时代を超える想い1 | 映画“犬夜叉 时代を越える想い 音楽篇” | 和田薫 |
+| 567 | 千千阙歌 (Live)-周深 | 聚划算55青春选择之夜晚会Live | 周深 |
+| 568 | 偷功 | 太极张三丰 电影原声带 | 胡伟立 |
+| 569 | Umbrella | Now That's What I Call Music! 25 Years | Rihanna / Jay-Z |
+| 570 | Waka Waka (Esto Es África) | Waka Waka (This Time For Africa) (The Official 2010 Fifa World Cup Song) | Shakira |
+| 571 | 假如爱有天意(电视剧《最食人间烟火色》插曲)-贺三 | 假如爱有天意 | 贺三 |
+| 572 | In The End | In The End | Linkin Park |
+| 573 | Shots (Broiler Remix)-Imagine Dragons | Shots | Broiler / Imagine Dragons |
+| 574 | Monody | Monody | TheFatRat / Laura Brehm |
+| 575 | The Show | The Show | Lenka |
+| 576 | 野子 (Live) | 我是歌手第四季 第3期 | 苏运莹 |
+| 577 | Gee | The First Mini Album Gee | 少女时代 (소녀시대) |
+| 578 | Ship In The Sand | Dear Me, Look Up | Marble Sounds |
+| 579 | Summertime Sadness | Summertime Sadness | Lana Del Rey |
+| 580 | Trouble Is A Friend-Lenka | Trouble Is A Friend - The Remixes | Lenka |
+| 581 | 慕情 (M-4) | 犬夜叉 音楽篇 | 和田薫 |
+| 582 | 十里亭-黄建威 | 十里亭 | 黄建威 |
+| 583 | 最浪漫的事-赵咏华&好妹妹 | 追梦人 | 赵咏华 / 好妹妹 |
+| 584 | Honor (Main Title Theme from "The Pacific") | The Pacific (Music From the HBO Miniseries) | Hans Zimmer / Geoff Zanelli / Blake Neely |
+| 585 | 花妖-刀郎 | 山歌寥哉 | 刀郎 |
+| 586 | 爱-小虎队 | 爱 | 小虎队 |
+| 587 | 兰亭序 (粤语版)-邓千荧 | 兰亭序 | 邓千荧 |
+| 588 | Requiem For A Tower | Escala | Escala |
+| 589 | 乌兰巴托的夜-左小祖咒 | 美国 The U.S.A（电影原声配乐） | 左小祖咒 |
+| 590 | I Love You (Remix) | I Love You | United Idol |
+| 591 | 你还要我怎样 | 意外 | 薛之谦 |
+| 592 | 发现爱 | 西界 | 林俊杰 / 金莎 |
+| 593 | 轻轻地告诉你-杨钰莹 | 月亮船 | 杨钰莹 |
+| 594 | 黑色毛衣-周杰伦 | 十一月的萧邦 | 周杰伦 |
+| 595 | 思念是一种病+爱人同志+爱如潮水+你现在还好吗(Live)-纵贯线 | Live in Taipei 出发/终点站 | 纵贯线 |
+| 596 | 桥边姑娘 | 桥边姑娘 | 海伦 |
+| 597 | 犯错 | 犯错 | 顾峰 / 斯琴高丽 |
+| 598 | 那年初夏 | 毕业了我们一无所有 | 任然 |
+| 599 | 北京欢迎你 | 北京2008年奥运会歌曲专辑 | 群星 |
+| 600 | Red River Valley | Cowboy Songs | Michael Martin Murphey |
+| 601 | 500 Miles | Buck The Trend | Peter, Paul & Mary |
+| 602 | 500 Miles | Christ Is My Hope | The Innocence Mission |
+| 603 | 500 Miles | Let's Folk | The Brothers Four |
+| 604 | 画离弦 (柯柯版) | 画离弦 | 柯柯柯啊 |
+| 605 | Ferrari-Jayvine Ramma | Ferrari | Jayvine Ramma |
+| 606 | Annie's Wonderland 安妮的仙境 | Wonderland | Bandari |
+| 607 | 阿凡达与屌丝男 | 心花路放 电影原声带 | 许鹤缤 |
+| 608 | 花 ~すべての人に心の花を~ (オリジナル・ヴァージョン) | ザ・ニュー・ベスト・オブ・喜納昌吉＆チャンプルース | 喜納昌吉 (きな しょうきち) |
+| 609 | Princesses Don't Cry-CARYS | Songs About Boys | CARYS |
+| 610 | Skinny Love | Skinny Love | Birdy |
+| 611 | 我的歌声里 | 我的歌声里 | 李代沫 |
+| 612 | 情人 | 海阔天空 | Beyond |
+| 613 | 给我一个吻-杨子姗 | 重返20岁 电影原声带 | 杨子姗 |
+| 614 | 桔梗谣 | 노들강변 매화타령 민요 | 노들강변 매화타령 민요 |
+| 615 | 为爱痴狂 | 《中国好声音》2012跨年演唱会 | 金志文 |
+| 616 | Mariage d'amour | Lettre à ma Mère | Richard Clayderman |
+| 617 | 我可以抱你吗 (Live)-孟根花 | 我可以抱你吗 | 孟根花 |
+| 618 | 世界第一等 | 世界第一等 | 浪哥 |
+| 619 | 晴天-周杰伦 | 叶惠美 | 周杰伦 |
+| 620 | Unable To Stay, Unwilling To Leave | Titanic: Music from the Motion Picture Soundtrack | James Horner |
+| 621 | 带我到山顶 | 听见凉山 | 赵艺涵 |
+| 622 | Baby | Baby | Justin Bieber / Ludacris |
+| 623 | 美丽的神话(Endless Love 2)-韩红、孙楠 | 恋曲神话 | 韩红 / 孙楠 |
+| 624 | 须尽欢(人间烟火)-海伦、刘兆宇 | 须尽欢·人间烟火 | 海伦 / 刘兆宇 |
+| 625 | 春娇与志明 | 春娇与志明 | 街道办GDC /欧阳耀莹 |
+| 626 | Nevada | Monstercat - Best of 2016 | Vicetone / Cozi Zuehlsdorff |
+| 627 | 游山恋-海伦 | 游山恋 | 海伦 |
+| 628 | 听妈妈的话 | 依然范特西 | 周杰伦 |
+| 629 | Whataya Want from Me-Adam Lambert | For Your Entertainment (Tour Edition) | Adam Lambert |
+| 630 | Jambalaya | 不朽的声音(人生最难忘的歌) | Carpenters |
+| 631 | 红尘情歌 | 情路无悔 | 高安 /黑鸭子组合 |
+| 632 | 海角七号-东来东往 | 路过.爱 | 东来东往 |
+| 633 | 须尽欢 (女版)-弹棉花的小花 | 须尽欢 (女版) | 弹棉花的小花 |
+| 634 | 莉莉安-宋冬野 | 安和桥北 | 宋冬野 |
+| 635 | Prendre sa main | Cri d'amour | Angel Lover |
+| 636 | 安静 | 范特西 | 周杰伦 |
+| 637 | 梦中蝶影 | 歌曲合辑 | 华语群星 |
+| 638 | 姑娘我爱你 | 姑娘我爱你 | 索朗扎西 |
+| 639 | 借我 | 算云烟 | 谢春花 |
+| 640 | Always With Me | 幸福的味道 | 木村弓 / 奥户巴寿 |
+| 641 | 총맞은것처럼 (像中枪一样)-白智英 | Sensibility | 白智英 (백지영) |
+| 642 | 兰亭序 | 魔杰座 | 周杰伦 |
+| 643 | The Red Sun | 20 Years of Achievement around the World | Richard Clayderman |
+| 644 | 快乐崇拜-潘玮柏、张韶涵 | Wu Ha | 潘玮柏 / 张韶涵 |
+| 645 | 纯真年代 | 大小世界 | 爱朵女孩 |
+| 646 | Vincent | Legendary Don McLean | Don McLean |
+| 647 | 平凡之路 | 猎户星座 | 朴树 |
+| 648 | 李白 | 模特 | 李荣浩 |
+| 649 | You | YOU | Approaching Nirvana |
+| 650 | Coming Home | Coming Home | Skylar Grey / Diddy-Dirty Money |
+| 651 | Turnin' | Young Rising Sons | Young Rising Sons |
+| 652 | 意外 | 意外 | 薛之谦 |
+| 653 | Cruel Summer-Taylor Swift | Lover | Taylor Swift |
+| 654 | Promise | Promise | sapientdream |
+| 655 | 那些年 | 那些年，我们一起追的女孩 电影原声带 | 胡夏 |
+| 656 | 有一种爱叫做放手 | 有一种爱叫做放手 | 阿木 |
+| 657 | 童年 | 童年 | 北京天使合唱团 |
+| 658 | 弱水三千 (抒情女声戏腔版)-柳桐非 | 弱水三千 (抒情女声戏腔版) | 柳桐非 |
+| 659 | Still D.R.E (Instrumental Version)-Dr. Dre Snoop Dogg | Still D.R.E. | Dr. Dre / Snoop Dogg |
+| 660 | 赤伶(DJ版) | 赤伶 | DJ名龙 |
+| 661 | 我最亲爱的 | 我的歌声里 | 李代沫 |
+| 662 | April 四月之春 | Sunrise Hill | Bandari |
+| 663 | Fight | Fight | BeatBrothers |
+| 664 | 我希望 | 匆匆那年 电视原声带 | 杨玏 |
+| 665 | 笑傲江湖曲(琴箫合奏)-胡伟立 | 武侠音乐系列之疗伤神法 | 胡伟立 |
+| 666 | 恋曲1990-高胜美 | 经典金选1 哭砂 | 高胜美 |
+| 667 | 知道不知道 | Rene | 刘若英 |
+| 668 | 屁-者来女、游戏科学、8082Audio | 《黑神话：悟空》游戏音乐精选集 | 者来女 / 游戏科学 / 8082Audio |
+| 669 | 春庭雪（DJ小瑞版） | 春庭雪（DJ小瑞版） | 小瑞 |
+| 670 | Jiazhen Leaves Fughi-Zhao Jiping | Lifetimes (Vivre!) [Original Motion Picture Soundtrack] | Zhao Jiping |
+| 671 | 花-喜納昌吉 | The Celebrations | 喜納昌吉 / チャンプルーズ |
+| 672 | Don't Worry Be Happy | Pretty Donkey Girl | Holly Dolly |
+| 673 | Say Hello | These Friends Of Mine | Rosie Thomas / Sufjan Stevens |
+| 674 | 大风吹 (Live)-刘惜君、王赫野 | 天赐的声音第二季 第12期 | 刘惜君 /王赫野 |
+| 675 | 海阔天空-G.E.M.邓紫棋 | T.I.M.E. | G.E.M.邓紫棋 |
+| 676 | 我记得 | 署前街少年 | 赵雷 |
+| 677 | The Right Path | Age of Innocence (Original Soundtrack) | Thomas Greenberg |
+| 678 | 相思 | 腔.调 | 毛阿敏 |
+| 679 | 云宫迅音-许镜清 | 西游记 电视剧配乐原声 | 许镜清 |
+| 680 | Seven Lonely Days | Remember When? - 25 Golden Memories | Georgia Gibbs |
+| 681 | 相对 | 子曰 第一册 | 子曰乐队 |
+| 682 | Sally Gardens | Spring | The O'Neill Brothers |
+| 683 | 2 Phút Hơn (KAIZ Remix) | 2 Phút Hơn (KAIZ Remix) | Pháo / KAIZ |
+| 684 | 你的酒馆对我打了烊-陈雪凝 | 你的酒馆对我打了烊 | 陈雪凝 |
+| 685 | Valder Fields | A Plea en Vendredi | Tamas Wells |
+| 686 | 诺言(中视八点档《孽海花》片头曲)-李翊君 | 诺言 | 李翊君 |
+| 687 | 刚好遇见你 | 刚好遇见你 | 李玉刚 |
+| 688 | Way Back then | 오징어게임 OST | 郑在日 (정재일) |
+| 689 | 轻轻地告诉你(电影《独行月球》七夕推广曲)-沈腾、马丽 | Moon Man (Original Motion Picture Soundtrack) - (《独行月球》电影原声专辑) | 沈腾 / 马丽 |
+| 690 | 探故知 (超梦幻DJ版)-浅影阿 | 探故知 | 浅影阿 |
+| 691 | 爱要坦荡荡-萧潇 | Beautiful Angel | 萧潇 |
+| 692 | 你的答案-阿冗 | 你的答案 | 阿冗 |
+| 693 | 借口-周杰伦 | 七里香 | 周杰伦 |
+| 694 | 敢问路在何方-蒋大为 | 中国歌唱大师名家经典 蒋大为 | 蒋大为 |
+| 695 | 桃花诺(电视剧《上古情歌》片尾曲)-G.E.M.邓紫棋 | 上古情歌 电视剧原声带 | G.E.M.邓紫棋 |
+| 696 | Luv Letter | 髙橋大輔～フェイヴァリット・ミュージック～ | 神津裕之 |
+| 697 | 海阔天空 | 一声所爱 大地飞歌（第九期） | 汪小敏 |
+| 698 | 半妖-和田薫 | TVアニメーション「犬夜叉」オリジナルサウンドトラックアルバム「犬夜叉 音楽篇」 | 和田薫 |
+| 699 | 男と女（男和女） | Standing Ovation | CHAGE and ASKA |
+| 700 | 万水千山总是情 | 万水千山总是情 电视剧原声带 | 汪明荃 |
+| 701 | 希望 | Grace & Charm | 陈慧琳 |
+| 702 | Anak (remix: Freddie Aguilar|Remix) | 清尘 | 清尘 |
+| 703 | Liability | Melodrama | Lorde |
+| 704 | Never Say Good Bye | 마이걸 | Mario & Nesty (마리오&네스티) |
+| 705 | 城府 | 自定义 | 许嵩 |
+| 706 | Rompasso-Angetenar（DEITIES remix）-DEITIES Ghetto Artist | Angetenar (DEITIES Remix) | DEITIES / Ghetto Artist |
+| 707 | All Falls Down | All Falls Down | Alan Walker / Noah Cyrus / Digital Farm Animals / Juliander |
+| 708 | 梦中的婚礼 | Richard Clayderman | Richard Clayderman |
+| 709 | Ferrari-Bebe Rexha | Expectations | Bebe Rexha |
+| 710 | Faded | Faded | Alan Walker / Iselin Solheim |
+| 711 | 须尽欢 (释怀版)-王梓钰 | 须尽欢（释怀版） | 王梓钰 |
+| 712 | 被遗忘的时光-蔡琴 | 出塞曲 | 蔡琴 |
+| 713 | Take It From Me | Say I Am You | The Weepies / Deb Talan / Steve Tannen |
+| 714 | You Belong To Me | To You | Carla Bruni |
+| 715 | 鼓楼 | 无法长大 | 赵雷 |
+| 716 | 发如雪 | 十一月的萧邦 | 周杰伦 |
+| 717 | Bad Romance (Radio Edit)-Lady Gaga | Bad Romance | Lady Gaga |
+| 718 | Windy Hill（风之谷） | Windy Hill | 羽肿 |
+| 719 | Bloom of Youth | クドわふたー オリジナル サウンドトラック | 清水淳一 |
+| 720 | Your Man | Double Cream 5: 20 Years of Nashville #1's 1992-2012 | Josh Turner |
+| 721 | 天地龙鳞(大型纪录片《紫禁城》主题歌)-王力宏 | 大型纪录片《紫禁城》主题歌音乐专辑 | 王力宏 |
+| 722 | 鸿雁-额尔古纳乐队 | 往日时光 | 额尔古纳乐队 |
+| 723 | 热爱105°C的你 | 热爱105°C的你 | 腾格尔 / 艾伦 / 沈腾 |
+| 724 | Eventide | Eventide | Nylon |
+| 725 | Because of You | Because Of You | Kelly Clarkson |
+| 726 | 等爱的玫瑰-凤凰传奇 | 吉祥如意 | 凤凰传奇 |
+| 727 | Demons | Continued Silence EP | Imagine Dragons |
+| 728 | Take Me To Church | Bravo Hits 86 | Hozier |
+| 729 | Just One Last Dance (Album Version) | Key To My Soul | Sarah Connor /Marc Terenzi |
+| 730 | Love The Way You Lie (Part III (Original Demo)) | Relaxing Acoustic | Skylar Grey |
+| 731 | 可能否-木小雅 | 可能否 | 木小雅 |
+| 732 | 老男孩 | 父亲 | 筷子兄弟 |
+| 733 | The Bolter(逃脱者)-Taylor Swift | THE TORTURED POETS DEPARTMENT: THE ANTHOLOGY | Taylor Swift |
+| 734 | 安和桥（女声版）-藤柒吖 | 安和桥 | 藤柒吖 |
+| 735 | 我是一只小小鸟 | 我是一只小小鸟 | 赵传 |
+| 736 | 漂洋过海来看你-刘明湘 | 我不要再比了 | 刘明湘 |
+| 737 | 星晴-周杰伦 | Jay | 周杰伦 |
+| 738 | Shots-Imagine Dragons | Shots | Imagine Dragons |
+| 739 | Fragile-George Skaroulis | Reunion | George Skaroulis |
+| 740 | 青丝（DJ小瑞版） | 青丝（一缕青丝一声叹） | 小瑞 |
+| 741 | 独家记忆 | 独家记忆 (Hong Kong Version) | 陈小春 |
+| 742 | Be What You Wanna Be | Darin | Darin |
+| 743 | 好久不见 | 认了吧 | 陈奕迅 |
+| 744 | A Place Called You | Enchanted | Emma Stevens |
+| 745 | Young And Beautiful | Triple J Hottest 100 Vol 21 | Lana Del Rey |
+| 746 | 长路漫漫任我闯 | 林子祥精选之天长地久 | 林子祥 |
+| 747 | Frail Love | Frail Love | Cloves |
+| 748 | Scarborough Fair | The Very Best of Sarah Brightman 1990-2000 | Sarah Brightman |
+| 749 | 从头再来 | 经典20年 珍藏锦集 | 刘欢 |
+| 750 | 浮夸 | U-87 | 陈奕迅 |
+| 751 | Asphyxia 窒息 | asphyxia | 逆时针向 |
+| 752 | The Ocean (Radio Edit) | The Ocean | Mike Perry / SHY Martin |
+| 753 | 琴师-要不要买菜 | 琴师 | 要不要买菜 |
+| 754 | 西海情歌-黑鸭子 | 典盛集5 | 黑鸭子 |
+| 755 | 乌兰巴托的夜-葱香科学家（王悠然） | 乌兰巴托的夜 | 葱香科学家（王悠然） |
+| 756 | 听 | 拾 | 张杰 |
+| 757 | Lonely | Nana | Nana |
+| 758 | 冰雨-刘德华 | 爱在刻骨铭心时 | 刘德华 |
+| 759 | Unity | Sounds of Syndication, Vol .1 (Presented by Syndicate) | TheFatRat |
+| 760 | Hey, Soul Sister | Save Me, San Francisco | Train |
+| 761 | Waltz No.6 'Petit Chien' in D Flat Major Op.40-1 | 越听越聪明 1 | Classical Artists |
+| 762 | 我们的纪念-弦子 | 我们的纪念 | 弦子 |
+| 763 | Elsinore Revisited(重访埃尔西诺) | Rosencrantz & Guildenstern are Undead | Sean Lennon |
+| 764 | Too Far | King in the Mirror | Anna F |
+| 765 | Inspire | Serenity | Capo Productions |
+| 766 | 映山红(电影《闪闪的红星》插曲)-刘欢 | 六十年代生人 | 刘欢 |
+| 767 | Happy-Pharrell Williams | Happy (From "Despicable Me 2") | Pharrell Williams |
+| 768 | 让我偷偷看你 | 阿弥陀佛么么哒·一个孩子的心愿 | 赵雷 |
+| 769 | Collapsing World(崩溃的世界)-Lightscape | Collapsing World | Lightscape |
+| 770 | やわらかな光(柔和之光)-やまだ豊 | フジテレビ系ドラマ「僕のいた時間」オリジナルサウンドトラック - (日剧《我存在的时间》原声带) | やまだ豊 |
+| 771 | 夜的钢琴曲五 | 夜的钢琴曲 Demo集 | 石进 |
+| 772 | Sutter's Mill | The Music of Dan Fogelberg | Dan Fogelberg |
+| 773 | Please Don't Go | Please Don't Go | Joel Adams |
+| 774 | 曾经的你 | 每一刻都是崭新的 | 许巍 |
+| 775 | 最伟大的作品-周杰伦 | 最伟大的作品 | 周杰伦 |
+| 776 | Don't Let Me Fall-Lenka | Lenka (Expanded Edition) | Lenka |
+| 777 | Stay Here Forever | Valentine's Day OST | Jewel |
+| 778 | 存在 | 生无所求 | 汪峰 |
+| 779 | Stay Alive | The Secret Life Of Walter Mitty (Music From And Inspired By The Motion Picture) | José González |
+| 780 | Counting Stars-OneRepublic | Native (Deluxe Version) | OneRepublic |
+| 781 | 往生咒（黑神话：悟空）-游戏科学 | 黑神话：悟空（Black Myth：WuKong） | 游戏科学 |
+| 782 | 我就喜欢你这样的丫头 | 匆匆那年 电视原声带 | 杜维瀚 |
+| 783 | Everybody | Everybody | Ingrid Michaelson |
+| 784 | 传奇 | 传奇 | 王菲 |
+| 785 | 易燃易爆炸 | 如也 | 陈粒 |
+| 786 | 飞向别人的床 | 飞向别人的床 | 沉珂（C.K）& 光光 |
+| 787 | 赤伶 (弹唱版) | 赤伶 | 孙鹏凯 |
+| 788 | Astronomia（黑人抬棺古风版） | 黑人抬棺古风版 | litterzy、水玥儿 |
+| 789 | 是否我真的一无所有(电影《飚城》主题曲)-王杰 | 白羽毛之恋 华语典藏情歌 Vol.2 | 王杰 |
+| 790 | I Want My Tears Back | Imaginaerum | Nightwish |
+| 791 | 红颜 | MuSiC混合体 | 胡彦斌 |
+| 792 | 혼자시킨 사랑 独自的爱情 | 명랑소녀 성공기 OST | True Bird |
+| 793 | 潮湿的心 | 蜕变1少女的心情故事 | 卓依婷 |
+| 794 | brave heart | brave heart | 宮崎歩 |
+| 795 | 世界第一等-伍佰 | 滚石香港黄金十年 伍佰精选 | 伍佰 |
+| 796 | 明天过后 | 明天过后 | 张杰 |
+| 797 | 暖暖-1个球 | 暖暖 | 1个球 |
+| 798 | Love Theme | 명랑소녀 성공기 OST | 吴振宇 |
+| 799 | Read My Mind | Jade | Sweetbox |
+| 800 | 千里之外-周杰伦、费玉清 | 依然范特西 | 周杰伦/费玉清 |
+| 801 | Let It Out | Let It Out | Frances |
+| 802 | Love Song | 명랑소녀 성공기 OST | 赵长赫 |
+| 803 | 芒种(梦幻西游普陀山门派曲)-腾格尔 | 芒种 | 腾格尔 |
+| 804 | 飞得更高 | 笑着哭 | 汪峰 |
+| 805 | 花火 | 花火 | 汪峰 |
+| 806 | 直到永远 | 生死不离 我们在一起 | 汪峰 |
+| 807 | 跟往事干杯 | 不朽金曲精选 Ⅰ | 姜育恒 |
+| 808 | 枫-周杰伦 | 十一月的萧邦 | 周杰伦 |
+| 809 | 蓝莲花 | 时光.漫步 | 许巍 |
+| 810 | 娃娃脸 | 娃娃脸 | 后弦 |
+| 811 | 我爱你中国 | 怒放的生命 | 汪峰 |
+| 812 | 星象仪 プラネタリウム | プラネタリウム | 大塚爱 |
+| 813 | 推理(オリジナル・ヴァージョン)-大野克夫 | 「名探偵コナン」サントラ・スーパー・ベスト- (名侦探柯南) | 大野克夫 |
+| 814 | 一直很安静 | 寂寞在唱歌 | 阿桑 |
+| 815 | 生活不止眼前的苟且 | 生活不止眼前的苟且 | 许巍 |
+| 816 | Mark's Theme-顾嘉辉 | 英雄本色1&2 | 顾嘉辉 |
+| 817 | Tears Of A Clown | Mastercutor | U.D.O. |
+| 818 | 運命のルーレット廻して (转动命运之轮) | 運命のルーレット廻して | ZARD (ザード) |
+| 819 | The Dawn-Dreamtale | Beyond Reality (Japanese Edition) | Dreamtale |
+| 820 | 兰亭序 (粤语版) (Single Version) | 兰亭序 | 王十三 |
+| 821 | For Free | Folk For Kids | Lana Del Rey / Zella Day / Weyes Blood |
+| 822 | Poker Face-Lady Gaga | Poker Face | Lady Gaga |
+| 823 | My Destiny (我的命运) | 별에서 온 그대 OST Part 1 | LYn (린) |
+| 824 | 亲爱的路人 | 亲爱的路人 | 刘若英 |
+| 825 | Casablanca(卡萨布兰卡)-Bertie Higgins | Movie 930 | Bertie Higgins |
+| 826 | 等不到的爱 | 裸婚时代 电视剧原声带 | 文章 |
+| 827 | Call Me Maybe | Call Me Maybe | Carly Rae Jepsen |
+| 828 | 花开在眼前 | 花开在眼前 | 韩磊 |
+| 829 | 如果不能好好爱 | 如果不能好好爱 | 吴克群 |
+| 830 | 童年 | 纵贯线演唱会 | 罗大佑、李宗盛、张震岳、周华健 |
+| 831 | 魔訶不思議アドベンチャー! | ドラゴンボール全曲集 | 高橋洋樹 |
+| 832 | 我是一只小小鸟-任贤齐&李宗盛 | 台湾男儿任贤齐认真精选辑 | 任贤齐 / 李宗盛 |
+| 833 | 白羊座的忧伤-石进 | 夜的钢琴曲Ⅱ | 石进 |
+| 834 | One Night In 北京 | SHIN 同名专辑 | 信乐团 |
+| 835 | The Monster | The Monster | Eminem / Rihanna |
+| 836 | 1%-Oscar Scheller、Lily Allen | 1% | Oscar Scheller / Lily Allen |
+| 837 | Groundhog Day | Groundhog Day | Em Beihold |
+| 838 | 我期待-张雨生 | 卡拉OK.台北.我 | 张雨生 |
+| 839 | Amazing Grace 天赐恩宠 | 苏格兰音乐之旅 苏格兰风笛 | 群星 |
+| 840 | 童年-张艾嘉 | 童年 | 张艾嘉 |
+| 841 | 漂洋过海来看你-孙露 | 寂寞女人心 | 孙露 |
+| 842 | 兰亭序【笛子版】-亿只张勤洗 | 兰亭序 | 亿只张勤洗 |
+| 843 | 小仙女 | 武侠音乐系列之缠绵悱恻 （截取版） | 麦振鸿 |
+| 844 | Élan | Élan | Nightwish |
+| 845 | 美丽的神话Ⅰ(Endless Love 1)-成龙、金喜善 | 神话 电影原声带 | 成龙 / 金喜善 |
+| 846 | 下个路口见 （完整版）-藤柒吖 | 下个路口见 | 藤柒吖 |
+| 847 | 爱你在心口难开-高胜美 | 怀念老歌七 | 高胜美 |
+| 848 | Fengxia Leaves Her Parents-Zhao Jiping | Lifetimes (Vivre!) [Original Motion Picture Soundtrack] | Zhao Jiping |
+| 849 | The Hampster Dance Song-Hampton the Hampster | The Hamsterdance Album | Hampton the Hampster |
+| 850 | Dans la maison (Thème)-Philippe Rombi | Dans la maison | Philippe Rombi |
+| 851 | 一千年以后(A Thousand Years Later)-林俊杰 | 编号89757 | 林俊杰 |
+| 852 | 「名探偵コナン」~メインテーマ-大野克夫 | 「名探偵コナン」メインテーマ | 大野克夫 |
+| 853 | 万里の長城-太田美知彦 | 中華一番! スペシャルTVオンエアーミックス& ― オリジナル・サウンドトラック | 太田美知彦 |
+| 854 | 喜剧之王 | 喜剧之王 | 李荣浩 |
+| 855 | Tennessee-Hans Zimmer | Pearl Harbor [O.S.T] | Hans Zimmer |
+| 856 | 浮沉的兄弟-戎祥 | 浮沉的兄弟 | 戎祥 |
+| 857 | 幸せ（幸福）-小林幸子 | 小林幸子全曲集 2013 | 小林幸子 |
+| 858 | Liekkas | Assogattis: By The Embers | Sofia Jannok |
+| 859 | 绒花(电影《芳华》片尾曲)-韩红 | 绒花 | 韩红 |
+| 860 | 不是因为寂寞才想你-T.R.Y. | 精彩TRY | T.R.Y. |
+| 861 | 郎的诱惑-凤凰传奇 | 最炫民族风 | 凤凰传奇 |
+| 862 | 我真的受伤了-张学友 | 学友 热 | 张学友 |
+| 863 | 我想和你一起去海边-江惠莲 | 伍六七 原声大碟 | 江惠莲 |
+| 864 | For the World-谭盾 | Late Night Tales: Air | 谭盾 |
+| 865 | Scotland the Brave 苏格兰勇士 | 苏格兰音乐之旅 苏格兰风笛 | 群星 |
+| 866 | 月牙湾 | 爱.歌姬 | F.I.R. |
+| 867 | Gangsta Bop | Konvicted | Akon |
+| 868 | Hallelujah | Warmer In The Winter (Deluxe Edition) | Lindsey Stirling |
+| 869 | Nijamena (BGM版) | Nijamena | H2s |
+| 870 | 兰亭序-Simyee陈芯怡 | 兰亭序（粤语完整版） | Simyee陈芯怡 |
+| 871 | 弱水三千-唐伯虎Annie、伯爵Johnny | 弱水三千 | 唐伯虎Annie / 伯爵Johnny |
+| 872 | O Come O Come Emmanuel-Tommee Profitt | The Birth Of A King | Tommee Profitt |
+| 873 | 二泉映月 | 阿炳全集 | 阿炳 |
+| 874 | 男儿当自强 | 笑傲歌坛 传世经典 | 林子祥 |
+| 875 | 上海滩 | 上海滩 | 叶丽仪 |
+| 876 | 我和你 | 北京2008 奥运会、残奥会开闭幕式主题歌曲专辑 | 刘欢 / Sarah Brightman |
+| 877 | 算你狠 | 绝对收藏 | 陈小春 |
+| 878 | 黄种人 | 黄·锋 | 谢霆锋 |
+| 879 | 时间煮雨(电影《小时代》主题曲)-郁可唯 | 小时代 电影原声带 | 郁可唯 |
+| 880 | Croatian Rhapsody | The Piano Player | Maksim Mrvica |
+| 881 | He's a Pirate | Pirates of the Caribbean: The Curse of the Black Pearl | Klaus Badelt |
+| 882 | Natural-Imagine Dragons | Origins (Deluxe) | Imagine Dragons |
+| 883 | 星月神话 | 女人又一次哭泣 | 金莎 |
+| 884 | 夜上海 | 夜上海精选 | 周璇 |
+| 885 | 带你去旅行 | 带你去旅行 | 校长（张驰） |
+| 886 | 天下第一 | 武侠音乐系列之豪气中天 （截取版） | 麦振鸿 / 罗坚 |
+| 887 | 飘洋过海来看你-文武贝 | 文武贝钢琴改编作品集（2015年全集） | 文武贝 |
+| 888 | 没有你的日子我真的好孤单-韩晶 | 不要用我的爱来伤害我 | 韩晶 |
+| 889 | 给我一个吻-张露 | 群星会 38 张露 (珍藏系列) | 张露 |
+| 890 | '97爱情宣言 | 狼 97黄金自选辑 | 齐秦 |
+| 891 | 东风破-欧阳耀莹 | 欧阳耀莹 Cover合辑 | 欧阳耀莹 |
+| 892 | 外面的世界 | 燃烧爱情（狼之旅） | 齐秦 |
+| 893 | 兄弟情谊-赵季平 | 水浒传 原声音乐 | 赵季平 |
+| 894 | 小酒窝 | JJ陆 | 林俊杰 / 蔡卓妍 |
+| 895 | Past Lives | Drowning | Slushii |
+| 896 | 往事随风 | 痛并快乐着 | 齐秦 |
+| 897 | Go Time | Go Time | Mark Petrie |
+| 898 | Only Love(电视剧《妙手仁心 II》插曲)-Trademark | #Love | Trademark |
+| 899 | 日不落-蔡依林 | 特务J - (Agent J) | 蔡依林 |
+| 900 | 晚秋-毛宁 | 晚秋 | 毛宁 |
+| 901 | 难念的经(1997年TVB版电视剧《天龙八部》片头曲)-周华健 | 电视剧歌曲大全 | 周华健 |
+| 902 | 李香兰-张学友 | Jacky Cheung 15 | 张学友 |
+| 903 | Someone to Stay | Someone to Stay | Vancouver Sleep Clinic |
+| 904 | The Portrait | Titanic: Special Edition | James Horner |
+| 905 | 霜雪千年 (官方重置版)-洛天依Official、乐正绫 | 霜雪千年 (官方重置版) | 洛天依Official / 乐正绫 |
+| 906 | 看见-陈鸿宇、游戏科学、8082Audio | 《黑神话：悟空》游戏音乐精选集 | 陈鸿宇 / 游戏科学 / 8082Audio |
+| 907 | 假如爱有天意-李健 | 李健 | 李健 |
+| 908 | 那年我双手插兜 不知道什么叫做对手 | 那年我双手插兜 不知道什么叫做对手（语录版） | 黑左 / 莎馬淑鳐 / 刘liu创意人 |
+| 909 | Cute Pinch(PHONK)(将军进行曲)-BOY、刘艺诚、KKK | Cute Pinch(PHONK) | BOY / 刘艺诚 / KKK |
+| 910 | 你还欠我一个拥抱 | 很有爱 | 后弦 / Sara |
+| 911 | Strength of a Thousand Men | Archangel | Two Steps From Hell |
+| 912 | 匆匆那年 | 匆匆那年 电影原声带 | 王菲 |
+| 913 | 莫问归期-蒋雪儿、七叔（叶泽浩） | 莫问归期 | 蒋雪儿 / 七叔（叶泽浩） |
+| 914 | 说好的幸福呢-周杰伦 | 魔杰座 | 周杰伦 |
+| 915 | 存在-雷婷 | 存在 | 雷婷 |
+| 916 | 麻雀-李荣浩 | 麻雀 | 李荣浩 |
+| 917 | 一路 | 匆匆那年 电视原声带 | 白敬亭 / 杨玏 / 杜维瀚 |
+| 918 | Spirit of the Wild | Age of Wonders | BrunuhVille |
+| 919 | 命运 운명 | 풀 하우스 OST (KBS 미니시리즈) | Why |
+| 920 | 青い空に出逢えた(TV Mix) | 中華一番! スペシャルTVオンエアーミックス& ― オリジナル・サウンドトラック | 辻尾有紗 |
+| 921 | 大海~ | Asia | THE JAYWALK |
+| 922 | 男人海洋-周传雄 | 男人.海洋 | 周传雄 |
+| 923 | 映山红-韩红 | 红歌② | 韩红 |
+| 924 | 热爱105°C的你 | 热爱105°C的你 | 阿肆 |
+| 925 | Flavor Of Life | Flavor Of Life | 宇多田ヒカル |
+| 926 | 披着羊皮的狼-刀郎 | 披着羊皮的狼 | 刀郎 |
+| 927 | 我的未来不是梦-张雨生 | 6个朋友 | 张雨生 |
+| 928 | 阳光宅男-周杰伦 | 我很忙 | 周杰伦 |
+| 929 | 我们的纪念-弦子 | 我们的纪念 | 弦子 |
+| 930 | Death Of Titanic | Titanic: Music from the Motion Picture Soundtrack | James Horner |
+| 931 | Lordly (Instrumental Mix)-Feder | Lordly (Instrumental Mix) | Feder |
+| 932 | 最浪漫的事-赵咏华 | 我的爱我的梦我的家 | 赵咏华 |
+| 933 | 孤勇者_凤凰传奇 | 孤勇者 | 凤凰传奇 |
+| 934 | 不如不见 | What's Going On…? | 陈奕迅 |
+| 935 | Distant Memories | Titanic: Music from the Motion Picture Soundtrack | James Horner |
+| 936 | 偏爱 | 破天荒 | 张芸京 |
+| 937 | 爱的代价(The Price of Love 电影《念念》首波宣传曲)-张艾嘉 | 爱的代价 | 张艾嘉 |
+| 938 | 大侠霍元甲(电视剧《大侠霍元甲》主题曲)-叶振棠 | 叶振棠精选全集(珍藏版) | 叶振棠 |
+| 939 | 我们的纪念-徐薇 | 我们的纪念 | 徐薇 |
+| 940 | Diamonds | Diamonds | Rihanna |
+| 941 | 風の住む街（风居住的街道）-磯村由紀子 | 風の住む街 | 磯村由紀子 |
+| 942 | 还有我-任贤齐 | 如果没有你 | 任贤齐 |
+| 943 | 太多(电视剧《穿越时空的爱恋》片头曲)-陈冠蒲 | 就让你走 | 陈冠蒲 |
+| 944 | 绅士-薛之谦 | 绅士 | 薛之谦 |
+| 945 | Je m'appelle Hélène | Hélène | Hélène Rolles |
+| 946 | 我欲成仙 | 西游记后传片头曲 | 刘欢 |
+| 947 | 阿普的思念(写给爷爷的歌)-诺米么Lodmemo | risingstar12.6 | 诺米么Lodmemo |
+| 948 | 新套马杆-乌兰托娅 | 新套马杆 | 乌兰托娅 |
+| 949 | 牵丝戏-银临、Aki阿杰 | 牵丝戏 | 银临 / Aki阿杰 |
+| 950 | 希望 (国语) | 我是阳光的 | 陈慧琳 |
+| 951 | 双截棍-周杰伦 | 范特西 | 周杰伦 |
+| 952 | 我想当风(电影《抓娃娃》片尾曲)-鹿先森乐队 | 我想当风 | 鹿先森乐队 |
+| 953 | Something Just Like This | Something Just Like This | The Chainsmokers / Coldplay |
+| 954 | 暖暖 (香皂泡DJ版)-香皂泡 | 暖暖 | 香皂泡 |
+| 955 | 探故知-浅影阿、汐音社 | 探故知 | 浅影阿 / 汐音社 |
+| 956 | 玫瑰花的葬礼-许嵩 | 许嵩单曲集 | 许嵩 |
+| 957 | 花海-周杰伦 | 魔杰座 | 周杰伦 |
+| 958 | Children of the Dark | Together Till the End | Mono Inc. / Joachim Witt / Tilo Wolff / Chris Harms |
+| 959 | 極楽浄土 | 約束 -Promise code- | GARNiDELiA |
+| 960 | 作曲家 | 李荣浩 | 李荣浩 |
+| 961 | 辞九门回忆(DJ版) | 未知 | 未知 |
+| 962 | 当爱已成往事(电影《霸王别姬》主题曲)-林忆莲、李宗盛 | 我们的主打歌 | 林忆莲 / 李宗盛 |
+| 963 | 黑色幽默-周杰伦 | Jay | 周杰伦 |
+| 964 | 须尽欢(正式授权版)-要不要买菜 | 须尽欢 | 要不要买菜 |
+| 965 | 盗将行-花粥、马雨阳 | 粥请客（二） | 花粥 / 马雨阳 |
+| 966 | 诺言 (正式版)-海来阿木 | 诺言 (正式版) | 海来阿木 |
+| 967 | Maga-Such a Whore（Maga remix）-Maga | Such a Whore | Maga |
+| 968 | 闯将令-香港中乐团 于会咏 胡登跳 | 功夫 电影原声大碟 | 香港中乐团 / 于会咏 / 胡登跳 |
+| 969 | 黑暗中的舞者 | 寂静的天空 | 黛青塔娜 / HAYA乐团 |
+| 970 | 亲爱的旅人啊-周深 | 亲爱的旅人啊《千与千寻》（Cover 木村弓） | 周深 |
+| 971 | 銀の龍の背に乗って | 銀の龍の背に乗って | 中島みゆき |
+| 972 | She Is My Sin-Nightwish | Tales from the Elvenpath | Nightwish |
+| 973 | To Ramona | The Complete Album Collection Vol.1 | Bob Dylan |
+| 974 | Azul | Acoustik Guitar | John H. Clarke |
+| 975 | 痴情冢（完整版）-吴严武 | 痴情冢（完整版） | 吴严武 |
+| 976 | Opening | 少林足球 电影原声带 | 黄英华 |
+| 977 | Natural-Imagine Dragons | Origins (Deluxe) | Imagine Dragons |
+| 978 | Feel Me-Selena Gomez | Feel Me | Selena Gomez |
+| 979 | Hummell Gets The Rockets | The Rock (Original Motion Picture Score) | Nick Glennie-Smith /Harry Gregson-Williams |
+| 980 | 星の下での邂逅-赵大鼾 | 星の下での邂逅 | 赵大鼾 |
+| 981 | Impossible-Two Steps From Hell | Unleashed | Two Steps From Hell |
+| 982 | 爱是你我(Live)-徐子尧、刀郎 | 爱是你我 | 徐子尧、刀郎 |
+| 983 | Love From Me-Johnson Rodgie | Love From Me | Johnson Rodgie |
+| 984 | 猜不透 | 我爱上的 | 丁当 |
+| 985 | Samba-Ludovico Einaudi | I Giorni | Ludovico Einaudi |
+| 986 | Håll Om Mig-Nanne Grönvall | Melodifestivalen 1958-2013 | Nanne Grönvall |
+| 987 | 难却 | 难却 | 平生不晚 |
+| 988 | Until You-Shayne Ward | Breathless | Shayne Ward |
+| 989 | 梦醒时分-杨钰莹 | 我有一段情 | 杨钰莹 |
+| 990 | 王招君 (你看你拉住我的模样)(《寻汉计》电影推广曲)-任素汐 | 王招君 (你看你拉住我的模样) | 任素汐 |
+| 991 | Old Threads-Deep East Music | Vintage Sunshine | Deep East Music |
+| 992 | 甜甜的-周杰伦 | 我很忙 | 周杰伦 |
+| 993 | Not Angry-Chris James | Not Angry | Chris James |
+| 994 | 萤火之森-CMJ | 萤火之森 | CMJ |
+| 995 | 万疆-李玉刚 | 万疆 | 李玉刚 |
+| 996 | 日不落(温柔抒情版)-藤柒吖 | 日不落 | 藤柒吖 |
+| 997 | 友谊天长地久-杨钰莹、毛宁 | 快乐时光（12）世界名歌精选（一） | 杨钰莹 / 毛宁 |
+| 998 | 珊瑚海-周杰伦、Lara梁心颐 | 十一月的萧邦 | 周杰伦 / Lara梁心颐 |
+| 999 | Lonely Dance-Vexento | Soul Lifting Melodic Tracks | Vexento |
+| 1000 | 土坡上的狗尾草-卢润泽 | 土坡上的狗尾巴草 | 卢润泽 |
+| 1001 | Closer-The Chainsmokers、Halsey | Closer | The Chainsmokers / Halsey |
+| 1002 | 游山恋·2024-游戈、哦漏、听潮阁 | 游山恋·2024 | 游戈 / 哦漏 / 听潮阁 |
+| 1003 | 慢慢喜欢你-莫文蔚 | 我们在中场相遇 | 莫文蔚 |
+| 1004 | Opening Credits-Hans Zimmer | Call of Duty: Modern Warfare 2 OST | Hans Zimmer |
+| 1005 | 青花瓷-Simyee陈芯怡 | 青花瓷 (粤语版) | Simyee陈芯怡 |
+| 1006 | 茉莉花(江苏民歌)-龚琳娜 | 走西口 | 龚琳娜 |
+| 1007 | 沈园外 (DJ版)-阿YueYue、戾格、小田音乐社 | 沈园外 | 阿YueYue / 戾格 / 小田音乐社 |
+| 1008 | 棉花糖-至上励合 | 降临 | 至上励合 |
+| 1009 | Samsara-Tungevaag & Raaban | Club Sounds Vol.73 | Tungevaag & Raaban |
+| 1010 | WakeJHONK(生于华夏)-Klee | WAKE | Klee |
+| 1011 | Dream-Priscilla Ahn | A Good Day | Priscilla Ahn |
+| 1012 | 今天你要嫁给我(Marry Me Today)-蔡依林、陶喆 | 太美丽 | 蔡依林 / 陶喆 |
+| 1013 | The X-Files (Original Version)-Mark Snow | The X Files? | Mark Snow |
+| 1014 | 蓝色土耳其-周传雄 | 蓝色土耳其 | 周传雄 |
+| 1015 | BOOM-Tiësto / Sevenn | BOOM | Tiësto / Sevenn |
+| 1016 | 初识太极 | 太极张三丰 电影原声带 | 胡伟立 |
+| 1017 | At Anchor | The Airship | Port Blue |
+| 1018 | 7 Years-MADILYN、Josh Evans | 7 Years | MADILYN / Josh Evans |
+| 1019 | 霜雪千年-浅影阿 | 霜雪千年 | 浅影阿 |
+| 1020 | 以父之名-周杰伦 | 叶惠美 | 周杰伦 |
+| 1021 | 愿得一人心-李行亮 | 愿得一人心 | 李行亮 |
+| 1022 | 青花-周传雄 | 蓝色土耳其 | 周传雄 |
+| 1023 | 难却 (DJ版0.85x|待上浓妆好戏开场) | 难却 | 平生不晚 |
+| 1024 | 我落泪情绪零碎-周杰伦 | 跨时代 | 周杰伦 |
+| 1025 | 同桌的你(电影《同桌的你》片尾主题曲)-胡夏 | 同桌的你 | 胡夏 |
+| 1026 | 悬溺-葛东琪 | 第二街区 | 葛东琪 |
+| 1027 | 我要你(电影《驴得水》主题曲)-任素汐 | 我要你 | 任素汐 |
+| 1028 | 遇上你是我的缘-央金兰泽 | 爱琴海 | 央金兰泽 |
+| 1029 | Special Ops-Silver Screen | Under Siege | Silver Screen |
+| 1030 | Frontier-Doctor Vox | Level Up | Doctor Vox |
+| 1031 | 芦苇飞（哈市DJ小鹏2024）-泡芙芙Scarlett | 芦苇飞（哈市DJ小鹏2024） | 泡芙芙Scarlett |
+| 1032 | Electric Romeo | Themes for Orchestra and Choir 2 - Abbey Road | Immediate Music |
+| 1033 | 賭神 | 赌神 电影原声 | 卢冠廷 |
+| 1034 | 那盏茶 (新编版)-金志文 | 那盏茶 (新编版) | 金志文 |
+| 1035 | 下雨天-南拳妈妈 | 优の良曲 南搞小孩 | 南拳妈妈 |
+| 1036 | 姑娘别哭泣（弹唱版）-柯柯柯啊 | 姑娘别哭泣 | 柯柯柯啊 |
+| 1037 | 美酒加咖啡-邓丽君 | 花样年华 | 邓丽君 |
+| 1038 | 真心英雄 (Live)-纵贯线 | Live in Taipei 出发/终点站 | 纵贯线 |
+| 1039 | 秘密-卡洛儿 | 秘密 | 卡洛儿 |
+| 1040 | Time (Official)-MKJ | Time After Time | MKJ |
+| 1041 | 琴师-音频怪物 | 老妖的奇异之旅 | 音频怪物 |
+| 1042 | 我的地盘-周杰伦 | 七里香 | 周杰伦 |
+| 1043 | 但愿人长久-邓丽君 | 但愿人长久 15周年纪念集 | 邓丽君 |
+| 1044 | The Next Episode | The Next Episode | Dr. Dre / Snoop Dogg / Kurupt / Nate Dogg |
+| 1045 | 会呼吸的痛-梁静茹 | 崇拜 | 梁静茹 |
+| 1046 | 纸短情长 (完整版)-烟把儿 | 纸短情长 | 烟把儿 |
+| 1047 | 你潇洒我漂亮-韩宝仪 | 台湾福建 畅销金曲沙龙镭射效果音乐 | 韩宝仪 |
+| 1048 | 驼铃-刀郎 | 披着羊皮的狼 | 刀郎 |
+| 1049 | 爱要坦荡荡 (Live)-丁丁 | 《中国好声音》2012跨年演唱会 | 丁丁 |
+| 1050 | Italia e voi（Orginal Mix）-HSHK | Italia e voi | HSHK / 贰皮 / VodKa / Pnan |
+| 1051 | かごめと犬夜叉 | TVアニメーション「犬夜叉」オリジナルサウンドトラックアルバム「犬夜叉 音楽篇」 | 和田薫 |
+| 1052 | Rather Be(宁愿)-Clean Bandit、Jess Glynne | Rather Be | Clean Bandit / Jess Glynne |
+| 1053 | 琵琶语-林海 | 林海影视配乐精选 | 林海 |
+| 1054 | 비오는 소리 (Intro)下雨的声音-July | To Heaven | July |
+| 1055 | 北国之春-邓丽君 | 邓丽君 纪念特别专辑 第二辑 | 邓丽君 |
+| 1056 | アシタカせっ記 (The Legend of Ashitaka)-久石让 | もののけ姫 イメージアルバム | 久石让 (ひさいし じょう) |
+| 1057 | Past Lives-Jasper、Martin Arteta | Past Lives | Jasper / Martin Arteta / 11:11 Music Group |
+| 1058 | 我们的爱-F.I.R. | 同名专辑 | F.I.R. |
+| 1059 | K歌之王-陈奕迅 | 打得火热 | 陈奕迅 |
+| 1060 | Winter Without You-Gloria Kim | Winter Without You | Gloria Kim |
+| 1061 | 泪桥-伍佰 | 泪桥 | 伍佰 & China Blue |
+| 1062 | 喀什噶尔胡杨-刀郎 | 喀什噶尔胡杨 | 刀郎 |
+| 1063 | 成全(电视剧《梦想成真》片头曲)-刘若英 | 年华 | 刘若英 |
+| 1064 | Run Me Out-Zola Jesus | How to Get Away with Murder | Zola Jesus |
+| 1065 | Pilgrimage-Jannik | Pilgrimage Epic Orchestral | Jannik |
+| 1066 | 青花瓷 | 再醉一次.精选二 | 刘芳 |
+| 1067 | 情人-刀郎 | 2002年的第一场雪 | 刀郎 |
+| 1068 | 云宫迅音（Black Myth：WuKong）-游戏科学 | 黑神话：悟空（Black Myth：WuKong） | 游戏科学 |
+| 1069 | We No Speak Americano(UK Radio Edit)-Yolanda Be Cool | We No Speak Americano | Yolanda Be Cool |
+| 1070 | 门楼-赵季平 | 大宅门 音乐专辑 | 赵季平 |
+| 1071 | 桔梗谣-卢爱兰 | 朝鲜族民歌 《桔梗谣 . 道拉基》中国音乐地图 听见吉林 | 卢爱兰 |
+| 1072 | 爱的飞行日记-周杰伦、杨瑞代 | 跨时代 | 周杰伦 / 杨瑞代 |
+| 1073 | Just the Way You Are-Bruno Mars | The Brit Awards Album 2011 | Bruno Mars |
+| 1074 | 关山月-路南 | 关山月 | 路南 |
+| 1075 | 那盏茶-金志文 | 热门华语149 | 金志文 |
+| 1076 | 荷塘月色-凤凰传奇 | 我从草原来 新歌+精选 | 凤凰传奇 |
+| 1077 | 芦苇荡(电影《大话西游》插曲)-赵季平 | 热门华语20 | 赵季平 |
+| 1078 | 友谊天长地久-黑鸭子 | 伴你二十年特辑 黑鸭子圣诞经典 | 黑鸭子 |
+| 1079 | Deflagration-Silver Screen | Under Siege | Silver Screen |
+| 1080 | The Boys | 'The Boys' The 3rd Album | 少女时代 |
+| 1081 | 万物生 (国语)-萨顶顶 | 万物生 | 萨顶顶 |
+| 1082 | 我用什么把你留住-福禄寿FloruitShow | 我用什么把你留住 | 福禄寿FloruitShow |
+| 1083 | Gimme（Reset）-人面兽心、花凯 | Gimme（Reset） | 人面兽心 / 花凯 |
+| 1084 | 春不晚-李常超 (Lao乾妈) | 春不晚 | 李常超 (Lao乾妈) |
+| 1085 | 退后-周杰伦 | 依然范特西 | 周杰伦 |
+| 1086 | 黄金甲-周杰伦 | 黄金甲 | 周杰伦 |
+| 1087 | 须尽欢(热播女声版)-糯米Nomi、余子林 | 须尽欢 | 糯米Nomi / 余子林 |
+| 1088 | 弱水三千 (0.9x版)-阮言Ruany | 弱水三千 | 阮言Ruany |
+| 1089 | What Do You Mean?-Justin Bieber | What Do You Mean? | Justin Bieber |
+| 1090 | Wicked Wonderland (Radio Edit)-Martin Tungevaag | Wicked Wonderland | Martin Tungevaag |
+| 1091 | 幽默-胡伟立 | 九品芝麻官之白面包青天 电影原声 | 胡伟立 |
+| 1092 | 谁家-池鱼 | 谁家 | 池鱼 |
+| 1093 | 半岛铁盒-周杰伦 | 八度空间 | 周杰伦 |
+| 1094 | 不将就(电影《何以笙箫默》片尾主题曲)-李荣浩 | 有理想 | 李荣浩 |
+| 1095 | Alone-Alan Walker | Alone | Alan Walker |
+| 1096 | Time Back-Bad Style | 最新热歌慢摇63 | Bad Style |
+| 1097 | Numb Encore | Look Out For Detox | Dr. Dre / 50 Cent / JAY-Z / Eminem / Linkin Park |
+| 1098 | Star Sky-Two Steps From Hell | Battlecry | Two Steps From Hell |
+| 1099 | Oceanside | Melody Lane | Lainey Lou |
+| 1100 | One Day In Spring | One Day In Spring | Bandari |
+| 1101 | 明明就-周杰伦 | 十二新作 | 周杰伦 |
+| 1102 | Deadwood-Really Slow Motion | Deadwood | Really Slow Motion |
+| 1103 | Promises | Promises | Ryn Weaver |
+| 1104 | 我知道-By2 | Twins | By2 |
+| 1105 | Between Worlds | X I I | Roger Subirana |
+| 1106 | Dream It Possible | Dream It Possible | Delacey |
+| 1107 | 桔梗谣-金栄実 | 伽倻琴演奏《与你一起》 | 金栄実 |
+| 1108 | 桔梗谣-이금미 | Korea: Folk Songs I - Songs Of Kyonggido District | 이금미 |
+| 1109 | Simon Birch | The Bucket List (Original Motion Picture Soundtrack) | Marc Shaiman |
+| 1110 | Firework | Teenage Dream | Katy Perry |
+| 1111 | Everything at Once | Two | Lenka |
+| 1112 | 口弦-妙子 | 独家爱唱Ⅲ | 妙子 |
+| 1113 | 可能否-腾格尔 | 可能否 | 腾格尔 |
+| 1114 | Murder In My Mind-Kordhell | Murder In My Mind | Kordhell |
+| 1115 | 秦颂(The Emperor's Song / 电影《秦颂》片尾曲)-赵季平 | 秦颂 | 赵季平 |
+| 1116 | 敢问路在何方（黑神话：悟空）-黑神话：悟空、Benjamin·Scott、杨洪基 | 《黑神话：悟空》游戏原声带 | 黑神话：悟空 / Benjamin·Scott / 杨洪基 |
+| 1117 | 一千个伤心的理由-张学友 | 刻骨铭心 | 张学友 |
+| 1118 | 在你的身边 (0.8x)-慢热的气球 | 在你的身边 (0.8x) | 慢热的气球 |
+| 1119 | Once Upon a Time in America: Deborah's Theme-Ennio Morricone | The Grandmaster (Original Score) | Ennio Morricone |
+| 1120 | 童年 (童声版)-宋小睿 | 宋小睿的电台 | 宋小睿 |
+| 1121 | Morsmordre-Crazy Donkey | Morsmordre | Crazy Donkey |
+| 1122 | 旅行的意义(TRAVEL IS MEANINGFUL) | 渺渺 电影原声 | 陈绮贞 |
+| 1123 | 空 (TV Mix) | 中華一番! スペシャルTVオンエアーミックス& ― オリジナル・サウンドトラック | 大黒摩季 |
+| 1124 | 模特 | 模特 | 李荣浩 |
+| 1125 | FourFiveSeconds | FourFiveSeconds | Rihanna / Kanye West / Paul McCartney |
+| 1126 | Psycho, Pt. 2-Russ | Psycho, Pt. 2 | Russ |
+| 1127 | Anacreon-Bear McCreary | Foundation: Season 1 (Apple TV+ Original Series Soundtrack) | Bear McCreary |
+| 1128 | 风居住的街道（Piano ver） (翻自 磯村由紀子）-饭碗的彼岸 | Piano Cover | 饭碗的彼岸 |
+| 1129 | 爱转角 | Best Show | 罗志祥 |
+| 1130 | 再回首-郝蕾 | 再回首 | 郝蕾 |
+| 1131 | 须尽欢 (0.8x)-郑浩 | 须尽欢 | 郑浩 |
+| 1132 | Sing You To Sleep-Matt Cab | Sing You To Sleep | Matt Cab |
+| 1133 | 我真的受伤了(电影《Delete爱人》插曲)-王菀之 | Audiophile Compilations | 王菀之 |
+| 1134 | Like That-Bea Miller | Chapter Two: Red | Bea Miller |
+| 1135 | Pure Ocean-Jamvana | Pure Ocean | Jamvana |
+| 1136 | Take Me Home Country Roads-John Denver | Take Me Home: The John Denver Story | John Denver |
+| 1137 | 江湖笑(张纪中版《神雕侠侣》片尾曲)-周华健 | 雨人 | 周华健 |
+| 1138 | Maps | Maps | Maroon 5 |
+| 1139 | 寂寞沙洲冷-周传雄 | 星空下的传说 | 周传雄 |
+| 1140 | One Match-Sarah Harmer | oh little fire | Sarah Harmer |
+| 1141 | 半生雪-七叔-叶泽浩 | 半生雪 | 七叔-叶泽浩 |
+| 1142 | MR.TAXI(Korean ver.) | 'The Boys' The 3rd Album | 少女时代 |
+| 1143 | Gentle-Isaac Shepard | Deep Joy | Isaac Shepard |
+| 1144 | 故人泪-麦小兜 | 故人泪 | 麦小兜 |
+| 1145 | May It Be-Bandari | MistyLand | Bandari |
+| 1146 | Whatcha Reckon-Josh Turner | Punching Bag (Deluxe Edition) | Josh Turner |
+| 1147 | 龙拳-周杰伦 | 八度空间 | 周杰伦 |
+| 1148 | 秘密-王珺 | 一尘不染 | 王珺 |
+| 1149 | 赤伶-李玉刚 | 赤伶 | 李玉刚 |
+| 1150 | My Songs Know What You Did In The Dark (Light Em Up) (2 Chainz Remix) | My Songs Know What You Did In The Dark (Light Em Up) | Fall Out Boy |
+| 1151 | 一生最爱的人-伍佰 | 白鸽 | 伍佰 & China Blue |
+| 1152 | Emerald-Ariel | Elan | Ariel |
+| 1153 | River Flows In You | Tales Of Dusk And Dawn Chapter II | Various Artists |
+| 1154 | Roar | Roar | Katy Perry |
+| 1155 | Don't Wanna Know-Maroon 5 | BRIT Awards 2017 | Maroon 5 |
+| 1156 | 同桌的你-老狼 | 龙凤金歌榜 | 老狼 |
+| 1157 | Just Blue-Space | Just Blue | Space |
+| 1158 | Secrets AMFB Onerepublic | Time Machine (Part 1) | Bryson Andres |
+| 1159 | 止战之殇-周杰伦 | 七里香 | 周杰伦 |
+| 1160 | 弱水三千 (阮言版) | 弱水三千 (阮言版) | 阮言Ruany |
+| 1161 | 当爱成了往事(电视剧《当爱已成往事》片尾曲)-郝蕾 | 当爱已成往事 | 郝蕾 |
+| 1162 | 一路向北-周杰伦 | J III MP3 Player | 周杰伦 |
+| 1163 | 纸短情长-花粥 | 纸短情长 | 花粥 |
+| 1164 | Sign-DEAMN | Sign | DEAMN |
+| 1165 | 当爱已成往事-张国荣 | 最红 | 张国荣 |
+| 1166 | Titanium-David Guetta / Sia | Best Of... | David Guetta / Sia |
+| 1167 | The Telephone Box | The Magic Empire | Uniform Motion |
+| 1168 | 探故知 (DJlucky小阳版)-浅影阿 | 探故知 | 浅影阿 |
+| 1169 | 在你的身边-盛哲 | 在你的身边 | 盛哲 |
+| 1170 | Why-Sabrina Carpenter | Why | Sabrina Carpenter |
+| 1171 | Sunrise | waiting for the light | Catie Mckinney |
+| 1172 | Walk on By-Noosa | Wonderland | Noosa |
+| 1173 | 春庭雪-邓寓君(等什么君) | 春庭雪 | 邓寓君(等什么君) |
+| 1174 | Shiver-skel | Shiver | skel |
+| 1175 | 映山红-刀郎 | 红色经典 | 刀郎 |
+| 1176 | Liberators-Epic Score | Vengeance - ES033 | Epic Score |
+| 1177 | Dismantle-Peter Sandberg | Dismantle | Peter Sandberg |
+| 1178 | 小宇-张震岳 | OK | 张震岳 |
+| 1179 | 彩虹-周杰伦 | 我很忙 | 周杰伦 |
+| 1180 | Older-Sasha Alex Sloan | Older | Sasha Alex Sloan |
+| 1181 | Radius-Hi-Finesse | Axiom | Hi-Finesse |
+| 1182 | The Final Countdown | The Final Countdown: The Best Of Europe | Europe |
+| 1183 | 世界第一等-刘德华 | 爱在刻骨铭心时 | 刘德华 |
+| 1184 | 春庭雪（0.8x_DJ小瑞） | 春庭雪 | 小瑞 |
+| 1185 | 友谊天长地久-亚洲天使童声合唱团 | 天使在唱歌 | 亚洲天使童声合唱团 |
+| 1186 | 上海滩(无线电视剧《上海滩》主题曲) | 上海滩 | 叶丽仪 |
+| 1187 | Hyacinth-July | In Love | July |
+| 1188 | 我们的纪念-徐薇 | 我们的纪念 | 徐薇 |
+| 1189 | 遺憾-陈洁仪 | 重譯 陳潔儀.重奏 | 陈洁仪 |
+| 1190 | 须尽欢-郑浩 | 须尽欢 | 郑浩 |
+| 1191 | So Far Away(遥不可及) | So Far Away | Martin Garrix / David Guetta / Jamie Scott / Romy Dya |
+| 1192 | One More Light(又一道光芒)-Linkin Park | One More Light | Linkin Park |
+| 1193 | 敢问路在何方-刀郎 | 电视剧新西游记主题曲 | 刀郎 |
+| 1194 | 时を越えて かごめ | 犬夜叉 音楽撰集 | 和田薫 |
+| 1195 | Lovin' You On My Mind-Josh Turner | Haywire (Deluxe Edition) | Josh Turner |
+| 1196 | 隐形的翅膀 (Live)-腾格尔 | 聚划算99划算盛典Live | 腾格尔 |
+| 1197 | The Party Troll-D1ofaquavibe | The Party Troll | D1ofaquavibe |
+| 1198 | 有形的翅膀-张韶涵 | 有形的翅膀 | 张韶涵 |
+| 1199 | 谁明浪子心(电视剧《还我本色》主题曲)-王杰 | 谁明浪子心 | 王杰 |
+| 1200 | Novera-Dark Winter Music | Epic World Volume2 Return 归来(2014) | Dark Winter Music |
+| 1201 | SCARSONG-flash8 | 最新热歌慢摇3 | flash8 |
+| 1202 | Concerto No. 4 in F minor, Op. 8, RV 297, "L'inverno" (Winter): II. Largo | The Four Seasons: The Vivaldi Album | Anne Akiko Meyers / English Chamber Orchestra / David Lockington |
+| 1203 | 光阴的故事(Live)-纵贯线 | Live in Taipei 出发/终点站 | 纵贯线 |
+| 1204 | Somewhere | Somewhere | July |
+| 1205 | If We Ever Broke Up-Mae Stephens | If We Ever Broke Up | Mae Stephens |
+| 1206 | 东风破-刘芳 | 再醉一次 | 刘芳 |
+| 1207 | Close Eyes (Slowed + Reverb)-DVRST | Close Eyes (Slowed + Reverb) | DVRST |
+| 1208 | 别再闹了(电影《来电狂响》暖冬主题曲)-毛不易 | 别再闹了 | 毛不易 |
+| 1209 | 月亮代表我的心-张国荣 | Miss You Much, Leslie | 张国荣 |
+| 1210 | Look4You-Alberto Ciccarini | Look4You | Alberto Ciccarini |
+| 1211 | 北国の春-木村好夫 | 木村好夫-ギター演歌名曲全集2 | 木村好夫 |
+| 1212 | 那些花儿(电影《那时花开》片尾曲)-朴树 | 我去2000年 | 朴树 |
+| 1213 | 等你下课 (with 杨瑞代)-周杰伦 | 等你下课 | 周杰伦 |
+| 1214 | 不得不爱-潘玮柏、弦子 | 夏日撒糖情歌 | 潘玮柏 / 弦子 |
+| 1215 | Future Funk-Varien | Pick Your Poison Vol. 01 | Varien |
+| 1216 | Balenciaga-T3nzu | Balenciaga | T3nzu |
+| 1217 | cocoon-林ゆうき | 「トライアングル」オリジナル・サウンドトラック | 林ゆうき |
+| 1218 | A Quiet Departure-Josh Leake | Benjamin | Josh Leake |
+| 1219 | A Mozart Reincarnated-Ennio Morricone | La Leggenda del Pianista Sull'oceano | Ennio Morricone |
+| 1220 | Clsr (Aash Mehta Flip)-The Chainsmokers、Aash Mehta、Halsey | Clsr (Aash Mehta Flip) | The Chainsmokers / Aash Mehta / Halsey |
+| 1221 | 入画江南-黄龄 | 江南百景图松江府主题曲 | 黄龄 |
+| 1222 | Best Moments (feat. Kondor)-Blazo | Alone Journey | Blazo |
+| 1223 | As It Was-PREP | As It Was | PREP |
+| 1224 | 舞女泪-韩宝仪 | 怀念金曲 | 韩宝仪 |
+| 1225 | 道别-陈光荣 | 无间道Ⅲ 终极无间 | 陈光荣 |
+| 1226 | Becoming a Legend-John Dreamer | Becoming a Legend - Single | John Dreamer |
+| 1227 | 下一站天后(电影《下一站天后》主题曲)-Twins | 我们相爱6年(新曲+精选) | Twins |
+| 1228 | Beloved-Dan Gibson | Native Harmony | Dan Gibson |
+| 1229 | 手写的从前-周杰伦 | 哎呦，不错哦 | 周杰伦 |
+| 1230 | 夏日之梦-傅许 | 夏日之梦 | 傅许 |
+| 1231 | 明天会更好-群星 | 明天会更好 | 群星 |
+| 1232 | 返璞归真-胡伟立 | 太极张三丰 电影原声带 | 胡伟立 |
+| 1233 | 须尽欢-柯柯柯啊 | 须尽欢 | 柯柯柯啊 |
+| 1234 | 套马杆-乌兰托娅 | 我要去西藏 | 乌兰托娅 |
+| 1235 | 莫问归期-蒋雪儿Snow.J | 莫问归期 | 蒋雪儿Snow.J |
+| 1236 | 土坡上的狗尾草 (双语版)-卢润泽、宫巴 | 土坡上的狗尾巴草（双语版） | 卢润泽 / 宫巴 |
+| 1237 | 我的楼兰-云朵 | 倔强 | 云朵 |
+| 1238 | 全是爱-凤凰传奇 | 最炫民族风 | 凤凰传奇 |
+| 1239 | 弱水三千 (0.8x DJ苏熠鸣) | 弱水三千 (DJ苏熠鸣版) | 苏熠鸣 |
+| 1240 | 我怀念的-孙燕姿 | 逆光 - (Against The Light) | 孙燕姿 |
+| 1241 | Brotherhood-John Dreamer | Brotherhood | John Dreamer |
+| 1242 | 昨夜星辰-高胜美 | 旧情绵绵(珍藏版3) | 高胜美 |
+| 1243 | 我们的纪念-李雅微 | 我们的纪念 | 李雅微 |
+| 1244 | 爱在西元前-周杰伦 | 范特西 | 周杰伦 |
+| 1245 | Hello Zepp-Charlie Clouser | Saw (Original Motion Picture Soundtrack) | Charlie Clouser |
+| 1246 | 晚秋-毛宁 | 二十世纪原创经典典藏 龙凤金歌榜 | 毛宁 |
+| 1247 | Mind Heist(电影《盗梦空间》预告片配乐) | Inception Trailer | Zack Hemsey |
+| 1248 | RAVE-Dxrk ダーク | RAVE | Dxrk ダーク |
+| 1249 | Golden Key-Isgaard | Golden Key [#2] | Isgaard |
+| 1250 | Uptown Funk-Mark Ronson、Bruno Mars | Uptown Funk | Mark Ronson / Bruno Mars |
+| 1251 | Koko-Ariel | Koko | Ariel |
+| 1252 | Anatomy | Anatomy | DJRUSTAM / FIZO FAOUEZ |
+| 1253 | Coming Home-Dash Berlin、Bo Bruce | We Are (Part 2) | Dash Berlin / Bo Bruce |
+| 1254 | 爱的初体验-张震岳 | 这个下午很无聊 | 张震岳 |
+| 1255 | 苏慕遮-张晓棠 | 苏幕遮 | 张晓棠 |
+| 1256 | 新鸳鸯蝴蝶梦(电视剧《包青天》片尾曲)-黄安 | 新鸳鸯蝴蝶梦 | 黄安 |
+| 1257 | 万物生 (梵语)-萨顶顶 | 万物生 | 萨顶顶 |
+| 1258 | Eye of the Tiger-Survivor | Eye Of The Tiger | Survivor |
+| 1259 | 甜蜜蜜(Sweet)-邓丽君 | 宝丽金经典中文金曲 | 邓丽君 |
+| 1260 | 遗憾(新加坡电视剧《实况剧场》主题曲)-许美静 | 遗憾 | 许美静 |
+| 1261 | Famous-Ivy Adara | Famous | Ivy Adara |
+| 1262 | 耍猴儿(百鬼夜行) (唢呐版)-Harry来了 | 未知 | Harry来了 |
+| 1263 | 丁香花-唐磊 | 丁香花 | 唐磊 |
+| 1264 | 无问(电影《无问西东》宣传曲)-毛不易 | 无问 | 毛不易 |
+| 1265 | 1901-Birdy | Birdy (Deluxe Version) | Birdy |
+| 1266 | 童年-叶蒨文 | Inside Out | 叶蒨文 |
+| 1267 | 2002 (Acoustic)-Amber Leigh Irish | Unplugged Acoustic, Vol. 2 | Amber Leigh Irish |
+| 1268 | 水星记-郭顶 | 飞行器的执行周期 | 郭顶 |
+| 1269 | golden hour-JVKE | this is what ____ feels like (Vol. 1-4) | JVKE |
+| 1270 | The Black Rose-Joanie Madden | Celtic Twilight 2 | Joanie Madden |
+| 1271 | My Sunset (Original Mix)-Feint | Feint EP2 | Feint |
+| 1272 | 雨空-α·Pav | Colors | α·Pav |
+| 1273 | One Day-Matisyahu | One Day | Matisyahu |
+| 1274 | 白色风车-周杰伦 | 依然范特西 | 周杰伦 |
+| 1275 | 绒花-韩红 | 红 | 韩红 |
+| 1276 | 兰花草-叶蒨文 | Inside Out | 叶蒨文 |
+| 1277 | Tuesday-Burak Yeter Danelle | Dance 2017 - Armada Music | Burak Yeter / Danelle |
+| 1278 | 红玫瑰-陈奕迅 | 认了吧 | 陈奕迅 |
+| 1279 | Welcome to Jurassic World(电影《侏罗纪世界》配乐)-Michael Giacchino | Jurassic World (Original Motion Picture Soundtrack)- (侏罗纪世界) | Michael Giacchino |
+| 1280 | PDD洪荒之力-Hoaprox | #Lov3 #Ngẫu Hứng | Hoaprox |
+| 1281 | Because I Love You-Shakin' Stevens | Strawberry Love | Shakin' Stevens |
+| 1282 | 飘洋过海来看你（钢琴唯美版） | 李宗盛经典金曲钢琴版 | QQ音乐·助眠减压俱乐部 |
+| 1283 | 告白之夜（纯音乐）-CMJ | 告白の夜 | CMJ |
+| 1284 | 爱你一万年-伍佰 | 爱你伍佰年 | 伍佰 & China Blue |
+| 1285 | 青丝-时光胶囊 | 记忆给他的礼物 | 时光胶囊 |
+| 1286 | 匆匆那年 (纯音乐)-梁翘柏 | 匆匆那年 电影原声带 | 梁翘柏 |
+| 1287 | 兰亭序-吴紫涵 | 情动心弦 | 吴紫涵 |
+| 1288 | 往事只能回味-韩宝仪 | 旧情绵绵 | 韩宝仪 |
+| 1289 | Ghost Bride Prelude-Nate Connelly | 僵尸 电影原声大碟 | Nate Connelly |
+| 1290 | You-Approaching Nirvana | Blocking the Sky Redux | Approaching Nirvana |
+| 1291 | Whisper Of Hope (Main)-Gothic Storm | Epic Emotional Piano | Gothic Storm |
+| 1292 | The Imperial March(帝国进行曲)-John Williams | Music from the Star Wars Saga- (星球大战) | John Williams |
+| 1293 | Young Hearts-Dirk Reichardt | Kokowääh 2 (Original Motion Picture Soundtrack) | Dirk Reichardt |
+| 1294 | James Bond Theme-John Barry Monty Norman | Dr. No (Original Motion Picture Soundtrack) | John Barry / Monty Norman |
+| 1295 | 轨迹-周杰伦 | 寻找周杰伦 | 周杰伦 |
+| 1296 | 友情岁月-陈小春 | 夜生活 | 陈小春 |
+| 1297 | Welcome To New York-Taylor Swift | reputation Stadium Tour Surprise Song Playlist | Taylor Swift |
+| 1298 | 铁血丹心(1983年TVB版电视剧《射雕英雄传之铁血丹心》主题曲)-罗文、甄妮 | 射雕英雄传 | 罗文 / 甄妮 |
+| 1299 | A Little Bit Broken-Spritely | A Little Bit Broken | Spritely |
+| 1300 | メインテーマ「永遠の一瞬」（主题「永恒的一瞬」）-伊藤賢治 | この青空に約束をー~ようこそつぐみ寮へ~Piano Stories | 伊藤賢治 |
+| 1301 | 潮鳴り-折戸伸治 | CLANNAD ORIGINAL SOUNDTRACK | 折戸伸治 |
+| 1302 | The Pink Panther Theme-Henry Mancini | In the Pink | Henry Mancini |
+| 1303 | 白いスーツのテーマ(白色西装主题曲)-市川淳 | TBS系 金曜ドラマ うぬぼれ刑事 オリジナル・サウンドトラック | 市川淳 |
+| 1304 | 爱是你我-刀郎、云朵、王翰仪 | 谢谢你 | 刀郎、云朵、王翰仪 |
+| 1305 | 穿越时空的爱恋-CMJ | 穿越时空的爱恋 | CMJ |
+| 1306 | 红色高跟鞋（温柔版）-藤柒吖 | 红色高跟鞋 | 藤柒吖 |
+| 1307 | 像我这样的人-毛不易 | 平凡的一天 | 毛不易 |
+| 1308 | 北国の春(北国之春)-渥美二郎 | 全日傳 砂金之卷+鉑環之卷 | 渥美二郎 |
+| 1309 | Dusk Till Dawn | Piano Acoustic Covers Vol 2 | Kurt Hugo Schneider / Kirsten Collins / Blake Rose |
+| 1310 | Dreamland-Liquid Mind | Liquid Mind XI: Deep Sleep | Liquid Mind |
+| 1311 | Letting Go-蔡健雅 | 说到爱 | 蔡健雅 |
+| 1312 | 月亮之上-凤凰传奇 | 月亮之上 | 凤凰传奇 |
+| 1313 | 浮光 (The History)-Jannik | 浮光 (The History) | Jannik |
+| 1314 | Criminals-F.O.O.L | Revenger | F.O.O.L |
+| 1315 | 姑娘在远方 (女版)-池鱼 | 姑娘在远方 (女版) | 池鱼 |
+| 1316 | Afternoon love flower-GHEAS RMX | Afternoon love flower | GHEAS RMX |
+| 1317 | 黄昏-周传雄 | Transfer | 周传雄 |
+| 1318 | P.I.M.P-TangTian | P.I.M.P | TangTian |
+| 1319 | 射雕英雄传(电影《射雕英雄传之东成西就》片尾曲)-林穆 | 笑傲歌坛 传世经典 | 林穆 |
+| 1320 | 赤伶-是二智呀 | 赤伶（民谣版） | 是二智呀 |
+| 1321 | Halloween Theme - Main Title | Greatest Hits | John Carpenter |
+| 1322 | 王进打高俅-赵季平 | 水浒传 原声音乐 | 赵季平 |
+| 1323 | 平凡的一天-毛不易 | 平凡的一天 | 毛不易 |
+| 1324 | きっとまたいつか（album version）(午后柠檬树下的阳光)-DEPAPEPE | Ciao!Bravo!! | DEPAPEPE |
+| 1325 | 七月上-Jam | 阿敬的单曲集 | Jam |
+| 1326 | 梦醒时分(电视剧《1989一念间》插曲)-陈淑桦 | 1989一念间 电视原声带 | 陈淑桦 |
+| 1327 | 无名的人(电影《雄狮少年》主题曲)-毛不易 | 无名的人 | 毛不易 |
+| 1328 | 流浪者之歌-Budapest Festival Orchestra 诹访内晶子 | 惠威试音专用Ⅱ | Budapest Festival Orchestra / 诹访内晶子 |
+| 1329 | 恨爱交加-麦振鸿 | 天地传说之创世纪乐章 | 麦振鸿 |
+| 1330 | 最长的电影-周杰伦 | 我很忙 | 周杰伦 |
+| 1331 | Payphone-Maroon 5、Wiz Khalifa | Overexposed | Maroon 5 / Wiz Khalifa |
+| 1332 | 虞兮叹-闻人听書_ | 虞兮叹 | 闻人听書_ |
+| 1333 | 淘汰-陈奕迅 | 认了吧 | 陈奕迅 |
+| 1334 | 消愁-毛不易 | 平凡的一天 | 毛不易 |
+| 1335 | 高山流水-王昌元 | 中国古筝名家名曲——中国民族器乐精品系列 | 王昌元 |
+| 1336 | 美丽拍挡-胡伟立 | 国产凌凌漆 | 胡伟立 |
+| 1337 | Polska-Sava | Aire | Sava |
+| 1338 | 乡间的小路-北京天使合唱团 | 我的快乐天堂 | 北京天使合唱团 |
+| 1339 | 我是如此相信-周杰伦 | 我是如此相信 | 周杰伦 |
+| 1340 | Dehors(外面)-JORDANN | Dehors | JORDANN |
+| 1341 | Curtain-凌晨一点的莱茵猫 | Curtain falls | 凌晨一点的莱茵猫 |
+| 1342 | 奢香夫人-凤凰传奇 | 最炫民族风 | 凤凰传奇 |
+| 1343 | 金三角 (恐怖纯音乐) | 金三角（恐怖纯音乐） | R̶ᴇ̶ɢ̶ʀ̶ᴇ̶ᴛ̶. |
+| 1344 | sans.-Toby Fox | UNDERTALE Soundtrack | Toby Fox |
+| 1345 | 霜雪千年-邓寓君(等什么君) | 霜雪千年 | 邓寓君(等什么君) |
+| 1346 | Last Christmas-Taylor Swift | Best Country Christmas | Taylor Swift |
+| 1347 | 美酒加咖啡-高胜美 | 美丽的回忆 | 高胜美 |
+| 1348 | 一荤一素-毛不易 | 平凡的一天 | 毛不易 |
+| 1349 | 一程山路-毛不易 | 小王 | 毛不易 |
+| 1350 | 夏夜-四季音色 | 春夏之交，轻旋淡律 | 四季音色 |
+| 1351 | 人形の館-岩崎琢 | 黒執事 サウンドコンプリート BLACK BOX | 岩崎琢 |
+| 1352 | Single Ladies (Put a Ring on It)-Beyoncé | Single Ladies (Put A Ring On It) - Dance Remixes | Beyoncé |
+| 1353 | 山外小楼夜听雨-任然 | 从小到大 | 任然 |
+| 1354 | 十面埋伏(琵琶独奏)-群星 | 中国古典音乐历朝黄金年鉴 | 群星 |
+| 1355 | 她的微笑 (original Mix)-阳山伟伟 | 她的微笑 (original Mix) | 阳山伟伟 |
+| 1356 | 映山红-黄英 | Cover Girls | 黄英 |
+| 1357 | Mystery of Love-Luke Pickman | Mystery of Love | Luke Pickman |
+| 1358 | 西厢寻他-伯爵Johnny / 唐伯虎Annie | 西厢寻他 | 伯爵Johnny / 唐伯虎Annie |
+| 1359 | 西楼别序-尹昔眠 / 小田音乐社 | 西楼别序 | 尹昔眠 / 小田音乐社 |
+| 1360 | 青天-胡伟立 | 九品芝麻官之白面包青天 电影原声 | 胡伟立 |
+| 1361 | 青空-Candy_Wind | 拂晓车站 | Candy_Wind |
+| 1362 | 勇往直前-胡伟立 | 唐伯虎点秋香 | 胡伟立 |
+| 1363 | 遗憾-李代沫 | 我的歌声里 | 李代沫 |
+| 1364 | 执迷不悟-铁脑袋mp3 | 执迷不悟 | 铁脑袋mp3 |
+| 1365 | 小心な侵入者-根岸貴幸 | カードキャプターさくら オリジナル・サウンドトラック4 | 根岸貴幸 |
+| 1366 | 弱水三千-石头、张晓棠 | 念 | 石头 / 张晓棠 |
+| 1367 | 小鱼儿与花无缺片头音乐-麦振鸿 | 武侠音乐系列之豪气中天 （截取版） | 麦振鸿 |
+| 1368 | 菊花台-周杰伦 | 依然范特西 | 周杰伦 |
+| 1369 | 雨的舞步-赵大鼾 | 雨的舞步 | 赵大鼾 |
+| 1370 | Lost Love (Instrumental)-Lunnna Janey杰尼 | Memories | Lunnna / Janey杰尼 |
+| 1371 | 我从草原来-凤凰传奇 | 我从草原来 新歌+精选 | 凤凰传奇 |
+| 1372 | 起风了(BILIBILI 11周年演讲)-周深 | 起风了 | 周深 |
+| 1373 | Betrayal Voices | Horror/Sci-Fi #1 | Immediate Music |
+| 1374 | Theme from Mission: Impossible-Danny Elfman | Mission Impossible [Original Score] | Danny Elfman |
+| 1375 | 樱花草 (治愈版)-藤柒吖 | 樱花草 | 藤柒吖 |
+| 1376 | 明月夜-张国荣 | 兜风心情 | 张国荣 |
+| 1377 | 匆匆那年-周深 | 匆匆那年 | 周深 |
+| 1378 | 童年-卓依婷 | 校园青春乐 | 卓依婷 |
+| 1379 | Trinity: Con la Stella Di Vicesceriffo-Franco Micalizzi | Lo Chiamavano Trinita (They Call Me Trinity) | Franco Micalizzi |
+| 1380 | 大笨钟-周杰伦 | 十二新作 | 周杰伦 |
+| 1381 | Dum Dum Dum-RENEE | Extending Playground | RENEE |
+| 1382 | Theme From Jurassic Park (From "Jurassic Park" Soundtrack)-John Williams | Jurassic Park (Soundtrack) | John Williams |
+| 1383 | 说了再见-周杰伦 | 跨时代 | 周杰伦 |
+| 1384 | 弱水三千 (0.7x)-张晓棠、石头、赵允哲、DJ Wave | 弱水三千 (0.7x) | 张晓棠 /石头 /赵允哲 /DJ Wave |
+| 1385 | Wrap Me In Plastic-CHROMANCE、Marcus Layton | Wrap Me In Plastic | CHROMANCE / Marcus Layton |
+| 1386 | 天路 (世界音乐版)-韩红 | 感动 | 韩红 |
+| 1387 | Lay Low-Josh Turner | Lay Low | Josh Turner |
+| 1388 | I Don't Want To Say Goodbye(电影《断背山》插曲)-Teddy Thompson | Brokeback Mountain (Original Motion Picture Soundtrack) | Teddy Thompson |
+| 1389 | 萍聚-卓依婷 | 蜕变1少女的心情故事 | 卓依婷 |
+| 1390 | 春不晚 (DJHZ版)-RE-D、郑浩 | 春不晚 (Remixes) | RE-D / 郑浩 |
+| 1391 | 认真的雪 (温柔版)-藤柒吖 | 认真的雪 | 藤柒吖 |
+| 1392 | We Can't Stop-Boyce Avenue、Bea Miller | Cover Sessions, Vol. 3 | Boyce Avenue / Bea Miller |
+| 1393 | 至少还有你-林忆莲 | 林忆莲's | 林忆莲 |
+| 1394 | 简单爱-周杰伦 | 范特西 | 周杰伦 |
+| 1395 | 二泉映月(The Moon Reflected in Er-Quan)-中国广播民族乐团 | 彩云追月 - (Moon Rising in the Rosy Clouds) | 中国广播民族乐团 |
+| 1396 | 须尽欢(DJ弹鼓版)-沐泽 | 须尽欢 | 沐泽 |
+| 1397 | 春庭雪（DJ弹鼓版）-DJ光头 | 春庭雪 （DJ弹鼓版） | DJ光头 |
+| 1398 | 春庭雪 (DJ名龙 Mix) | 春庭雪 (DJ名龙 Mix) | DJ名龙 |
+| 1399 | 漂洋过海来看你-周深 | 漂洋过海来看你 周深翻唱精选Vol. 2 | 周深 |
+| 1400 | Gonna Get There Someday-Dierks Bentley | Modern Day Drifter | Dierks Bentley |
+| 1401 | 梦醒时分-迪克牛仔 | 咆哮 | 迪克牛仔 |
+| 1402 | 刀马旦-CoCo李玟、周杰伦 | Promise | CoCo李玟 / 周杰伦 |
+| 1403 | 再见(Live)-纵贯线 | Live in Taipei 出发/终点站 | 纵贯线 |
+| 1404 | 不能说的秘密-周杰伦 | 不能说的秘密 电影原声带 | 周杰伦 |
+| 1405 | 暗号-周杰伦 | 八度空间 | 周杰伦 |
+| 1406 | 下个，路口，见-李宇春 | 李宇春 同名专辑 | 李宇春 |
+| 1407 | 暖暖 (香皂泡版) | 暖暖 | 香皂泡 |
+| 1408 | 漂洋过海来看你-周深 | 漂洋过海来看你 | 周深 |
+| 1409 | Horizon(地平线 / 地平线)-Janji | Outertone 003 - Vision | Janji |
+| 1410 | 零落-金天 | 零落 | 金天 |
+| 1411 | 告白气球-周杰伦 | 周杰伦的床边故事 | 周杰伦 |
+| 1412 | Luminous-贝奇Becky | Luminous | 贝奇Becky |
+| 1413 | 不再犹豫-Twins | 青春重置计划之BEYOND 40 | Twins |
+| 1414 | exile-Taylor Swift、Bon Iver | folklore (deluxe version) | Taylor Swift / Bon Iver |
+| 1415 | 搁浅-周杰伦 | 七里香 | 周杰伦 |
+| 1416 | 最炫民族风-凤凰传奇 | 最炫民族风 | 凤凰传奇 |
+| 1417 | 园游会-周杰伦 | 七里香 | 周杰伦 |
+| 1418 | 勇气-梁静茹 | 勇气 | 梁静茹 |
+| 1419 | 春风再美也比不上你的笑，没见过你的人自然不会明了。（Demo） | 一个人跨年的你看啊，今晚月色真美。 | 十指流玉 |
+| 1420 | 自由飞翔-凤凰传奇 | 吉祥如意 | 凤凰传奇 |
+| 1421 | Octopus-ALan | Octopus | ALan |
+| 1422 | 一剪梅(电视剧《一剪梅》主题曲)-费玉清 | 一剪梅 | 费玉清 |
+| 1423 | 霍元甲-周杰伦 | 霍元甲 | 周杰伦 |
+| 1424 | 暖暖-梁静茹 | 亲亲 | 梁静茹 |
+| 1425 | 光阴的故事-张艾嘉 | 童年 | 张艾嘉 |
+| 1426 | All of Me-John Legend | Love In The Future | John Legend |
+| 1427 | 迷迭香-周杰伦 | 依然范特西 | 周杰伦 |
+| 1428 | 恋曲1980 (Live)-纵贯线 | Live in Taipei 出发/终点站 | 纵贯线 |
+| 1429 | 光阴的故事-北京天使合唱团 | 光阴的故事 | 北京天使合唱团 |
+| 1430 | 欢沁-林海 | 林海影视配乐精选 | 林海 |
+| 1431 | No Glory | No Glory | Krale / M.I.M.E / Drama B / Skan |
+| 1432 | Shape Of My Heart(电影《这个杀手不太冷》片尾曲)-Sting | Fifteen Healing Bites | Sting |
+| 1433 | 这，就是爱-张杰 | 这，就是爱 | 张杰 |
+| 1434 | 断了的弦-周杰伦 | 寻找周杰伦 | 周杰伦 |
+| 1435 | Angel-Sarah McLachlan | Closer: The Best Of Sarah McLachlan | Sarah McLachlan |
+| 1436 | 霜雪千年-封茗囧菌、双笙 (陈元汐) | 封茗囧菌翻唱合辑 | 封茗囧菌 / 双笙 (陈元汐) |
+| 1437 | 青丝（～迷乱我双眼）-DJLH | DJ-LH说唱版Mix旋律版} | DJLH |
+| 1438 | I Really Like You-Carly Rae Jepsen | I Really Like You | Carly Rae Jepsen |
+| 1439 | 春庭雪 (DJ默涵版) | 春庭雪 (DJ默涵版) | DJ默涵 |
+| 1440 | Criticalpoint-凌晨一点的莱茵猫 | Criticalpoint | 凌晨一点的莱茵猫 |
+| 1441 | 青藏高原-韩红 | 醒了 | 韩红 |
+| 1442 | Loyal（PHONK）（将军进行曲）-BOY、KKK | Loyal（PHONK） | BOY / KKK |
+| 1443 | Letting Go-藤柒吖 | Letting Go | 藤柒吖 |
+| 1444 | 夜曲-周杰伦 | 十一月的萧邦 | 周杰伦 |
+| 1445 | 烟花易冷-周杰伦 | 跨时代 | 周杰伦 |
+| 1446 | 你是落日弥漫的橘，天边透亮的星-Hea2t | 你是落日弥漫的橘，天边透亮的星 | Hea2t |
+| 1447 | 相思遥-玉慧同学 | 相思遥 | 玉慧同学 |
+| 1448 | 我是真的爱上你-王杰 | 爱与梦 | 王杰 |
+| 1449 | 爷爷泡的茶-周杰伦 | 八度空间 | 周杰伦 |
+| 1450 | 霜雪千年-尘ah. | 霜雪千年 | 尘ah. |
+| 1451 | Memory Reboot(往事重启)-Ratter | Slowed collection vol. 13 | Ratter |
+| 1452 | 蒲公英的约定-周杰伦 | 我很忙 | 周杰伦 |
+| 1453 | My Heart Will Go On • 泰坦尼克号 (Remix)-沈有道 | Wabit Mote | 沈有道 |
+| 1454 | 夜的第七章-周杰伦、潘儿 | 依然范特西 | 周杰伦 /潘儿 |
+| 1455 | 我会好好的-伍佰 | 诗情摇滚 | 伍佰 & China Blue |
+| 1456 | 粉色海洋-周杰伦 | 最伟大的作品 | 周杰伦 |
+| 1457 | Memory Reboot(往事重启)-VØJ、Narvent | Memory Reboot | VØJ / Narvent |
+| 1458 | Love Is Gone (Acoustic)-Dylan Matthew、SLANDER | Love Is Gone (Acoustic) | Dylan Matthew / SLANDER |
+| 1459 | 说好不哭-周杰伦 | 说好不哭 | 周杰伦 |
+| 1460 | 再回首-姜育恒 | 多年以后·再回首 | 姜育恒 |
+| 1461 | 恋曲1990(Live)-纵贯线 | Live in Taipei 出发/终点站 | 纵贯线 |
+| 1462 | 可爱女人-周杰伦 | Jay | 周杰伦 |
+| 1463 | 爱是你我-云朵、刀郎 | 云朵 | 云朵 /刀郎 |
+| 1464 | 给我一首歌的时间-周杰伦 | 魔杰座 | 周杰伦 |
+| 1465 | 十送红军-刀郎、云朵 | 红色经典 | 刀郎 / 云朵 |
+| 1466 | 再不疯狂我们就老了-李宇春 | 再不疯狂我们就老了 | 李宇春 |
+| 1467 | 梦回大唐 (钢琴萧声版)-沈波 | 梦回大唐 (纯音乐) | 沈波 |
+| 1468 | 龙卷风-周杰伦 | Jay | 周杰伦 |
+| 1469 | 反方向的钟-周杰伦 | Jay | 周杰伦 |
+| 1470 | 友谊天长地久-北海雄哥 | 友谊天长地久 | 北海雄哥 |
+| 1471 | 我不配-周杰伦 | 我很忙 | 周杰伦 |
+| 1472 | 夏天的风-火羊瞌睡了 | 夏天的风 | 火羊瞌睡了 |
+| 1473 | Lifestyle-HMHK | Lifestyle | HMHK |
+| 1474 | 映山红-刀郎 | 红色经典 | 刀郎 |
+| 1475 | 映山红-黑鸭子 | 红色经典特别版 | 黑鸭子 |
+| 1476 | 春娇与志明 (咚鼓版)-陈毅 | 愁深几许 | 陈毅 |
+| 1477 | 回到过去-周杰伦 | 八度空间 | 周杰伦 |
+| 1478 | 轻轻的告诉你-卓依婷 | 春语1 | 卓依婷 |
+| 1479 | 爱你爱到死-李宇春 | 在吗？ | 李宇春 |
+| 1480 | 潇洒走一回(电影《京城四少》主题曲)-叶蒨文 | 潇洒走一回 | 叶蒨文 |
+| 1481 | Mojito-周杰伦 | Mojito | 周杰伦 |
+| 1482 | 红颜如霜-周杰伦 | 最伟大的作品 | 周杰伦 |
+| 1483 | 送别-亚洲天使童声合唱团 | 天使在唱歌 | 亚洲天使童声合唱团 |
+| 1484 | 乡间的小路-卓依婷 | 校园民谣 | 卓依婷 |
+| 1485 | 绣红旗-刀郎、徐子尧 | 绣红旗 | 刀郎、徐子尧 |
+| 1486 | Stay-The Kid LAROI、Justin Bieber | F*CK LOVE 3: OVER YOU | The Kid LAROI / Justin Bieber |
+| 1487 | 爱你爱到死-杨荞安、同恩、夏宇童 | 海角七号 电影原声带 | 杨荞安 / 同恩 / 夏宇童 |
+| 1488 | 外婆-周杰伦 | 七里香 | 周杰伦 |
+| 1489 | 开不了口-周杰伦 | 范特西 | 周杰伦 |
+| 1490 | The Well-Shine Dion | Wyn | Shine Dion |
+| 1491 | 乡间的小路-刘文正 | 阿美!阿美! | 刘文正 |
+| 1492 | 洛春赋-云汐 | 洛春赋 | 云汐 |
+| 1493 | 霜雪千年-洛天依、乐正绫 | 洛天依作品集 | 洛天依 / 乐正绫 |
