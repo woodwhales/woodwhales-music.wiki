@@ -18,7 +18,7 @@
 
 dev 环境：http://127.0.0.1:8084/
 
-![](doc/images/index.png)
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/index.png)
 
 ## 2 后台效果图
 
@@ -28,7 +28,7 @@ dev 环境账号密码：admin / admin
 
 ### 2.1 首页
 
-![](doc/images/admin-index.png)
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-index.png)
 
 音乐名称为<font color='gree'>绿色字体</font>，表示该音乐**已关联**音频链接和专辑封面链接。
 
@@ -38,11 +38,11 @@ dev 环境账号密码：admin / admin
 
 #### 2.2.1 账号密码登录
 
-![](doc/images/admin-sign-in.png)
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-sign-in.png)
 
 #### 2.2.2 2FA认证
 
-![](doc/images/admin-2FA.png)
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-2FA.png)
 
 ### 2.3 添加/编辑
 
@@ -52,7 +52,7 @@ dev 环境账号密码：admin / admin
 >
 > 建议开发者自行搭建 [alist](https://github.com/alist-org/alist) 并维护音乐源文件
 
-![](doc/images/admin-add.png)
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-add.png)
 
 ### 2.4 解析
 
@@ -60,43 +60,43 @@ dev 环境账号密码：admin / admin
 
 2. 选择要解析的平台，粘贴 html 源码，点击解析：
 
-![](doc/images/admin-add-parse.png)
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-add-parse.png)
 
 #### 2.4.1 网易云
 
 class 为：`g-bd4 f-cb`的 html 源码
 
-![](doc/images/admin-add-wangyiyun.png)
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-add-wangyiyun.png)
 
 #### 2.4.2 QQ 音乐
 
 class 为：`main`的 html 源码
 
-![](doc/images/admin-add-qqmusic.png)
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-add-qqmusic.png)
 
 #### 2.4.3 虾米（平台已关闭）
 
 class 为：`page-container`的 html 源码
 
-![](doc/images/admin-add-xiami.png)
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-add-xiami.png)
 
 ### 2.5 系统配置
 
 #### 2.5.1 首页配置
 
-![](doc/images/admin-sys-config-index.png)
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-sys-config-index.png)
 
 #### 2.5.2 后台配置
 
-![](doc/images/admin-sys-config-admin.png)
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-sys-config-admin.png)
 
 #### 2.5.3 用户配置
 
-![](doc/images/admin-sys-config-user.png)
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-sys-config-user.png)
 
 #### 2.5.4 robots.txt 配置
 
-![](doc/images/admin-sys-config-robots.png)
+![](https://github.com/woodwhales/woodwhales-music/blob/master/doc/images/admin-sys-config-robots.png)
 
 ## 2. 系统说明
 
